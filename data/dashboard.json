@@ -1,41 +1,41 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-27T23:50:57.806Z",
-  "contentUpdatedAt": "2026-11-27T23:50:57.806Z",
+  "generatedAt": "2026-11-28T23:44:11.700Z",
+  "contentUpdatedAt": "2026-11-28T23:44:11.700Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-11-27T23:50:57.806Z"
+    "lastSuccessfulAt": "2026-11-28T23:44:11.700Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 30,
-    "events": 66,
+    "rawSignals": 36,
+    "events": 76,
     "chinaRatio": 29,
     "highImpact": 13
   },
   "sourceHealth": {
     "attempted": 31,
     "healthy": 22,
-    "officialHealthy": 13,
+    "officialHealthy": 10,
     "failed": [
-      "新浪财经 Hy3D 3.6 报道：访问受限",
-      "Kioxia 官方新闻页：访问受限",
-      "中关村在线 Hy3D 3.6 报道：访问受限",
-      "Yahoo Finance Kioxia 公告：HTTP 429",
-      "凤凰网 Hy3D 3.6 报道：访问受限",
-      "ToolSift 新闻页：访问受限",
-      "eYssen 新闻页：访问受限",
-      "LetsDataScience Kioxia 页面：访问受限",
-      "zglg.work Hy3D 页面：访问受限"
+      "FDE前线检索页访问受限",
+      "AI news 加拿大资金报道访问受限",
+      "Robrief 灵波报道访问受限",
+      "Colab Daily 灵波报道访问受限",
+      "AI.info 灵波报道访问受限",
+      "Morningstar 灵波公告访问受限",
+      "加拿大政府旧链接无法访问",
+      "每日经济新闻 Hy3D 页面访问受限",
+      "Jetabc Hy3D 页面访问受限"
     ]
   },
   "brief": {
-    "title": "模型部署、Agent 评测与推理工程持续演进",
+    "title": "机器人空间记忆和 Agent 权限控制成为重点",
     "bullets": [
-      "国内团队开放翻译、交互及图像模型，并发布可复查的推测解码训练材料。",
-      "NVIDIA 和 ggml 更新文档解析与硬件基准资源，部署决策仍需对应实际负载测试。",
-      "GitHub 调整企业代码审查默认计费；开发团队需要提前核对预算与策略。",
-      "多 Agent 训练教程强调同等预算对照，避免把更多调用误判为协作收益。"
+      "机器人空间导航及三维生成模型提供新工具，实际部署质量与成本仍需测试。",
+      "开发工具修复 Agent 授权边界，团队需要检查历史许可和无人值守策略。",
+      "加拿大扩充算力基金，芯片限制则增加部分亚洲数据中心的供应与融资不确定性。",
+      "企业 Agent 安全投资持续出现，责任归属和动作追踪进入采购评估。"
     ]
   },
   "items": [
@@ -303,6 +303,44 @@
       "rank": 7
     },
     {
+      "id": 3906363788,
+      "title": "蚂蚁灵波开放 LingBot-Navi 机器人空间记忆导航",
+      "titleEn": "Robbyant releases LingBot-Navi spatial memory navigation",
+      "summary": "蚂蚁灵波的 LingBot-Navi 仓库于 11 月 26 日公开推理代码、模型权重与数据集，支持利用历史场景信息进行机器人导航。",
+      "change": "导航模型将可复用空间记忆、目标定位和路径预测组合到同一流程。",
+      "why": "具身团队可以评估跨任务复用地图，减少重复探索，但实机稳定性仍需验证。",
+      "watch": "观察真实场景的定位误差、跨任务成功率与设备部署要求。",
+      "source": "Robbyant",
+      "sources": [
+        "Robbyant"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Robbyant",
+          "url": "https://github.com/Robbyant/lingbot-navi",
+          "tier": 1
+        }
+      ],
+      "url": "https://github.com/Robbyant/lingbot-navi",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 92,
+      "tags": [
+        "蚂蚁灵波",
+        "机器人导航"
+      ],
+      "verification": "官方一手",
+      "summaryEn": "Robbyant released LingBot-Navi inference code, model weights and a dataset on November 26 for navigation using prior scene information.",
+      "changeEn": "The navigation workflow combines reusable spatial memory, object grounding and route prediction.",
+      "whyEn": "Robotics teams can evaluate memory reuse across tasks, while real-world reliability remains to be tested.",
+      "watchEn": "Watch localization errors, cross-task success rates and hardware requirements.",
+      "rank": 8
+    },
+    {
       "id": 3906363753,
       "title": "Anthropic 公测 Skills over MCP，开放后台任务和交互",
       "titleEn": "MCP servers can now ship skills, run tasks, and more with Claude",
@@ -339,7 +377,7 @@
         "Claude",
         "MCP"
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 3906363742,
@@ -379,7 +417,7 @@
         "智谱官方微博（新浪转载）",
         "本地AI"
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 3906363779,
@@ -417,7 +455,7 @@
       "changeEn": "The model builds on the earlier multimodal architecture and provides downloadable weights and deployment guidance.",
       "whyEn": "Open weights enable teams to assess self-hosted multimodal workflows, subject to licensing and hardware constraints.",
       "watchEn": "Watch independent task evaluations, memory requirements, and actual inference cost.",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 3906363769,
@@ -455,7 +493,7 @@
       "changeEn": "The release adds a new multilingual model generation in several sizes alongside an evaluation tool.",
       "whyEn": "Multiple sizes let developers compare resource requirements and translation quality for deployment.",
       "watchEn": "Watch independent language-pair benchmarks, inference costs, and production results.",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 3906363754,
@@ -494,7 +532,7 @@
         "Devin",
         "SWE-2.1"
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 3906363740,
@@ -528,7 +566,89 @@
         "Google",
         "产品"
       ],
-      "rank": 13
+      "rank": 14
+    },
+    {
+      "id": 3906363789,
+      "title": "腾讯推出 Hy3D 3.6 三维资产生成模型",
+      "titleEn": "Tencent releases Hy3D 3.6 for 3D asset generation",
+      "summary": "智通财经 11 月 27 日报道，腾讯推出 Hy3D 3.6，面向专业三维创作优化几何和 PBR 材质贴图，并通过腾讯云提供 API。",
+      "change": "新版本将重点放在高模几何和材质贴图生成，并接入具体创作平台。",
+      "why": "三维团队可评估生成资产的可编辑性与后处理成本；厂商性能判断需要独立测试。",
+      "watch": "观察模型资产拓扑质量、接口定价和专业工作流的真实采用情况。",
+      "source": "智通财经",
+      "sources": [
+        "智通财经"
+      ],
+      "sourceLinks": [
+        {
+          "name": "智通财经",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3688498",
+          "tier": 2
+        }
+      ],
+      "url": "https://cn.investing.com/news/stock-market-news/article-3688498",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "模型",
+      "region": "中国",
+      "impact": "关注",
+      "score": 90,
+      "tags": [
+        "腾讯",
+        "3D生成"
+      ],
+      "verification": "单一来源",
+      "summaryEn": "On November 27 Zhitong Finance reported that Tencent released Hy3D 3.6, targeting 3D geometry and PBR materials with an API on Tencent Cloud.",
+      "changeEn": "The new version focuses on high-detail geometry and material generation and is integrated into creative platforms.",
+      "whyEn": "3D teams can assess asset editability and cleanup effort, while the vendor's performance claims require independent tests.",
+      "watchEn": "Watch topology quality, API pricing and adoption in professional workflows.",
+      "rank": 15
+    },
+    {
+      "id": 3906363790,
+      "title": "GitHub Copilot CLI 收紧 MCP 工具授权范围",
+      "titleEn": "Copilot CLI narrows remembered MCP tool approvals",
+      "summary": "GitHub 于 11 月 27 日发布 Copilot CLI 1.0.117，修复 MCP 服务授权可能连带批准内置工具请求的问题。",
+      "change": "记住的 MCP 授权现在限定于所选服务，恢复会话后仍保留该范围。",
+      "why": "使用外部服务的开发团队可以更清晰地控制工具权限，减少跨工具误授权风险。",
+      "watch": "观察既有授权迁移、会话恢复和企业策略配置的行为。",
+      "source": "GitHub",
+      "sources": [
+        "GitHub",
+        "Code×Radar"
+      ],
+      "sourceLinks": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.117",
+          "tier": 1
+        },
+        {
+          "name": "Code×Radar",
+          "url": "https://codexradar.dev/changes/copilot-cli-1-0-117-tool-approval-scope/",
+          "tier": 2
+        }
+      ],
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.117",
+      "publishedAt": "2026-11-27T13:04:12.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "安全",
+      "region": "全球",
+      "impact": "关注",
+      "score": 90,
+      "tags": [
+        "GitHub",
+        "Copilot"
+      ],
+      "verification": "多源核验",
+      "summaryEn": "GitHub released Copilot CLI 1.0.117 on November 27, fixing a case where MCP server approval could also approve unrelated built-in requests.",
+      "changeEn": "Remembered MCP grants now remain scoped to the selected server when the session resumes.",
+      "whyEn": "Teams using external services can more clearly control tool permissions and reduce unintended cross-tool approval.",
+      "watchEn": "Watch migration of existing grants, resumed sessions and enterprise policy behavior.",
+      "rank": 16
     },
     {
       "id": 3906363780,
@@ -572,7 +692,7 @@
       "changeEn": "The release targets improvements in composition, lighting, and text rendering over the earlier design model.",
       "whyEn": "Design teams can test a self-hosted workflow, while text accuracy and hardware cost constrain practical use.",
       "watchEn": "Watch independent design evaluations, text editability, and deployment costs.",
-      "rank": 14
+      "rank": 17
     },
     {
       "id": 3906363782,
@@ -610,7 +730,7 @@
       "changeEn": "The existing document parser gains downloadable training data, adaptation guidance, and an inference acceleration component.",
       "whyEn": "Enterprises can evaluate adaptation on their own document types rather than relying only on generic results.",
       "watchEn": "Watch accuracy on complex tables and Chinese documents, serving throughput, and reproducibility.",
-      "rank": 15
+      "rank": 18
     },
     {
       "id": 3906363768,
@@ -648,7 +768,7 @@
       "changeEn": "The updated model is enabled for supported languages across meetings, conversations, and the voice API.",
       "whyEn": "Speech translation affects multilingual workflows, although latency improvements require independent testing.",
       "watchEn": "Watch for additional languages and real-world latency and translation error rates.",
-      "rank": 16
+      "rank": 19
     },
     {
       "id": 3906363755,
@@ -693,7 +813,7 @@
         "ERNIE",
         "开放权重"
       ],
-      "rank": 17
+      "rank": 20
     },
     {
       "id": 3906363743,
@@ -727,7 +847,7 @@
         "AMD",
         "算力"
       ],
-      "rank": 18
+      "rank": 21
     },
     {
       "id": 3906363725,
@@ -769,7 +889,83 @@
         "困惑度",
         "治理"
       ],
-      "rank": 19
+      "rank": 22
+    },
+    {
+      "id": 3906363791,
+      "title": "Qwen Code 0.28.7 调整工具调用限制",
+      "titleEn": "Qwen Code 0.28.7 changes tool-call limits",
+      "summary": "Qwen Code 于 11 月 26 日发布 0.28.7，取消默认的模型循环检测与工具调用次数上限，同时更新会话恢复能力。",
+      "change": "版本改变了长任务的默认停止机制，并允许团队自行配置明确的调用预算。",
+      "why": "无人值守任务需要重新设置调用上限，以免重复工具调用带来意外成本。",
+      "watch": "观察自动任务的调用预算、循环恢复和升级后的兼容性。",
+      "source": "Qwen",
+      "sources": [
+        "Qwen"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Qwen",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7",
+          "tier": 1
+        }
+      ],
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7",
+      "publishedAt": "2026-11-26T18:04:26.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "AI Coding",
+      "region": "中国",
+      "impact": "关注",
+      "score": 89,
+      "tags": [
+        "Qwen",
+        "Agent工程"
+      ],
+      "verification": "官方一手",
+      "summaryEn": "Qwen Code released version 0.28.7 on November 26, removing default model-loop detection and the tool-call ceiling while updating session recovery.",
+      "changeEn": "The release changes default stopping behavior for long tasks and lets teams configure an explicit tool-call budget.",
+      "whyEn": "Unattended runs need a reviewed call limit to avoid unexpected costs from repeated tool use.",
+      "watchEn": "Watch automation budgets, loop recovery and upgrade compatibility.",
+      "rank": 23
+    },
+    {
+      "id": 3906363794,
+      "title": "加拿大扩充 AI 算力基金并开放新一轮申请",
+      "titleEn": "Canada expands AI Compute Access Fund",
+      "summary": "加拿大政府于 11 月 26 日宣布为 AI Compute Access Fund 增加 7 亿加元，使基金总额达到 10 亿加元。",
+      "change": "新阶段增加对加拿大算力供应的支持，首轮定向申请面向健康和生命科学。",
+      "why": "算力补贴可能降低合资格企业开发和部署门槛，影响当地云资源需求。",
+      "watch": "观察申请资格、资金发放进度及本地算力供应是否跟上需求。",
+      "source": "Government of Canada",
+      "sources": [
+        "Government of Canada"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Government of Canada",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
+          "tier": 1
+        }
+      ],
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "算力",
+      "region": "全球",
+      "impact": "关注",
+      "score": 89,
+      "tags": [
+        "加拿大",
+        "AI算力"
+      ],
+      "verification": "官方一手",
+      "summaryEn": "Canada announced a 700 million Canadian dollar expansion of the AI Compute Access Fund on November 26, bringing its total to one billion Canadian dollars.",
+      "changeEn": "The next phase increases support for Canadian compute, with the first targeted call focused on health and life sciences.",
+      "whyEn": "Compute subsidies may lower development barriers for eligible firms and affect demand for local cloud capacity.",
+      "watchEn": "Watch eligibility, funding disbursement and whether domestic compute supply meets demand.",
+      "rank": 24
     },
     {
       "id": 3906363770,
@@ -807,7 +1003,7 @@
       "changeEn": "The npm library provides a shared way to test an API, skills, and documentation across agent configurations.",
       "whyEn": "Platform teams can use task-level evaluations to find where agents struggle with their interfaces.",
       "watchEn": "Watch how well the evaluations predict real development outcomes and whether judge bias affects scores.",
-      "rank": 20
+      "rank": 25
     },
     {
       "id": 3906363745,
@@ -841,7 +1037,51 @@
         "Claude",
         "安全"
       ],
-      "rank": 21
+      "rank": 26
+    },
+    {
+      "id": 3906363797,
+      "title": "Antigravity CLI 修复管理员权限策略绕过问题",
+      "titleEn": "Antigravity CLI fixes restored permission rules",
+      "summary": "Antigravity CLI 1.5.19 于 11 月 28 日修复已被管理员策略移除的“始终允许”规则在任务中重新出现的问题。",
+      "change": "新版本阻止已移除的授权规则在执行中再次自动批准本应受限的操作。",
+      "why": "企业若依赖集中权限策略约束 Agent，需要验证客户端版本和历史操作记录。",
+      "watch": "观察策略同步、已有会话授权和后续安全说明。",
+      "source": "Antigravity CLI",
+      "sources": [
+        "Antigravity CLI",
+        "Code×Radar"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Antigravity CLI",
+          "url": "https://github.com/google-antigravity/antigravity-cli/blob/main/CHANGELOG.md",
+          "tier": 1
+        },
+        {
+          "name": "Code×Radar",
+          "url": "https://codexradar.dev/changes/antigravity-cli-1-5-19-admin-policy-allow-rules/",
+          "tier": 2
+        }
+      ],
+      "url": "https://github.com/google-antigravity/antigravity-cli/blob/main/CHANGELOG.md",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "安全",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "tags": [
+        "Antigravity",
+        "Agent权限"
+      ],
+      "verification": "多源核验",
+      "summaryEn": "Antigravity CLI 1.5.19 fixed a case where permission rules removed by an administrator could return during a turn.",
+      "changeEn": "The update stops removed allow rules from automatically approving actions that policy should block or require approval for.",
+      "whyEn": "Enterprises relying on centralized agent permissions should verify client versions and review prior activity.",
+      "watchEn": "Watch policy synchronization, existing session grants and further security disclosures.",
+      "rank": 27
     },
     {
       "id": 3906363781,
@@ -879,7 +1119,7 @@
       "changeEn": "The system combines continuous audio-visual interaction with asynchronous task delegation.",
       "whyEn": "Background task execution during conversation offers a practical design to test in interactive assistants.",
       "watchEn": "Watch response latency during interruptions, task accuracy, and deployment resources.",
-      "rank": 22
+      "rank": 28
     },
     {
       "id": 3906363787,
@@ -917,7 +1157,7 @@
       "changeEn": "The default moves from member entitlement to organization billing for affected accounts, while existing explicit choices remain in place.",
       "whyEn": "Teams running frequent pull-request reviews should check billing ownership, budgets, and organization policies.",
       "watchEn": "Watch administrator billing choices and changes in AI Credits consumption.",
-      "rank": 23
+      "rank": 29
     },
     {
       "id": 3906363756,
@@ -956,7 +1196,7 @@
         "SenseNova",
         "多模态"
       ],
-      "rank": 24
+      "rank": 30
     },
     {
       "id": 3906363746,
@@ -990,7 +1230,7 @@
         "Google",
         "安全"
       ],
-      "rank": 25
+      "rank": 31
     },
     {
       "id": 3906363727,
@@ -1026,7 +1266,7 @@
         "工作树",
         "企业协作"
       ],
-      "rank": 26
+      "rank": 32
     },
     {
       "id": 3906363786,
@@ -1064,7 +1304,7 @@
       "changeEn": "Developers can access the configurations through the Responses API without a ChatGPT for Healthcare workspace.",
       "whyEn": "Healthcare application teams can assess evidence retrieval and citations while retaining professional review.",
       "watchEn": "Watch regional availability, privacy requirements, citation accuracy, and clinical validation.",
-      "rank": 27
+      "rank": 33
     },
     {
       "id": 3906363771,
@@ -1102,7 +1342,7 @@
       "changeEn": "Pax exposes coding, MCP, and observability as plugins, while the Harness supports custom agents.",
       "whyEn": "Composable capabilities and workspace interfaces give teams more options when building agent workflows.",
       "watchEn": "Watch plugin security configuration, environment compatibility, and the stability of the final API.",
-      "rank": 28
+      "rank": 34
     },
     {
       "id": 3906363757,
@@ -1141,7 +1381,7 @@
         "MAGI-2",
         "视频生成"
       ],
-      "rank": 29
+      "rank": 35
     },
     {
       "id": 3906363747,
@@ -1175,7 +1415,7 @@
         "Strands",
         "开源"
       ],
-      "rank": 30
+      "rank": 36
     },
     {
       "id": 3906363722,
@@ -1211,7 +1451,45 @@
         "蒸馏防护",
         "红队测试"
       ],
-      "rank": 31
+      "rank": 37
+    },
+    {
+      "id": 3906363792,
+      "title": "OpenCode 2.4.2 将网页访问授权限定到单站点",
+      "titleEn": "OpenCode 2.4.2 scopes web-fetch approvals to one site",
+      "summary": "OpenCode 2.4.2 于 11 月 26 日发布，将新建网页访问“始终允许”授权限定为单个站点。",
+      "change": "旧版的全网址授权不自动收窄；新版本还改变超时自动任务的失败处理。",
+      "why": "开发者需要检查历史授权和自动任务超时设置，避免继承过宽的访问范围。",
+      "watch": "观察旧授权清理、自动任务失败恢复和不同站点访问行为。",
+      "source": "OpenCode",
+      "sources": [
+        "OpenCode"
+      ],
+      "sourceLinks": [
+        {
+          "name": "OpenCode",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2",
+          "tier": 1
+        }
+      ],
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2",
+      "publishedAt": "2026-11-26T00:59:05.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "安全",
+      "region": "全球",
+      "impact": "关注",
+      "score": 86,
+      "tags": [
+        "OpenCode",
+        "权限管理"
+      ],
+      "verification": "官方一手",
+      "summaryEn": "OpenCode 2.4.2 was released on November 26 and scopes new persistent web-fetch approvals to a single site.",
+      "changeEn": "Approvals saved by older versions stay unchanged; the release also changes automation timeout handling.",
+      "whyEn": "Developers should review inherited permissions and automation timeouts to avoid overly broad access.",
+      "watchEn": "Watch removal of older grants, failed automation recovery and access across sites.",
+      "rank": 38
     },
     {
       "id": 3906363784,
@@ -1249,7 +1527,7 @@
       "changeEn": "The example uses shared rewards and a verifiable task while distinguishing collaboration from simply adding attempts.",
       "whyEn": "Teams can test agent communication and token costs against controlled baselines rather than assuming cooperation helps.",
       "watchEn": "Watch equal-budget comparisons against single agents and replication on more complex tasks.",
-      "rank": 32
+      "rank": 39
     },
     {
       "id": 3906363773,
@@ -1287,7 +1565,7 @@
       "changeEn": "The capacity is priced at half the on-demand rate and includes a five-minute drain window before reclamation.",
       "whyEn": "Interruptible experiments and batch work may cost less, depending on interruption and recovery overhead.",
       "watchEn": "Watch interruption frequency, recovery time, and capacity availability by region.",
-      "rank": 33
+      "rank": 40
     },
     {
       "id": 3906363758,
@@ -1326,7 +1604,45 @@
         "Agent",
         "搜索"
       ],
-      "rank": 34
+      "rank": 41
+    },
+    {
+      "id": 3906363796,
+      "title": "惠誉评估美国芯片限制对亚洲数据中心投资的影响",
+      "titleEn": "Fitch assesses chip restrictions on Asian data centers",
+      "summary": "路透社 11 月 26 日报道，惠誉认为美国更严格的芯片限制可能放慢亚洲数据中心投资并提高项目融资审查要求。",
+      "change": "评级机构将芯片供应和客户资格不确定性纳入对区域算力项目的风险判断。",
+      "why": "依赖高利用率的算力租赁商需评估芯片供给、客户合规和融资条件。",
+      "watch": "观察许可审批、建设项目延迟及运营商实际资本支出调整。",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/us-chip-curbs-will-slow-asia-data-center-investment-fitch-says-2026-11-26/",
+          "tier": 2
+        }
+      ],
+      "url": "https://www.reuters.com/world/asia-pacific/us-chip-curbs-will-slow-asia-data-center-investment-fitch-says-2026-11-26/",
+      "publishedAt": "2026-11-26T11:18:53.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "算力",
+      "region": "全球",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "AI芯片",
+        "数据中心"
+      ],
+      "verification": "单一来源",
+      "summaryEn": "Reuters reported on November 26 that Fitch expects tighter US chip restrictions to slow Asian data-center investment and increase financing scrutiny.",
+      "changeEn": "The ratings agency incorporated chip supply and customer eligibility uncertainty into its risk assessment for regional compute projects.",
+      "whyEn": "Compute providers dependent on high utilization must assess hardware supply, customer eligibility and financing terms.",
+      "watchEn": "Watch licensing decisions, project delays and operators' actual capital spending.",
+      "rank": 42
     },
     {
       "id": 3906363783,
@@ -1364,7 +1680,7 @@
       "changeEn": "The dashboard compares prompt processing and generation across model builds and quantization formats.",
       "whyEn": "Inspectable hardware measurements help teams compare local inference setups but do not replace workload-specific tests.",
       "watchEn": "Watch additional hardware coverage, long-context results, and quality losses from quantization.",
-      "rank": 35
+      "rank": 43
     },
     {
       "id": 3906363772,
@@ -1402,7 +1718,7 @@
       "changeEn": "Installed artifacts open in their own windows and request permission to interact with the computer.",
       "whyEn": "The feature could make generated tools easier to use repeatedly, subject to access controls and usage costs.",
       "watchEn": "Watch enterprise controls, connector permissions, and adoption of installed apps.",
-      "rank": 36
+      "rank": 44
     },
     {
       "id": 3906363776,
@@ -1446,7 +1762,7 @@
       "changeEn": "The company said the financing closed earlier in the year and outlined an expansion beyond oil and gas.",
       "whyEn": "Deployment value depends on integrating physics-informed diagnostics with plant data and maintenance workflows.",
       "watchEn": "Watch actual power-generation deployments, equipment coverage, and independent validation of diagnoses.",
-      "rank": 37
+      "rank": 45
     },
     {
       "id": 3906363759,
@@ -1485,7 +1801,7 @@
         "Agent",
         "Workflow"
       ],
-      "rank": 38
+      "rank": 46
     },
     {
       "id": 3906363728,
@@ -1521,7 +1837,45 @@
         "Agent Framework",
         "可观测性"
       ],
-      "rank": 39
+      "rank": 47
+    },
+    {
+      "id": 3906363793,
+      "title": "Zed 1.30.2 修复 Agent 文件修改确认提示",
+      "titleEn": "Zed 1.30.2 fixes agent file confirmation prompts",
+      "summary": "Zed 于 11 月 25 日发布 1.30.2，修复项目文件编辑未触发 always_confirm 提示的问题，并增加模型选项。",
+      "change": "文件编辑工具的确认规则恢复生效，同时 Git 提交信息生成支持单独选模型。",
+      "why": "依赖人工审查文件修改的团队应核对升级前后的权限行为和已有变更。",
+      "watch": "观察多工具权限链、项目文件提示和模型选择的兼容性。",
+      "source": "Zed",
+      "sources": [
+        "Zed"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Zed",
+          "url": "https://github.com/zed-industries/zed/releases/tag/v1.30.2",
+          "tier": 1
+        }
+      ],
+      "url": "https://github.com/zed-industries/zed/releases/tag/v1.30.2",
+      "publishedAt": "2026-11-25T17:43:29.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "AI Coding",
+      "region": "全球",
+      "impact": "关注",
+      "score": 84,
+      "tags": [
+        "Zed",
+        "Agent权限"
+      ],
+      "verification": "官方一手",
+      "summaryEn": "Zed released version 1.30.2 on November 25, fixing missing always_confirm prompts for agent edits to project files and adding model options.",
+      "changeEn": "Confirmation rules apply to file-edit tools again, and commit message generation gains a separate model selector.",
+      "whyEn": "Teams relying on human review should verify permission behavior and earlier changes across the upgrade.",
+      "watchEn": "Watch chained-tool permissions, project-file prompts and model selection compatibility.",
+      "rank": 48
     },
     {
       "id": 3906363774,
@@ -1559,7 +1913,7 @@
       "changeEn": "The previously previewed model is now generally available through AI.EMBED and AI.SIMILARITY.",
       "whyEn": "Data teams can generate embeddings in their query workflow without separately orchestrating a model service.",
       "watchEn": "Watch multilingual retrieval quality and the total slot consumption and query cost.",
-      "rank": 40
+      "rank": 49
     },
     {
       "id": 3906363775,
@@ -1597,7 +1951,7 @@
       "changeEn": "The update adds evaluation tooling and reproduction steps to a model released earlier.",
       "whyEn": "Embodied AI teams can inspect the evaluation workflow and reproduce experiments with fewer setup unknowns.",
       "watchEn": "Watch independent reproduction and the effort required to adapt to different robot platforms.",
-      "rank": 41
+      "rank": 50
     },
     {
       "id": 3906363760,
@@ -1636,7 +1990,7 @@
         "WorldGPT",
         "具身智能"
       ],
-      "rank": 42
+      "rank": 51
     },
     {
       "id": 3906363735,
@@ -1672,7 +2026,7 @@
         "音频理解",
         "Agent"
       ],
-      "rank": 43
+      "rank": 52
     },
     {
       "id": 3906363761,
@@ -1711,7 +2065,7 @@
         "Cosmos",
         "本地推理"
       ],
-      "rank": 44
+      "rank": 53
     },
     {
       "id": 3906363729,
@@ -1747,7 +2101,7 @@
         "Unsloth",
         "端侧AI"
       ],
-      "rank": 45
+      "rank": 54
     },
     {
       "id": 3906363723,
@@ -1783,7 +2137,7 @@
         "智能文档",
         "可追溯AI"
       ],
-      "rank": 46
+      "rank": 55
     },
     {
       "id": 3906363777,
@@ -1821,7 +2175,7 @@
       "changeEn": "The release keeps the earlier footprint and claims improvements in coding and multi-turn tool use.",
       "whyEn": "The smaller footprint supports evaluation for local deployment, while claimed gains need independent testing.",
       "watchEn": "Watch latency across hardware, task completion rates, and accuracy loss from quantization.",
-      "rank": 47
+      "rank": 56
     },
     {
       "id": 3906363762,
@@ -1860,7 +2214,7 @@
         "Agent安全",
         "沙箱"
       ],
-      "rank": 48
+      "rank": 57
     },
     {
       "id": 3906363751,
@@ -1896,7 +2250,7 @@
         "Codex",
         "会话恢复"
       ],
-      "rank": 49,
+      "rank": 58,
       "summaryEn": "OpenAI released Agents SDK v1.0.0-alpha.2 with resumable conversations and pending approvals across workers for Responses and Codex workflows.",
       "changeEn": "The SDK moves from short-lived agent runs toward persisted, recoverable execution state, including recovery of supported native Codex command and edit approvals.",
       "whyEn": "For production agent systems, recovery paths, approval continuity, tool filtering, and trace redaction are practical controls for reliability and governance, not just developer convenience.",
@@ -1936,7 +2290,7 @@
         "可观测性",
         "Agent安全"
       ],
-      "rank": 50
+      "rank": 59
     },
     {
       "id": 3906363724,
@@ -1972,7 +2326,7 @@
         "HyperPod",
         "推理路由"
       ],
-      "rank": 51
+      "rank": 60
     },
     {
       "id": 3906363763,
@@ -2011,7 +2365,7 @@
         "蛋白质设计",
         "科研"
       ],
-      "rank": 52
+      "rank": 61
     },
     {
       "id": 3906363736,
@@ -2047,7 +2401,7 @@
         "本地模型",
         "MoE"
       ],
-      "rank": 53
+      "rank": 62
     },
     {
       "id": 3906363764,
@@ -2086,7 +2440,7 @@
         "Agent",
         "数据库"
       ],
-      "rank": 54
+      "rank": 63
     },
     {
       "id": 3906363731,
@@ -2122,7 +2476,45 @@
         "API",
         "模型供给"
       ],
-      "rank": 55
+      "rank": 64
+    },
+    {
+      "id": 3906363795,
+      "title": "Dante Security 获 1000 万美元种子融资",
+      "titleEn": "Dante Security raises seed funding for AI agent security",
+      "summary": "Ctech 于 11 月 24 日报道，Dante Security 获得 NFX 领投的 1000 万美元种子融资，开发企业 Agent 活动监控平台。",
+      "change": "公司披露融资并提出将 Agent 操作与负责员工关联的产品方案。",
+      "why": "企业部署 Agent 时，操作追踪和责任归属可能影响现有安全治理流程。",
+      "watch": "观察产品是否正式商用、权限覆盖和客户部署案例。",
+      "source": "CTech",
+      "sources": [
+        "CTech"
+      ],
+      "sourceLinks": [
+        {
+          "name": "CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/h18nob7kml",
+          "tier": 2
+        }
+      ],
+      "url": "https://www.calcalistech.com/ctechnews/article/h18nob7kml",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-11-28T23:43:56.530Z",
+      "category": "资本",
+      "region": "全球",
+      "impact": "关注",
+      "score": 79,
+      "tags": [
+        "Dante Security",
+        "Agent安全"
+      ],
+      "verification": "单一来源",
+      "summaryEn": "Ctech reported on November 24 that Dante Security raised a 10 million dollar seed round led by NFX for enterprise agent activity monitoring.",
+      "changeEn": "The company disclosed funding and described a platform linking agent actions to responsible employees.",
+      "whyEn": "Action tracing and ownership can affect how enterprises govern agents with access to business systems.",
+      "watchEn": "Watch commercial availability, permission coverage and customer deployments.",
+      "rank": 65
     },
     {
       "id": 3906363785,
@@ -2160,7 +2552,7 @@
       "changeEn": "The proposed investment supports product development, Gulf expansion, and planned entry into the US market.",
       "whyEn": "The agreement signals funding interest in customer-experience AI but does not establish that expansion goals have been met.",
       "watchEn": "Watch closing of the investment, customer deployments, and progress toward US market entry.",
-      "rank": 56
+      "rank": 66
     },
     {
       "id": 3906363765,
@@ -2199,7 +2591,7 @@
         "Rust",
         "工程实践"
       ],
-      "rank": 57
+      "rank": 67
     },
     {
       "id": 3906363750,
@@ -2233,7 +2625,7 @@
         "AWS",
         "AI Coding"
       ],
-      "rank": 58
+      "rank": 68
     },
     {
       "id": 3906363737,
@@ -2269,7 +2661,7 @@
         "Trace",
         "企业部署"
       ],
-      "rank": 59
+      "rank": 69
     },
     {
       "id": 3906363732,
@@ -2305,7 +2697,7 @@
         "Agent状态",
         "开源"
       ],
-      "rank": 60
+      "rank": 70
     },
     {
       "id": 3906363766,
@@ -2344,7 +2736,7 @@
         "MCP",
         "AI Gateway"
       ],
-      "rank": 61
+      "rank": 71
     },
     {
       "id": 3906363744,
@@ -2378,7 +2770,7 @@
         "GitHub",
         "AI Coding"
       ],
-      "rank": 62
+      "rank": 72
     },
     {
       "id": 3906363738,
@@ -2414,7 +2806,7 @@
         "RoboTrack",
         "开源评测"
       ],
-      "rank": 63
+      "rank": 73
     },
     {
       "id": 3906363767,
@@ -2453,7 +2845,7 @@
         "世界模型",
         "仿真"
       ],
-      "rank": 64
+      "rank": 74
     },
     {
       "id": 3906363749,
@@ -2487,7 +2879,7 @@
         "TechNode",
         "研究"
       ],
-      "rank": 65
+      "rank": 75
     },
     {
       "id": 3906363733,
@@ -2523,7 +2915,7 @@
         "Cursor",
         "开源"
       ],
-      "rank": 66
+      "rank": 76
     }
   ]
 }
