@@ -87,7 +87,7 @@ The default workflow needs no database, always-on backend or separate OpenAI API
 
 ## Daily updates
 
-The cloud task is the sole daily content writer. It researches the previous 24 hours, scans for missed developments since the last successful update, and merges the results into a rolling seven-day snapshot of up to 80 events.
+The cloud task is the sole daily content writer. It researches the previous 24 hours, scans for missed developments since the last successful update, and merges results into a rolling seven-day snapshot of up to 200 events. The window uses stable first-seen times; older discoveries retain their actual publication dates. Unchanged historical links and missing archive translations are maintenance work, rather than daily publishing prerequisites. Candidate and source counters describe this research pass, not the entire retained archive.
 
 The editorial target is normally 12–20 new independent events. A sparse research pass should expand its search before stopping. Older discoveries keep their real publication dates, and event targets never justify invented stories.
 

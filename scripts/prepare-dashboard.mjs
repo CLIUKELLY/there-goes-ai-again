@@ -34,9 +34,12 @@ const stableId = (value) => {
   return Math.abs(hash >>> 0);
 };
 
-if (!Array.isArray(input.items) || input.items.length < 1 || input.items.length > 80) {
-  fail('items 必须包含 1–80 个事件');
+const schema = JSON.parse(await fs.readFile(path.join(root, 'config/dashboard.schema.json'), 'utf8'));
+const maxItems = schema.properties.items.maxItems;
+if (!Array.isArray(input.items) || input.items.length < 1 || input.items.length > maxItems) {
+  fail(`items 必须包含 1–${maxItems} 个事件`);
 }
+if (!Number.isInteger(input.stats?.rawSignals) || input.stats.rawSignals < 0) fail('stats.rawSignals 必须是本轮实际记录的非负整数');
 
 const seenUrls = new Set();
 const categories = new Set(['本地AI', '模型', 'AI Coding', '算力', '研究', '产品', '资本', '安全', '开源']);
@@ -143,7 +146,7 @@ const normalized = {
       },
   mode: requiredString(input.mode, 'mode'),
   stats: {
-    rawSignals: Math.max(items.length, Math.round(Number(input.stats?.rawSignals) || items.length)),
+    rawSignals: input.stats.rawSignals,
     events: items.length,
     chinaRatio: Math.round(chinaCount / items.length * 100),
     highImpact: items.filter((item) => item.impact === '突发' || item.impact === '高影响').length,
