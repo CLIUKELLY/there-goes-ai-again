@@ -1,33 +1,33 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T16:08:51.157Z",
-  "contentUpdatedAt": "2026-11-30T16:08:51.157Z",
+  "generatedAt": "2026-11-30T23:44:23.488Z",
+  "contentUpdatedAt": "2026-11-30T23:44:23.488Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-11-30T16:08:51.157Z"
+    "lastSuccessfulAt": "2026-11-30T23:44:23.488Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
     "rawSignals": 10,
-    "events": 72,
-    "chinaRatio": 32,
-    "highImpact": 11
+    "events": 76,
+    "chinaRatio": 30,
+    "highImpact": 14
   },
   "sourceHealth": {
-    "attempted": 14,
-    "healthy": 13,
-    "officialHealthy": 8,
+    "attempted": 15,
+    "healthy": 14,
+    "officialHealthy": 13,
     "failed": [
-      "Pandaily Qwen-Audio-Jev 报道页面未返回可读正文"
+      "Magica 的 Kimi for Science 报道页面无法打开"
     ]
   },
   "brief": {
-    "title": "前沿模型研发节奏与 Agent 安全成为焦点",
+    "title": "多模态检索、企业 Agent 与算力供应更新",
     "bullets": [
-      "Anthropic 宣布试行前沿模型研究等待期，同时主动推迟下一轮模型预训练。",
-      "MCP 服务器修复多项安全漏洞，部署团队应检查所用组件版本。",
-      "音频决策、医疗多模态和具身系统提供新工具，实际精度与部署成本仍需验证。",
-      "Qwen Code 补充故障恢复能力，长任务中的上下文连续性值得实测。"
+      "Mistral 和 Ai2 开放新模型及相关代码，分别面向多模态检索和小模型研究。",
+      "AWS 公布 Agent 协作办公工具预览计划，具体开放范围和价格仍待确认。",
+      "NVIDIA 与伙伴公布分阶段部署计划，新增算力的实际交付需要持续核查。",
+      "Qwen Code 和 OpenCode 更新代码验证、工作树及技能授权能力。"
     ]
   },
   "items": [
@@ -111,6 +111,45 @@
       "rank": 2
     },
     {
+      "id": 3906363806,
+      "title": "Mistral 开放多模态检索模型 Clipstral",
+      "titleEn": "Introducing Mistral Multimodal Embed",
+      "summary": "Mistral 11月30日发布开放权重的 Clipstral，将图片、视频和多语言文本映射到同一向量空间，提供模型权重与推理代码。",
+      "summaryEn": "On November 30, Mistral released Clipstral, an open-weight model that maps images, video and multilingual text into a shared embedding space, with weights and inference code.",
+      "change": "新增约12亿参数的统一多模态嵌入模型，支持图文及视频检索。",
+      "changeEn": "The new roughly 1.2-billion-parameter embedding model supports unified image, video and text retrieval.",
+      "why": "开发团队可用同一模型构建跨模态搜索和数据筛选，并评估私有化部署。",
+      "whyEn": "Developers can evaluate a single model for cross-modal search, dataset curation and private deployment.",
+      "watch": "观察独立检索评测、不同语言效果和实际硬件成本。",
+      "watchEn": "Watch independent retrieval evaluations, multilingual performance and deployment hardware costs.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "category": "模型",
+      "region": "全球",
+      "impact": "高影响",
+      "score": 95,
+      "tags": [
+        "Mistral",
+        "多模态",
+        "检索"
+      ],
+      "source": "Mistral",
+      "sources": [
+        "Mistral"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "tier": 1
+        }
+      ],
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "firstSeenAt": "2026-11-30T23:44:23.488Z",
+      "publishedPrecision": "date",
+      "verification": "官方一手",
+      "rank": 3
+    },
+    {
       "id": 3906363741,
       "title": "Amazon 签约收购 Decart 推理优化技术并吸纳团队",
       "titleEn": "Amazon to purchase Decart's AI optimization technology to advance chip and model innovation for customers",
@@ -142,7 +181,7 @@
         "Amazon",
         "资本"
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": 3906363778,
@@ -186,7 +225,7 @@
       "changeEn": "The project expanded from training support to full code and draft weights for additional target models.",
       "whyEn": "Inference teams can evaluate speculative decoding for long contexts; reported speedups depend on hardware and workload.",
       "watchEn": "Watch throughput, acceptance rates, and compatibility across serving frameworks.",
-      "rank": 4
+      "rank": 5
     },
     {
       "id": 3906363752,
@@ -225,7 +264,7 @@
         "MCP",
         "Workspace"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 3906363748,
@@ -259,7 +298,7 @@
         "OpenAI",
         "安全"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 3906363734,
@@ -295,7 +334,52 @@
         "ChatGPT",
         "模型安全"
       ],
-      "rank": 7
+      "rank": 8
+    },
+    {
+      "id": 3906363809,
+      "title": "NVIDIA 与伙伴规划在以色列分阶段部署逾20万颗 GPU",
+      "titleEn": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+      "summary": "NVIDIA 11月30日宣布与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，计划到2030年分阶段在以色列部署超过20万颗 GPU。",
+      "summaryEn": "On November 30, NVIDIA and partners announced plans to deploy more than 200,000 GPUs in Israel in phases through 2030.",
+      "change": "多家运营商计划扩充本地 Blackwell 与 Rubin 算力，建设仍将分阶段推进。",
+      "changeEn": "Multiple operators plan to expand local Blackwell and Rubin capacity through phased deployments.",
+      "why": "本地训练与推理算力供给可能扩大，实际可用性取决于各项目交付。",
+      "whyEn": "Local training and inference capacity could expand, depending on delivery of the individual projects.",
+      "watch": "观察项目落地时间、各设施投运规模以及客户获得算力的条件。",
+      "watchEn": "Watch commissioning dates, capacity delivered at each site and customer access terms.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "category": "算力",
+      "region": "全球",
+      "impact": "高影响",
+      "score": 93,
+      "tags": [
+        "NVIDIA",
+        "GPU",
+        "算力"
+      ],
+      "source": "NVIDIA",
+      "sources": [
+        "NVIDIA",
+        "Associated Press"
+      ],
+      "sourceLinks": [
+        {
+          "name": "NVIDIA",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
+          "tier": 1
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
+          "tier": 2
+        }
+      ],
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
+      "firstSeenAt": "2026-11-30T23:44:23.488Z",
+      "publishedPrecision": "date",
+      "verification": "多源核验",
+      "rank": 9
     },
     {
       "id": 3906363788,
@@ -333,7 +417,7 @@
       "changeEn": "The navigation workflow combines reusable spatial memory, object grounding and route prediction.",
       "whyEn": "Robotics teams can evaluate memory reuse across tasks, while real-world reliability remains to be tested.",
       "watchEn": "Watch localization errors, cross-task success rates and hardware requirements.",
-      "rank": 8
+      "rank": 10
     },
     {
       "id": 3906363753,
@@ -372,7 +456,7 @@
         "Claude",
         "MCP"
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "id": 3906363742,
@@ -412,7 +496,46 @@
         "智谱官方微博（新浪转载）",
         "本地AI"
       ],
-      "rank": 10
+      "rank": 12
+    },
+    {
+      "id": 3906363808,
+      "title": "AWS Quick 推出面向 Agent 协作的文档套件",
+      "titleEn": "AWS Quick AI-native productivity tools",
+      "summary": "AWS 11月30日宣布 Quick Docs、Sheets 和 Slides：Docs 计划12月开放预览，Sheets 与 Slides 计划2027年1月预览。",
+      "summaryEn": "On November 30, AWS announced Quick Docs, Sheets and Slides, with Docs preview planned for December and Sheets and Slides preview for January 2027.",
+      "change": "Quick 从工作助手扩展到可由人和 Agent 共同编辑的文档、表格与演示文稿。",
+      "changeEn": "Quick is expanding from an assistant into documents, spreadsheets and presentations designed for collaboration with agents.",
+      "why": "企业可评估 Agent 在办公文件中的数据连接和建议式编辑，但具体权限和效果需要试用确认。",
+      "whyEn": "Enterprises can assess connected data and agent-suggested edits in documents, subject to testing permissions and real-world performance.",
+      "watch": "观察预览开放范围、价格、数据访问权限与现有办公文件兼容性。",
+      "watchEn": "Watch preview access, pricing, data permissions and compatibility with existing office files.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "高影响",
+      "score": 92,
+      "tags": [
+        "AWS",
+        "Agent",
+        "办公"
+      ],
+      "source": "AWS",
+      "sources": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "name": "AWS",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "tier": 1
+        }
+      ],
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "firstSeenAt": "2026-11-30T23:44:23.488Z",
+      "publishedPrecision": "date",
+      "verification": "官方一手",
+      "rank": 13
     },
     {
       "id": 3906363779,
@@ -450,7 +573,7 @@
       "changeEn": "The model builds on the earlier multimodal architecture and provides downloadable weights and deployment guidance.",
       "whyEn": "Open weights enable teams to assess self-hosted multimodal workflows, subject to licensing and hardware constraints.",
       "watchEn": "Watch independent task evaluations, memory requirements, and actual inference cost.",
-      "rank": 11
+      "rank": 14
     },
     {
       "id": 3906363769,
@@ -488,7 +611,7 @@
       "changeEn": "The release adds a new multilingual model generation in several sizes alongside an evaluation tool.",
       "whyEn": "Multiple sizes let developers compare resource requirements and translation quality for deployment.",
       "watchEn": "Watch independent language-pair benchmarks, inference costs, and production results.",
-      "rank": 12
+      "rank": 15
     },
     {
       "id": 3906363754,
@@ -527,7 +650,7 @@
         "Devin",
         "SWE-2.1"
       ],
-      "rank": 13
+      "rank": 16
     },
     {
       "id": 3906363740,
@@ -561,7 +684,7 @@
         "Google",
         "产品"
       ],
-      "rank": 14
+      "rank": 17
     },
     {
       "id": 3906363799,
@@ -606,7 +729,7 @@
         "音频",
         "开源"
       ],
-      "rank": 15
+      "rank": 18
     },
     {
       "id": 3906363789,
@@ -644,7 +767,7 @@
       "changeEn": "The new version focuses on high-detail geometry and material generation and is integrated into creative platforms.",
       "whyEn": "3D teams can assess asset editability and cleanup effort, while the vendor's performance claims require independent tests.",
       "watchEn": "Watch topology quality, API pricing and adoption in professional workflows.",
-      "rank": 16
+      "rank": 19
     },
     {
       "id": 3906363790,
@@ -688,7 +811,7 @@
       "changeEn": "Remembered MCP grants now remain scoped to the selected server when the session resumes.",
       "whyEn": "Teams using external services can more clearly control tool permissions and reduce unintended cross-tool approval.",
       "watchEn": "Watch migration of existing grants, resumed sessions and enterprise policy behavior.",
-      "rank": 17
+      "rank": 20
     },
     {
       "id": 3906363780,
@@ -732,7 +855,7 @@
       "changeEn": "The release targets improvements in composition, lighting, and text rendering over the earlier design model.",
       "whyEn": "Design teams can test a self-hosted workflow, while text accuracy and hardware cost constrain practical use.",
       "watchEn": "Watch independent design evaluations, text editability, and deployment costs.",
-      "rank": 18
+      "rank": 21
     },
     {
       "id": 3906363782,
@@ -770,7 +893,7 @@
       "changeEn": "The existing document parser gains downloadable training data, adaptation guidance, and an inference acceleration component.",
       "whyEn": "Enterprises can evaluate adaptation on their own document types rather than relying only on generic results.",
       "watchEn": "Watch accuracy on complex tables and Chinese documents, serving throughput, and reproducibility.",
-      "rank": 19
+      "rank": 22
     },
     {
       "id": 3906363768,
@@ -808,7 +931,7 @@
       "changeEn": "The updated model is enabled for supported languages across meetings, conversations, and the voice API.",
       "whyEn": "Speech translation affects multilingual workflows, although latency improvements require independent testing.",
       "watchEn": "Watch for additional languages and real-world latency and translation error rates.",
-      "rank": 20
+      "rank": 23
     },
     {
       "id": 3906363755,
@@ -853,7 +976,7 @@
         "ERNIE",
         "开放权重"
       ],
-      "rank": 21
+      "rank": 24
     },
     {
       "id": 3906363743,
@@ -887,7 +1010,7 @@
         "AMD",
         "算力"
       ],
-      "rank": 22
+      "rank": 25
     },
     {
       "id": 3906363800,
@@ -926,7 +1049,46 @@
         "安全",
         "Agent"
       ],
-      "rank": 23
+      "rank": 26
+    },
+    {
+      "id": 3906363807,
+      "title": "Ai2 开放五款 Olmicro 小模型及训练过程",
+      "titleEn": "Introducing Olmicro: Small, efficient hybrid models",
+      "summary": "Ai2 11月30日发布五款 Olmicro 基础语言模型，规模从2.75亿至27亿参数，并公开训练数据、代码和中间检查点。",
+      "summaryEn": "On November 30, Ai2 released five Olmicro base language models ranging from 275 million to 2.7 billion parameters, along with training data, code and checkpoints.",
+      "change": "同一混合架构训练方案覆盖五种规模，模型支持最长64K上下文。",
+      "changeEn": "A shared hybrid training recipe now spans five model sizes, each supporting context lengths up to 64K.",
+      "why": "开放中间检查点帮助研究者在较小资源条件下比较训练方法与能力形成。",
+      "whyEn": "Open intermediate checkpoints allow researchers to compare training methods and capability development at smaller scale.",
+      "watch": "观察外部复现实验、后训练表现和不同硬件的实际资源占用。",
+      "watchEn": "Watch external replications, post-training results and resource requirements across hardware.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "category": "研究",
+      "region": "全球",
+      "impact": "关注",
+      "score": 90,
+      "tags": [
+        "Ai2",
+        "开源",
+        "小模型"
+      ],
+      "source": "Ai2",
+      "sources": [
+        "Ai2"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ai2",
+          "url": "https://allenai.org/blog/olmicro",
+          "tier": 1
+        }
+      ],
+      "url": "https://allenai.org/blog/olmicro",
+      "firstSeenAt": "2026-11-30T23:44:23.488Z",
+      "publishedPrecision": "date",
+      "verification": "官方一手",
+      "rank": 27
     },
     {
       "id": 3906363791,
@@ -964,7 +1126,7 @@
       "changeEn": "The release changes default stopping behavior for long tasks and lets teams configure an explicit tool-call budget.",
       "whyEn": "Unattended runs need a reviewed call limit to avoid unexpected costs from repeated tool use.",
       "watchEn": "Watch automation budgets, loop recovery and upgrade compatibility.",
-      "rank": 24
+      "rank": 28
     },
     {
       "id": 3906363794,
@@ -1002,7 +1164,7 @@
       "changeEn": "The next phase increases support for Canadian compute, with the first targeted call focused on health and life sciences.",
       "whyEn": "Compute subsidies may lower development barriers for eligible firms and affect demand for local cloud capacity.",
       "watchEn": "Watch eligibility, funding disbursement and whether domestic compute supply meets demand.",
-      "rank": 25
+      "rank": 29
     },
     {
       "id": 3906363770,
@@ -1040,7 +1202,7 @@
       "changeEn": "The npm library provides a shared way to test an API, skills, and documentation across agent configurations.",
       "whyEn": "Platform teams can use task-level evaluations to find where agents struggle with their interfaces.",
       "watchEn": "Watch how well the evaluations predict real development outcomes and whether judge bias affects scores.",
-      "rank": 26
+      "rank": 30
     },
     {
       "id": 3906363745,
@@ -1074,20 +1236,20 @@
         "Claude",
         "安全"
       ],
-      "rank": 27
+      "rank": 31
     },
     {
       "id": 3906363801,
-      "title": "Qwen Code 0.29.0 加入故障恢复与跨工作树记忆",
-      "titleEn": "Qwen Code v0.29.0 release",
-      "summary": "Qwen Code 于11月28日发布 0.29.0：托管会话可在 Broker 故障切换后恢复，工作区记忆可跨任务工作树保留。",
-      "summaryEn": "Qwen Code released version 0.29.0 on November 28, adding managed-turn recovery after broker failover and workspace memory across task worktrees.",
-      "change": "新版增强托管执行故障恢复，并允许工作区记忆跨任务工作树保留。",
-      "changeEn": "The release adds recovery for interrupted managed turns and preserves workspace memory across task worktrees.",
-      "why": "长任务开发团队可评估故障恢复及上下文延续能力，减少手工重建任务状态的成本。",
-      "whyEn": "Teams running long coding tasks can assess whether recovery and retained context reduce manual restarts.",
-      "watch": "观察故障切换后的恢复成功率，以及多工作树场景中记忆是否隔离正确。",
-      "watchEn": "Measure recovery success after failover and verify correct memory boundaries across worktrees.",
+      "title": "Qwen Code 更新 PR 检查及工作树配置",
+      "titleEn": "Qwen Code adds PR verification and workspace controls",
+      "summary": "Qwen Code 0.29.1 于11月29日发布，新增 PR 自动修复审计选项、验证环境功能与工作树目录配置；0.29.0 则增强了托管任务恢复。",
+      "summaryEn": "Qwen Code 0.29.1, released November 29, adds PR autofix audits, verification environment features and worktree directory settings; version 0.29.0 improved managed-turn recovery.",
+      "change": "在故障恢复和跨工作树记忆之外，新版扩展 PR 审计与验证流程。",
+      "changeEn": "Building on recovery and cross-worktree memory, the new release extends PR audit and verification workflows.",
+      "why": "开发团队可评估受控验证、自动修复与任务恢复是否适合已有代码审查流程。",
+      "whyEn": "Development teams can assess controlled verification, autofix and task recovery in existing code review workflows.",
+      "watch": "观察不同虚拟化环境中的验证可靠性，以及自动修复的权限边界。",
+      "watchEn": "Watch verification reliability across virtualization environments and permission boundaries for autofix.",
       "verification": "官方一手",
       "source": "Qwen Code",
       "sources": [
@@ -1097,6 +1259,11 @@
         {
           "name": "Qwen Code",
           "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+          "tier": 1
+        },
+        {
+          "name": "Qwen Code",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
           "tier": 1
         }
       ],
@@ -1113,7 +1280,7 @@
         "AI Coding",
         "Agent"
       ],
-      "rank": 28
+      "rank": 32
     },
     {
       "id": 3906363797,
@@ -1157,7 +1324,7 @@
       "changeEn": "The update stops removed allow rules from automatically approving actions that policy should block or require approval for.",
       "whyEn": "Enterprises relying on centralized agent permissions should verify client versions and review prior activity.",
       "watchEn": "Watch policy synchronization, existing session grants and further security disclosures.",
-      "rank": 29
+      "rank": 33
     },
     {
       "id": 3906363781,
@@ -1195,7 +1362,7 @@
       "changeEn": "The system combines continuous audio-visual interaction with asynchronous task delegation.",
       "whyEn": "Background task execution during conversation offers a practical design to test in interactive assistants.",
       "watchEn": "Watch response latency during interruptions, task accuracy, and deployment resources.",
-      "rank": 30
+      "rank": 34
     },
     {
       "id": 3906363787,
@@ -1233,7 +1400,7 @@
       "changeEn": "The default moves from member entitlement to organization billing for affected accounts, while existing explicit choices remain in place.",
       "whyEn": "Teams running frequent pull-request reviews should check billing ownership, budgets, and organization policies.",
       "watchEn": "Watch administrator billing choices and changes in AI Credits consumption.",
-      "rank": 31
+      "rank": 35
     },
     {
       "id": 3906363756,
@@ -1272,7 +1439,7 @@
         "SenseNova",
         "多模态"
       ],
-      "rank": 32
+      "rank": 36
     },
     {
       "id": 3906363746,
@@ -1306,7 +1473,7 @@
         "Google",
         "安全"
       ],
-      "rank": 33
+      "rank": 37
     },
     {
       "id": 3906363786,
@@ -1344,7 +1511,7 @@
       "changeEn": "Developers can access the configurations through the Responses API without a ChatGPT for Healthcare workspace.",
       "whyEn": "Healthcare application teams can assess evidence retrieval and citations while retaining professional review.",
       "watchEn": "Watch regional availability, privacy requirements, citation accuracy, and clinical validation.",
-      "rank": 34
+      "rank": 38
     },
     {
       "id": 3906363771,
@@ -1382,7 +1549,7 @@
       "changeEn": "Pax exposes coding, MCP, and observability as plugins, while the Harness supports custom agents.",
       "whyEn": "Composable capabilities and workspace interfaces give teams more options when building agent workflows.",
       "watchEn": "Watch plugin security configuration, environment compatibility, and the stability of the final API.",
-      "rank": 35
+      "rank": 39
     },
     {
       "id": 3906363757,
@@ -1421,7 +1588,7 @@
         "MAGI-2",
         "视频生成"
       ],
-      "rank": 36
+      "rank": 40
     },
     {
       "id": 3906363747,
@@ -1455,7 +1622,7 @@
         "Strands",
         "开源"
       ],
-      "rank": 37
+      "rank": 41
     },
     {
       "id": 3906363802,
@@ -1500,16 +1667,16 @@
         "医疗AI",
         "多模态"
       ],
-      "rank": 38
+      "rank": 42
     },
     {
       "id": 3906363792,
-      "title": "OpenCode 2.4.2 将网页访问授权限定到单站点",
-      "titleEn": "OpenCode 2.4.2 scopes web-fetch approvals to one site",
-      "summary": "OpenCode 2.4.2 于 11 月 26 日发布，将新建网页访问“始终允许”授权限定为单个站点。",
-      "change": "旧版的全网址授权不自动收窄；新版本还改变超时自动任务的失败处理。",
-      "why": "开发者需要检查历史授权和自动任务超时设置，避免继承过宽的访问范围。",
-      "watch": "观察旧授权清理、自动任务失败恢复和不同站点访问行为。",
+      "title": "OpenCode 扩展桌面自动化与 MCP 技能授权",
+      "titleEn": "OpenCode desktop automations and MCP skill approvals",
+      "summary": "OpenCode 2.4.3 于11月29日发布，桌面端可查看并管理自动化，同时为 MCP 技能加入按版本审批提示。",
+      "change": "继2.4.2限定网页访问授权范围后，2.4.3进一步完善技能授权与自动化管理。",
+      "why": "团队可以更清楚地控制第三方技能加载，并在桌面端管理已有自动化。",
+      "watch": "观察 MCP 技能更新时的审批体验，以及多服务器自动化状态同步的可靠性。",
       "source": "OpenCode",
       "sources": [
         "OpenCode"
@@ -1518,6 +1685,11 @@
         {
           "name": "OpenCode",
           "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2",
+          "tier": 1
+        },
+        {
+          "name": "OpenCode",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
           "tier": 1
         }
       ],
@@ -1534,11 +1706,11 @@
         "权限管理"
       ],
       "verification": "官方一手",
-      "summaryEn": "OpenCode 2.4.2 was released on November 26 and scopes new persistent web-fetch approvals to a single site.",
-      "changeEn": "Approvals saved by older versions stay unchanged; the release also changes automation timeout handling.",
-      "whyEn": "Developers should review inherited permissions and automation timeouts to avoid overly broad access.",
-      "watchEn": "Watch removal of older grants, failed automation recovery and access across sites.",
-      "rank": 39
+      "summaryEn": "OpenCode 2.4.3, released November 29, adds desktop automation management and per-version approval prompts for MCP skills.",
+      "changeEn": "Following the 2.4.2 web permission scope change, version 2.4.3 adds skill approval and automation management.",
+      "whyEn": "Teams gain finer control over third-party skill loading and can manage automations from the desktop.",
+      "watchEn": "Watch approval behavior on MCP skill updates and status synchronization across servers.",
+      "rank": 43
     },
     {
       "id": 3906363784,
@@ -1576,7 +1748,7 @@
       "changeEn": "The example uses shared rewards and a verifiable task while distinguishing collaboration from simply adding attempts.",
       "whyEn": "Teams can test agent communication and token costs against controlled baselines rather than assuming cooperation helps.",
       "watchEn": "Watch equal-budget comparisons against single agents and replication on more complex tasks.",
-      "rank": 40
+      "rank": 44
     },
     {
       "id": 3906363773,
@@ -1614,7 +1786,7 @@
       "changeEn": "The capacity is priced at half the on-demand rate and includes a five-minute drain window before reclamation.",
       "whyEn": "Interruptible experiments and batch work may cost less, depending on interruption and recovery overhead.",
       "watchEn": "Watch interruption frequency, recovery time, and capacity availability by region.",
-      "rank": 41
+      "rank": 45
     },
     {
       "id": 3906363758,
@@ -1653,7 +1825,7 @@
         "Agent",
         "搜索"
       ],
-      "rank": 42
+      "rank": 46
     },
     {
       "id": 3906363803,
@@ -1692,7 +1864,7 @@
         "具身智能",
         "Agent"
       ],
-      "rank": 43
+      "rank": 47
     },
     {
       "id": 3906363796,
@@ -1730,7 +1902,7 @@
       "changeEn": "The ratings agency incorporated chip supply and customer eligibility uncertainty into its risk assessment for regional compute projects.",
       "whyEn": "Compute providers dependent on high utilization must assess hardware supply, customer eligibility and financing terms.",
       "watchEn": "Watch licensing decisions, project delays and operators' actual capital spending.",
-      "rank": 44
+      "rank": 48
     },
     {
       "id": 3906363783,
@@ -1768,7 +1940,7 @@
       "changeEn": "The dashboard compares prompt processing and generation across model builds and quantization formats.",
       "whyEn": "Inspectable hardware measurements help teams compare local inference setups but do not replace workload-specific tests.",
       "watchEn": "Watch additional hardware coverage, long-context results, and quality losses from quantization.",
-      "rank": 45
+      "rank": 49
     },
     {
       "id": 3906363772,
@@ -1806,7 +1978,7 @@
       "changeEn": "Installed artifacts open in their own windows and request permission to interact with the computer.",
       "whyEn": "The feature could make generated tools easier to use repeatedly, subject to access controls and usage costs.",
       "watchEn": "Watch enterprise controls, connector permissions, and adoption of installed apps.",
-      "rank": 46
+      "rank": 50
     },
     {
       "id": 3906363776,
@@ -1850,7 +2022,7 @@
       "changeEn": "The company said the financing closed earlier in the year and outlined an expansion beyond oil and gas.",
       "whyEn": "Deployment value depends on integrating physics-informed diagnostics with plant data and maintenance workflows.",
       "watchEn": "Watch actual power-generation deployments, equipment coverage, and independent validation of diagnoses.",
-      "rank": 47
+      "rank": 51
     },
     {
       "id": 3906363759,
@@ -1889,7 +2061,7 @@
         "Agent",
         "Workflow"
       ],
-      "rank": 48
+      "rank": 52
     },
     {
       "id": 3906363793,
@@ -1927,7 +2099,7 @@
       "changeEn": "Confirmation rules apply to file-edit tools again, and commit message generation gains a separate model selector.",
       "whyEn": "Teams relying on human review should verify permission behavior and earlier changes across the upgrade.",
       "watchEn": "Watch chained-tool permissions, project-file prompts and model selection compatibility.",
-      "rank": 49
+      "rank": 53
     },
     {
       "id": 3906363774,
@@ -1965,7 +2137,7 @@
       "changeEn": "The previously previewed model is now generally available through AI.EMBED and AI.SIMILARITY.",
       "whyEn": "Data teams can generate embeddings in their query workflow without separately orchestrating a model service.",
       "watchEn": "Watch multilingual retrieval quality and the total slot consumption and query cost.",
-      "rank": 50
+      "rank": 54
     },
     {
       "id": 3906363775,
@@ -2003,7 +2175,7 @@
       "changeEn": "The update adds evaluation tooling and reproduction steps to a model released earlier.",
       "whyEn": "Embodied AI teams can inspect the evaluation workflow and reproduce experiments with fewer setup unknowns.",
       "watchEn": "Watch independent reproduction and the effort required to adapt to different robot platforms.",
-      "rank": 51
+      "rank": 55
     },
     {
       "id": 3906363760,
@@ -2042,7 +2214,7 @@
         "WorldGPT",
         "具身智能"
       ],
-      "rank": 52
+      "rank": 56
     },
     {
       "id": 3906363735,
@@ -2078,7 +2250,7 @@
         "音频理解",
         "Agent"
       ],
-      "rank": 53
+      "rank": 57
     },
     {
       "id": 3906363805,
@@ -2117,7 +2289,7 @@
         "决策模型",
         "多模态"
       ],
-      "rank": 54
+      "rank": 58
     },
     {
       "id": 3906363761,
@@ -2156,7 +2328,7 @@
         "Cosmos",
         "本地推理"
       ],
-      "rank": 55
+      "rank": 59
     },
     {
       "id": 3906363777,
@@ -2194,7 +2366,7 @@
       "changeEn": "The release keeps the earlier footprint and claims improvements in coding and multi-turn tool use.",
       "whyEn": "The smaller footprint supports evaluation for local deployment, while claimed gains need independent testing.",
       "watchEn": "Watch latency across hardware, task completion rates, and accuracy loss from quantization.",
-      "rank": 56
+      "rank": 60
     },
     {
       "id": 3906363762,
@@ -2233,7 +2405,7 @@
         "Agent安全",
         "沙箱"
       ],
-      "rank": 57
+      "rank": 61
     },
     {
       "id": 3906363751,
@@ -2269,7 +2441,7 @@
         "Codex",
         "会话恢复"
       ],
-      "rank": 58,
+      "rank": 62,
       "summaryEn": "OpenAI released Agents SDK v1.0.0-alpha.2 with resumable conversations and pending approvals across workers for Responses and Codex workflows.",
       "changeEn": "The SDK moves from short-lived agent runs toward persisted, recoverable execution state, including recovery of supported native Codex command and edit approvals.",
       "whyEn": "For production agent systems, recovery paths, approval continuity, tool filtering, and trace redaction are practical controls for reliability and governance, not just developer convenience.",
@@ -2312,7 +2484,7 @@
         "多模态",
         "微调"
       ],
-      "rank": 59
+      "rank": 63
     },
     {
       "id": 3906363763,
@@ -2351,7 +2523,7 @@
         "蛋白质设计",
         "科研"
       ],
-      "rank": 60
+      "rank": 64
     },
     {
       "id": 3906363736,
@@ -2387,7 +2559,7 @@
         "本地模型",
         "MoE"
       ],
-      "rank": 61
+      "rank": 65
     },
     {
       "id": 3906363764,
@@ -2426,7 +2598,7 @@
         "Agent",
         "数据库"
       ],
-      "rank": 62
+      "rank": 66
     },
     {
       "id": 3906363795,
@@ -2464,7 +2636,7 @@
       "changeEn": "The company disclosed funding and described a platform linking agent actions to responsible employees.",
       "whyEn": "Action tracing and ownership can affect how enterprises govern agents with access to business systems.",
       "watchEn": "Watch commercial availability, permission coverage and customer deployments.",
-      "rank": 63
+      "rank": 67
     },
     {
       "id": 3906363785,
@@ -2502,7 +2674,7 @@
       "changeEn": "The proposed investment supports product development, Gulf expansion, and planned entry into the US market.",
       "whyEn": "The agreement signals funding interest in customer-experience AI but does not establish that expansion goals have been met.",
       "watchEn": "Watch closing of the investment, customer deployments, and progress toward US market entry.",
-      "rank": 64
+      "rank": 68
     },
     {
       "id": 3906363765,
@@ -2541,7 +2713,7 @@
         "Rust",
         "工程实践"
       ],
-      "rank": 65
+      "rank": 69
     },
     {
       "id": 3906363750,
@@ -2575,7 +2747,7 @@
         "AWS",
         "AI Coding"
       ],
-      "rank": 66
+      "rank": 70
     },
     {
       "id": 3906363737,
@@ -2611,7 +2783,7 @@
         "Trace",
         "企业部署"
       ],
-      "rank": 67
+      "rank": 71
     },
     {
       "id": 3906363766,
@@ -2650,7 +2822,7 @@
         "MCP",
         "AI Gateway"
       ],
-      "rank": 68
+      "rank": 72
     },
     {
       "id": 3906363744,
@@ -2684,7 +2856,7 @@
         "GitHub",
         "AI Coding"
       ],
-      "rank": 69
+      "rank": 73
     },
     {
       "id": 3906363738,
@@ -2720,7 +2892,7 @@
         "RoboTrack",
         "开源评测"
       ],
-      "rank": 70
+      "rank": 74
     },
     {
       "id": 3906363767,
@@ -2759,7 +2931,7 @@
         "世界模型",
         "仿真"
       ],
-      "rank": 71
+      "rank": 75
     },
     {
       "id": 3906363749,
@@ -2793,7 +2965,7 @@
         "TechNode",
         "研究"
       ],
-      "rank": 72
+      "rank": 76
     }
   ]
 }
