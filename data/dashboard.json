@@ -1,34 +1,40 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T23:45:30.951Z",
-  "contentUpdatedAt": "2026-12-01T23:45:30.951Z",
+  "generatedAt": "2026-12-02T23:53:18Z",
+  "contentUpdatedAt": "2026-12-02T23:53:18Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-01T23:45:30.951Z"
+    "lastSuccessfulAt": "2026-12-02T23:53:18Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 11,
-    "events": 67,
-    "chinaRatio": 33,
-    "highImpact": 7
+    "rawSignals": 15,
+    "events": 75,
+    "chinaRatio": 32,
+    "highImpact": 9
   },
   "sourceHealth": {
-    "attempted": 16,
-    "healthy": 14,
-    "officialHealthy": 9,
+    "attempted": 21,
+    "healthy": 13,
+    "officialHealthy": 8,
     "failed": [
-      "StepFun Step 5 官方页面未返回可读正文",
-      "Anthropic formal-math GitHub 页面访问受限"
+      "Google CellGemma 官方博客：访问受限",
+      "AI.alldu：访问受限",
+      "财联社聚合页面：未定位可核验具体报道",
+      "Chase Dream：访问受限",
+      "AI Release Tracker：聚合页不适用核验",
+      "TechCrunch Claude on-premises：访问受限",
+      "CNESA 模型日报：访问受限",
+      "观点网 GLM API：访问受限"
     ]
   },
   "brief": {
-    "title": "Agent 模型、算力与安全治理同步推进",
+    "title": "模型部署与开发工具扩展，研究模型关注可验证性",
     "bullets": [
-      "Amazon 开放 Ergo 模型权重并预览推理芯片，实际成本与性能仍需独立验证。",
-      "AWS 发布 Agent 策略控制及模型路由预览，企业需要检查权限边界和用量计费。",
-      "百度与阶跃发布视觉和通用模型，开发者可针对具体任务测试质量与部署条件。",
-      "英国网络安全机构指出新密码学研究尚不构成对现行后量子标准的实际威胁。"
+      "Claude 新增企业本地部署选择，数据驻留需求仍需结合区域和成本评估。",
+      "智谱开放 GLM-5.4 API，模型调用价格和限流可通过实际工作负载比较。",
+      "Google 扩展数据库对话分析，Ai2 开放研究智能体训练框架以支持领域适配。",
+      "Vera Rubin 云实例与 DeepInfer 硬件优化增加了算力部署方案，实际收益有待测试。"
     ]
   },
   "items": [
@@ -207,6 +213,45 @@
       "rank": 4
     },
     {
+      "id": 3906363819,
+      "title": "Claude 可通过 AWS AI Factories 在企业本地运行",
+      "titleEn": "Claude becomes available on premises via AWS AI Factories",
+      "summary": "Anthropic 12月2日宣布，获支持地区的企业可通过 AWS 管理的数据中心设施和 Bedrock 在本地运行 Claude。",
+      "summaryEn": "On December 2, Anthropic announced that enterprises in approved geographies can run Claude on premises via AWS-operated AI Factories and Bedrock.",
+      "change": "Claude 的部署方式新增 AWS 托管的客户数据中心选项，推理输入与输出保留在本地。",
+      "changeEn": "Claude gains an AWS-managed deployment in customer data centers, with inference inputs and outputs remaining on premises.",
+      "why": "受数据驻留约束的企业多了一种部署选择，但仍需评估设施、运维和服务边界。",
+      "whyEn": "This adds an option for data-residency-constrained enterprises, subject to infrastructure and operational constraints.",
+      "watch": "观察获支持地区、合同成本以及具体模型和安全功能的可用范围。",
+      "watchEn": "Watch supported regions, contract costs and availability of individual models and security features.",
+      "verification": "官方一手",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "高影响",
+      "score": 94,
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "tags": [
+        "Anthropic",
+        "AWS",
+        "本地部署"
+      ],
+      "rank": 5
+    },
+    {
       "id": 3906363778,
       "title": "腾讯开源 DFly2 草稿模型及训练代码",
       "titleEn": "Tencent open-sources DFly2 speculative decoding models",
@@ -248,7 +293,7 @@
       "changeEn": "The project expanded from training support to full code and draft weights for additional target models.",
       "whyEn": "Inference teams can evaluate speculative decoding for long contexts; reported speedups depend on hardware and workload.",
       "watchEn": "Watch throughput, acceptance rates, and compatibility across serving frameworks.",
-      "rank": 5
+      "rank": 6
     },
     {
       "id": 3906363752,
@@ -287,7 +332,7 @@
         "MCP",
         "Workspace"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 3906363809,
@@ -332,7 +377,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 3906363811,
@@ -371,7 +416,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 3906363788,
@@ -409,7 +454,7 @@
       "changeEn": "The navigation workflow combines reusable spatial memory, object grounding and route prediction.",
       "whyEn": "Robotics teams can evaluate memory reuse across tasks, while real-world reliability remains to be tested.",
       "watchEn": "Watch localization errors, cross-task success rates and hardware requirements.",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 3906363753,
@@ -448,7 +493,7 @@
         "Claude",
         "MCP"
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 3906363808,
@@ -487,7 +532,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 3906363779,
@@ -525,7 +570,7 @@
       "changeEn": "The model builds on the earlier multimodal architecture and provides downloadable weights and deployment guidance.",
       "whyEn": "Open weights enable teams to assess self-hosted multimodal workflows, subject to licensing and hardware constraints.",
       "watchEn": "Watch independent task evaluations, memory requirements, and actual inference cost.",
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 3906363769,
@@ -563,7 +608,7 @@
       "changeEn": "The release adds a new multilingual model generation in several sizes alongside an evaluation tool.",
       "whyEn": "Multiple sizes let developers compare resource requirements and translation quality for deployment.",
       "watchEn": "Watch independent language-pair benchmarks, inference costs, and production results.",
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 3906363754,
@@ -602,7 +647,7 @@
         "Devin",
         "SWE-2.1"
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 3906363799,
@@ -647,7 +692,7 @@
         "音频",
         "开源"
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 3906363816,
@@ -686,7 +731,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "单一来源",
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 3906363789,
@@ -724,7 +769,7 @@
       "changeEn": "The new version focuses on high-detail geometry and material generation and is integrated into creative platforms.",
       "whyEn": "3D teams can assess asset editability and cleanup effort, while the vendor's performance claims require independent tests.",
       "watchEn": "Watch topology quality, API pricing and adoption in professional workflows.",
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 3906363790,
@@ -768,7 +813,7 @@
       "changeEn": "Remembered MCP grants now remain scoped to the selected server when the session resumes.",
       "whyEn": "Teams using external services can more clearly control tool permissions and reduce unintended cross-tool approval.",
       "watchEn": "Watch migration of existing grants, resumed sessions and enterprise policy behavior.",
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 3906363780,
@@ -812,7 +857,7 @@
       "changeEn": "The release targets improvements in composition, lighting, and text rendering over the earlier design model.",
       "whyEn": "Design teams can test a self-hosted workflow, while text accuracy and hardware cost constrain practical use.",
       "watchEn": "Watch independent design evaluations, text editability, and deployment costs.",
-      "rank": 19
+      "rank": 20
     },
     {
       "id": 3906363782,
@@ -850,7 +895,7 @@
       "changeEn": "The existing document parser gains downloadable training data, adaptation guidance, and an inference acceleration component.",
       "whyEn": "Enterprises can evaluate adaptation on their own document types rather than relying only on generic results.",
       "watchEn": "Watch accuracy on complex tables and Chinese documents, serving throughput, and reproducibility.",
-      "rank": 20
+      "rank": 21
     },
     {
       "id": 3906363768,
@@ -888,7 +933,7 @@
       "changeEn": "The updated model is enabled for supported languages across meetings, conversations, and the voice API.",
       "whyEn": "Speech translation affects multilingual workflows, although latency improvements require independent testing.",
       "watchEn": "Watch for additional languages and real-world latency and translation error rates.",
-      "rank": 21
+      "rank": 22
     },
     {
       "id": 3906363755,
@@ -933,7 +978,7 @@
         "ERNIE",
         "开放权重"
       ],
-      "rank": 22
+      "rank": 23
     },
     {
       "id": 3906363800,
@@ -972,7 +1017,7 @@
         "安全",
         "Agent"
       ],
-      "rank": 23
+      "rank": 24
     },
     {
       "id": 3906363807,
@@ -1011,7 +1056,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 24
+      "rank": 25
     },
     {
       "id": 3906363815,
@@ -1056,7 +1101,46 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 25
+      "rank": 26
+    },
+    {
+      "id": 3906363818,
+      "title": "智谱开放 GLM-5.4 API",
+      "titleEn": "Zhipu launches the GLM-5.4 API",
+      "summary": "12月2日，IT之家报道智谱已在开放平台推出 GLM-5.4 API，输入和输出价格分别为每百万 Token 8 元和 28 元。",
+      "summaryEn": "IT Home reported on December 2 that Zhipu launched the GLM-5.4 API on its open platform, priced at RMB 8 per million input tokens and RMB 28 per million output tokens.",
+      "change": "GLM-5.4 从原有产品使用场景扩展到标准 API 调用；报道说价格与上代一致。",
+      "changeEn": "GLM-5.4 extends from existing product access to a standard API; the report says pricing matches the previous generation.",
+      "why": "开发团队可以将模型纳入现有接口评估，并以具体任务比较调用成本与输出质量。",
+      "whyEn": "Developers can evaluate the model through an API and compare task quality with actual usage costs.",
+      "watch": "观察官方接口文档中的限流、缓存计费和视觉输入限制是否影响生产部署。",
+      "watchEn": "Watch the documented rate limits, cache charges and visual input constraints in production.",
+      "verification": "单一来源",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceLinks": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/035/646.htm",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-02T06:40:20.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "高影响",
+      "score": 90,
+      "url": "https://www.ithome.com/1/035/646.htm",
+      "tags": [
+        "智谱",
+        "GLM-5.4",
+        "API"
+      ],
+      "rank": 27
     },
     {
       "id": 3906363791,
@@ -1094,7 +1178,7 @@
       "changeEn": "The release changes default stopping behavior for long tasks and lets teams configure an explicit tool-call budget.",
       "whyEn": "Unattended runs need a reviewed call limit to avoid unexpected costs from repeated tool use.",
       "watchEn": "Watch automation budgets, loop recovery and upgrade compatibility.",
-      "rank": 26
+      "rank": 28
     },
     {
       "id": 3906363794,
@@ -1132,7 +1216,7 @@
       "changeEn": "The next phase increases support for Canadian compute, with the first targeted call focused on health and life sciences.",
       "whyEn": "Compute subsidies may lower development barriers for eligible firms and affect demand for local cloud capacity.",
       "watchEn": "Watch eligibility, funding disbursement and whether domestic compute supply meets demand.",
-      "rank": 27
+      "rank": 29
     },
     {
       "id": 3906363770,
@@ -1170,7 +1254,7 @@
       "changeEn": "The npm library provides a shared way to test an API, skills, and documentation across agent configurations.",
       "whyEn": "Platform teams can use task-level evaluations to find where agents struggle with their interfaces.",
       "watchEn": "Watch how well the evaluations predict real development outcomes and whether judge bias affects scores.",
-      "rank": 28
+      "rank": 30
     },
     {
       "id": 3906363801,
@@ -1214,7 +1298,7 @@
         "AI Coding",
         "Agent"
       ],
-      "rank": 29
+      "rank": 31
     },
     {
       "id": 3906363813,
@@ -1253,7 +1337,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 30
+      "rank": 32
     },
     {
       "id": 3906363797,
@@ -1297,7 +1381,7 @@
       "changeEn": "The update stops removed allow rules from automatically approving actions that policy should block or require approval for.",
       "whyEn": "Enterprises relying on centralized agent permissions should verify client versions and review prior activity.",
       "watchEn": "Watch policy synchronization, existing session grants and further security disclosures.",
-      "rank": 31
+      "rank": 33
     },
     {
       "id": 3906363781,
@@ -1335,7 +1419,7 @@
       "changeEn": "The system combines continuous audio-visual interaction with asynchronous task delegation.",
       "whyEn": "Background task execution during conversation offers a practical design to test in interactive assistants.",
       "watchEn": "Watch response latency during interruptions, task accuracy, and deployment resources.",
-      "rank": 32
+      "rank": 34
     },
     {
       "id": 3906363787,
@@ -1373,7 +1457,7 @@
       "changeEn": "The default moves from member entitlement to organization billing for affected accounts, while existing explicit choices remain in place.",
       "whyEn": "Teams running frequent pull-request reviews should check billing ownership, budgets, and organization policies.",
       "watchEn": "Watch administrator billing choices and changes in AI Credits consumption.",
-      "rank": 33
+      "rank": 35
     },
     {
       "id": 3906363756,
@@ -1412,7 +1496,7 @@
         "SenseNova",
         "多模态"
       ],
-      "rank": 34
+      "rank": 36
     },
     {
       "id": 3906363812,
@@ -1451,7 +1535,46 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 35
+      "rank": 37
+    },
+    {
+      "id": 3906363822,
+      "title": "NVIDIA 与 AWS 提供正式可用的 Vera Rubin 云算力",
+      "titleEn": "NVIDIA and AWS make Vera Rubin instances generally available",
+      "summary": "NVIDIA 12月1日表示，基于 Vera Rubin 的 Amazon EC2 P7 UltraServers 和实例已正式可用，可用于模型训练与推理。",
+      "summaryEn": "On December 1, NVIDIA said Amazon EC2 P7 UltraServers and instances based on Vera Rubin were generally available for model training and inference.",
+      "change": "AWS 用户新增通过 EC2 使用 Vera Rubin 系统的正式服务选项。",
+      "changeEn": "AWS customers gain a generally available EC2 option for Vera Rubin systems.",
+      "why": "云端算力选项增加，有助于团队按工作负载比较训练和推理方案；性能收益仍需独立测量。",
+      "whyEn": "The additional cloud option lets teams compare training and inference configurations, with performance gains requiring independent measurement.",
+      "watch": "观察实际区域供应、按量价格以及真实任务的吞吐和能耗。",
+      "watchEn": "Watch regional availability, on-demand pricing, throughput and energy use on real workloads.",
+      "verification": "官方一手",
+      "source": "NVIDIA",
+      "sources": [
+        "NVIDIA"
+      ],
+      "sourceLinks": [
+        {
+          "name": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "算力",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "tags": [
+        "NVIDIA",
+        "AWS",
+        "Vera Rubin"
+      ],
+      "rank": 38
     },
     {
       "id": 3906363786,
@@ -1489,7 +1612,7 @@
       "changeEn": "Developers can access the configurations through the Responses API without a ChatGPT for Healthcare workspace.",
       "whyEn": "Healthcare application teams can assess evidence retrieval and citations while retaining professional review.",
       "watchEn": "Watch regional availability, privacy requirements, citation accuracy, and clinical validation.",
-      "rank": 36
+      "rank": 39
     },
     {
       "id": 3906363771,
@@ -1527,7 +1650,7 @@
       "changeEn": "Pax exposes coding, MCP, and observability as plugins, while the Harness supports custom agents.",
       "whyEn": "Composable capabilities and workspace interfaces give teams more options when building agent workflows.",
       "watchEn": "Watch plugin security configuration, environment compatibility, and the stability of the final API.",
-      "rank": 37
+      "rank": 40
     },
     {
       "id": 3906363757,
@@ -1566,7 +1689,7 @@
         "MAGI-2",
         "视频生成"
       ],
-      "rank": 38
+      "rank": 41
     },
     {
       "id": 3906363802,
@@ -1611,7 +1734,7 @@
         "医疗AI",
         "多模态"
       ],
-      "rank": 39
+      "rank": 42
     },
     {
       "id": 3906363814,
@@ -1650,7 +1773,46 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 40
+      "rank": 43
+    },
+    {
+      "id": 3906363821,
+      "title": "Ai2 开放 DR Tulu 2 研究智能体与仿真训练框架",
+      "titleEn": "Ai2 releases DR Tulu 2 and simulated research training framework",
+      "summary": "Ai2 12月1日发布 40 亿参数的 DR-Tulu2-4B 研究智能体，同时开放模型权重、训练基础设施与仿真环境。",
+      "summaryEn": "On December 1, Ai2 released the 4B-parameter DR-Tulu2-4B research agent alongside model weights, training infrastructure and simulated environments.",
+      "change": "新版本使用 DR-Anything 构建搜索训练环境，并在通用网页、科学和金融任务上训练。",
+      "changeEn": "The new version uses DR-Anything to create search environments and trains on general web, science and finance tasks.",
+      "why": "研究者可以检查训练环境并尝试领域适配，而无需把厂商的评测结果当作独立验证。",
+      "whyEn": "Researchers can inspect the training environment and adapt it to a domain without treating the reported evaluation as independent proof.",
+      "watch": "观察第三方能否复现检索基准结果及新领域训练的资源消耗。",
+      "watchEn": "Watch independent replication of search benchmarks and the resources required for domain adaptation.",
+      "verification": "官方一手",
+      "source": "Ai2",
+      "sources": [
+        "Ai2"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Ai2",
+          "url": "https://allenai.org/blog/dr-tulu2",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "开源",
+      "region": "全球",
+      "impact": "关注",
+      "score": 87,
+      "url": "https://allenai.org/blog/dr-tulu2",
+      "tags": [
+        "Ai2",
+        "Agent",
+        "开源"
+      ],
+      "rank": 44
     },
     {
       "id": 3906363792,
@@ -1693,7 +1855,7 @@
       "changeEn": "Following the 2.4.2 web permission scope change, version 2.4.3 adds skill approval and automation management.",
       "whyEn": "Teams gain finer control over third-party skill loading and can manage automations from the desktop.",
       "watchEn": "Watch approval behavior on MCP skill updates and status synchronization across servers.",
-      "rank": 41
+      "rank": 45
     },
     {
       "id": 3906363784,
@@ -1731,7 +1893,7 @@
       "changeEn": "The example uses shared rewards and a verifiable task while distinguishing collaboration from simply adding attempts.",
       "whyEn": "Teams can test agent communication and token costs against controlled baselines rather than assuming cooperation helps.",
       "watchEn": "Watch equal-budget comparisons against single agents and replication on more complex tasks.",
-      "rank": 42
+      "rank": 46
     },
     {
       "id": 3906363773,
@@ -1769,7 +1931,7 @@
       "changeEn": "The capacity is priced at half the on-demand rate and includes a five-minute drain window before reclamation.",
       "whyEn": "Interruptible experiments and batch work may cost less, depending on interruption and recovery overhead.",
       "watchEn": "Watch interruption frequency, recovery time, and capacity availability by region.",
-      "rank": 43
+      "rank": 47
     },
     {
       "id": 3906363758,
@@ -1808,7 +1970,7 @@
         "Agent",
         "搜索"
       ],
-      "rank": 44
+      "rank": 48
     },
     {
       "id": 3906363803,
@@ -1847,7 +2009,7 @@
         "具身智能",
         "Agent"
       ],
-      "rank": 45
+      "rank": 49
     },
     {
       "id": 3906363796,
@@ -1885,7 +2047,7 @@
       "changeEn": "The ratings agency incorporated chip supply and customer eligibility uncertainty into its risk assessment for regional compute projects.",
       "whyEn": "Compute providers dependent on high utilization must assess hardware supply, customer eligibility and financing terms.",
       "watchEn": "Watch licensing decisions, project delays and operators' actual capital spending.",
-      "rank": 46
+      "rank": 50
     },
     {
       "id": 3906363783,
@@ -1923,7 +2085,7 @@
       "changeEn": "The dashboard compares prompt processing and generation across model builds and quantization formats.",
       "whyEn": "Inspectable hardware measurements help teams compare local inference setups but do not replace workload-specific tests.",
       "watchEn": "Watch additional hardware coverage, long-context results, and quality losses from quantization.",
-      "rank": 47
+      "rank": 51
     },
     {
       "id": 3906363772,
@@ -1961,7 +2123,7 @@
       "changeEn": "Installed artifacts open in their own windows and request permission to interact with the computer.",
       "whyEn": "The feature could make generated tools easier to use repeatedly, subject to access controls and usage costs.",
       "watchEn": "Watch enterprise controls, connector permissions, and adoption of installed apps.",
-      "rank": 48
+      "rank": 52
     },
     {
       "id": 3906363776,
@@ -2005,7 +2167,7 @@
       "changeEn": "The company said the financing closed earlier in the year and outlined an expansion beyond oil and gas.",
       "whyEn": "Deployment value depends on integrating physics-informed diagnostics with plant data and maintenance workflows.",
       "watchEn": "Watch actual power-generation deployments, equipment coverage, and independent validation of diagnoses.",
-      "rank": 49
+      "rank": 53
     },
     {
       "id": 3906363759,
@@ -2044,7 +2206,7 @@
         "Agent",
         "Workflow"
       ],
-      "rank": 50
+      "rank": 54
     },
     {
       "id": 3906363793,
@@ -2082,7 +2244,7 @@
       "changeEn": "Confirmation rules apply to file-edit tools again, and commit message generation gains a separate model selector.",
       "whyEn": "Teams relying on human review should verify permission behavior and earlier changes across the upgrade.",
       "watchEn": "Watch chained-tool permissions, project-file prompts and model selection compatibility.",
-      "rank": 51
+      "rank": 55
     },
     {
       "id": 3906363774,
@@ -2120,7 +2282,7 @@
       "changeEn": "The previously previewed model is now generally available through AI.EMBED and AI.SIMILARITY.",
       "whyEn": "Data teams can generate embeddings in their query workflow without separately orchestrating a model service.",
       "watchEn": "Watch multilingual retrieval quality and the total slot consumption and query cost.",
-      "rank": 52
+      "rank": 56
     },
     {
       "id": 3906363775,
@@ -2158,7 +2320,7 @@
       "changeEn": "The update adds evaluation tooling and reproduction steps to a model released earlier.",
       "whyEn": "Embodied AI teams can inspect the evaluation workflow and reproduce experiments with fewer setup unknowns.",
       "watchEn": "Watch independent reproduction and the effort required to adapt to different robot platforms.",
-      "rank": 53
+      "rank": 57
     },
     {
       "id": 3906363760,
@@ -2197,7 +2359,7 @@
         "WorldGPT",
         "具身智能"
       ],
-      "rank": 54
+      "rank": 58
     },
     {
       "id": 3906363805,
@@ -2236,7 +2398,46 @@
         "决策模型",
         "多模态"
       ],
-      "rank": 55
+      "rank": 59
+    },
+    {
+      "id": 3906363820,
+      "title": "Google 为 Bigtable 与 Firestore 预览自然语言数据分析",
+      "titleEn": "Google previews conversational analytics for Bigtable and Firestore",
+      "summary": "Google Cloud 12月2日宣布，为 Bigtable 和 Firestore 预览自然语言分析界面与 API，支持开发者通过 API 和 MCP 构建数据智能体。",
+      "summaryEn": "On December 2, Google Cloud announced a preview of conversational analytics and APIs for Bigtable and Firestore, with API and MCP integrations for data agents.",
+      "change": "此前面向多个数据服务的对话分析能力扩展至这两个非关系型数据库。",
+      "changeEn": "Conversational analytics expands from existing data services to these two non-relational databases.",
+      "why": "开发团队可在保留现有数据库的同时探索自然语言查询，但必须验证访问权限和结果准确性。",
+      "whyEn": "Teams can explore natural-language access without replacing their databases, but must validate permissions and query accuracy.",
+      "watch": "观察预览期支持的地区、查询成本及复杂嵌套数据的正确率。",
+      "watchEn": "Watch preview availability, query costs and accuracy on complex nested data.",
+      "verification": "官方一手",
+      "source": "Google Cloud",
+      "sources": [
+        "Google Cloud"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Google Cloud",
+          "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "关注",
+      "score": 84,
+      "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud",
+      "tags": [
+        "Google Cloud",
+        "Firestore",
+        "Bigtable"
+      ],
+      "rank": 60
     },
     {
       "id": 3906363761,
@@ -2275,7 +2476,46 @@
         "Cosmos",
         "本地推理"
       ],
-      "rank": 56
+      "rank": 61
+    },
+    {
+      "id": 3906363826,
+      "title": "AWS 预览托管 Claude Agent 服务",
+      "titleEn": "AWS previews Claude Managed Agents for Amazon Bedrock",
+      "summary": "AWS 12月1日宣布预览 Claude Managed Agents for Amazon Bedrock，支持在 AWS 环境运行可调用工具的长任务智能体。",
+      "summaryEn": "On December 1, AWS announced a preview of Claude Managed Agents for Amazon Bedrock for long-running agents that call tools inside AWS.",
+      "change": "开发者新增由 AWS 托管、由 Anthropic 构建的 Claude Agent 运行服务。",
+      "changeEn": "Developers gain an AWS-managed Claude agent runtime built by Anthropic.",
+      "why": "企业可比较托管运行与自行维护 Agent 基础设施的成本、权限和控制权。",
+      "whyEn": "Enterprises can compare managed agent operation with self-hosting on cost, permissions and control.",
+      "watch": "观察正式定价、支持地区及多步骤任务的失败恢复表现。",
+      "watchEn": "Watch final pricing, regional availability and recovery from failures in multi-step tasks.",
+      "verification": "官方一手",
+      "source": "AWS",
+      "sources": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "关注",
+      "score": 83,
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "tags": [
+        "AWS",
+        "Anthropic",
+        "Agent"
+      ],
+      "rank": 62
     },
     {
       "id": 3906363777,
@@ -2313,7 +2553,7 @@
       "changeEn": "The release keeps the earlier footprint and claims improvements in coding and multi-turn tool use.",
       "whyEn": "The smaller footprint supports evaluation for local deployment, while claimed gains need independent testing.",
       "watchEn": "Watch latency across hardware, task completion rates, and accuracy loss from quantization.",
-      "rank": 57
+      "rank": 63
     },
     {
       "id": 3906363762,
@@ -2352,47 +2592,7 @@
         "Agent安全",
         "沙箱"
       ],
-      "rank": 58
-    },
-    {
-      "id": 3906363751,
-      "title": "OpenAI Agents SDK 1.0 Alpha 2 增加可恢复会话与 Codex 审批恢复",
-      "titleEn": "Agents SDK v1.0.0-alpha.2",
-      "summary": "OpenAI 官方 Python Agents SDK 于 11 月 23 日发布 1.0.0-alpha.2 预览版，增加跨 worker 恢复对话和待审批操作、恢复受支持的原生 Codex 命令与编辑审批、工具执行 hooks、函数工具过滤、文本脱敏和细粒度操作追踪。",
-      "change": "从早期 Agent 运行接口扩展到可持久化状态、跨 worker 恢复与原生 Codex 审批恢复，并引入新的持久化状态格式。",
-      "why": "这对长运行或可中断的企业 Agent 是关键工程能力：会话迁移、审批恢复和追踪决定了任务能否安全接入队列、故障恢复与人工治理流程。该版本仍为 Alpha，状态格式升级有兼容性要求。",
-      "watch": "观察稳定版时间表、持久化状态格式是否冻结，以及在多 worker、Redis 和真实审批流中的恢复一致性。",
-      "verification": "官方一手",
-      "source": "GitHub · openai/openai-agents-python",
-      "sources": [
-        "GitHub · openai/openai-agents-python"
-      ],
-      "sourceLinks": [
-        {
-          "name": "GitHub · openai/openai-agents-python",
-          "url": "https://github.com/openai/openai-agents-python/releases",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-11-23T20:11:00.000Z",
-      "publishedPrecision": "datetime",
-      "firstSeenAt": "2026-11-24T23:46:48.696Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 82,
-      "url": "https://github.com/openai/openai-agents-python/releases",
-      "tags": [
-        "OpenAI",
-        "Agents SDK",
-        "Codex",
-        "会话恢复"
-      ],
-      "rank": 59,
-      "summaryEn": "OpenAI released Agents SDK v1.0.0-alpha.2 with resumable conversations and pending approvals across workers for Responses and Codex workflows.",
-      "changeEn": "The SDK moves from short-lived agent runs toward persisted, recoverable execution state, including recovery of supported native Codex command and edit approvals.",
-      "whyEn": "For production agent systems, recovery paths, approval continuity, tool filtering, and trace redaction are practical controls for reliability and governance, not just developer convenience.",
-      "watchEn": "Watch compatibility of the new persisted-state schema, operational behavior across worker restarts, and whether the approval recovery pattern matures beyond the alpha release."
+      "rank": 64
     },
     {
       "id": 3906363804,
@@ -2431,7 +2631,91 @@
         "多模态",
         "微调"
       ],
-      "rank": 60
+      "rank": 65
+    },
+    {
+      "id": 3906363823,
+      "title": "DeepSeek 更新 DeepInfer 昇腾推理优化",
+      "titleEn": "DeepSeek updates DeepInfer inference optimizations for Ascend",
+      "summary": "DeepSeek 的开源仓库记录显示，11月28日 DeepInfer 针对昇腾 950DT 和 NVIDIA SM100 更新 DeepSeek-V4.1-Flash 推理优化。",
+      "summaryEn": "DeepSeek's open-source repository records a November 28 DeepInfer optimization update for DeepSeek-V4.1-Flash on Ascend 950DT and NVIDIA SM100.",
+      "change": "本次更新加入昇腾侧算子与调度优化，并刷新对应硬件基准。",
+      "changeEn": "The update adds Ascend operator and scheduling optimizations and refreshes hardware benchmarks.",
+      "why": "部署团队可以针对两类硬件比较推理方案，但完整服务仍需自行补足缓存和负载均衡。",
+      "whyEn": "Deployment teams can compare inference across both hardware families, while supplying missing cache and load-balancing components.",
+      "watch": "观察独立团队对目标硬件吞吐、延迟及完整服务稳定性的复现结果。",
+      "watchEn": "Watch independent replication of throughput, latency and full-service stability on target hardware.",
+      "verification": "官方一手",
+      "source": "DeepSeek",
+      "sources": [
+        "DeepSeek"
+      ],
+      "sourceLinks": [
+        {
+          "name": "DeepSeek",
+          "url": "https://github.com/deepseek-ai/DeepInfer?fresh=20261023",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 82,
+      "url": "https://github.com/deepseek-ai/DeepInfer?fresh=20261023",
+      "tags": [
+        "DeepSeek",
+        "昇腾",
+        "推理"
+      ],
+      "rank": 66
+    },
+    {
+      "id": 3906363825,
+      "title": "Google DeepMind 推出细胞反应预测模型 CellGemma",
+      "titleEn": "Google DeepMind releases CellGemma for cell response prediction",
+      "summary": "Google DeepMind 推出 CellGemma，帮助研究者预测人体细胞对药物的反应；TestingCatalog 报道该模型于12月1日公开。",
+      "summaryEn": "Google DeepMind released CellGemma to help researchers predict human-cell responses to medicines; TestingCatalog reported its release on December 1.",
+      "change": "研究者新增可用于虚拟筛选候选治疗策略的专门模型和公开演示。",
+      "changeEn": "Researchers gain a specialized model and public demonstrations for virtual screening of candidate treatments.",
+      "why": "模型可辅助缩小实验筛选范围，但预测不等于临床疗效或实验结果。",
+      "whyEn": "The model can help narrow experimental candidates, but predictions do not establish clinical or experimental outcomes.",
+      "watch": "观察不同细胞类型上的独立复现以及实验室验证的覆盖范围。",
+      "watchEn": "Watch independent replication across cell types and the extent of laboratory validation.",
+      "verification": "多源核验",
+      "source": "Google DeepMind",
+      "sources": [
+        "Google DeepMind",
+        "TestingCatalog"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "tier": 1
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/google-deepmind-releases-cellgemma-to-predict-cell-responses/",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "研究",
+      "region": "全球",
+      "impact": "关注",
+      "score": 82,
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "tags": [
+        "Google",
+        "CellGemma",
+        "生物研究"
+      ],
+      "rank": 67
     },
     {
       "id": 3906363763,
@@ -2470,7 +2754,7 @@
         "蛋白质设计",
         "科研"
       ],
-      "rank": 61
+      "rank": 68
     },
     {
       "id": 3906363764,
@@ -2509,7 +2793,7 @@
         "Agent",
         "数据库"
       ],
-      "rank": 62
+      "rank": 69
     },
     {
       "id": 3906363795,
@@ -2547,7 +2831,7 @@
       "changeEn": "The company disclosed funding and described a platform linking agent actions to responsible employees.",
       "whyEn": "Action tracing and ownership can affect how enterprises govern agents with access to business systems.",
       "watchEn": "Watch commercial availability, permission coverage and customer deployments.",
-      "rank": 63
+      "rank": 70
     },
     {
       "id": 3906363785,
@@ -2585,7 +2869,7 @@
       "changeEn": "The proposed investment supports product development, Gulf expansion, and planned entry into the US market.",
       "whyEn": "The agreement signals funding interest in customer-experience AI but does not establish that expansion goals have been met.",
       "watchEn": "Watch closing of the investment, customer deployments, and progress toward US market entry.",
-      "rank": 64
+      "rank": 71
     },
     {
       "id": 3906363765,
@@ -2624,7 +2908,7 @@
         "Rust",
         "工程实践"
       ],
-      "rank": 65
+      "rank": 72
     },
     {
       "id": 3906363766,
@@ -2663,7 +2947,7 @@
         "MCP",
         "AI Gateway"
       ],
-      "rank": 66
+      "rank": 73
     },
     {
       "id": 3906363767,
@@ -2702,7 +2986,46 @@
         "世界模型",
         "仿真"
       ],
-      "rank": 67
+      "rank": 74
+    },
+    {
+      "id": 3906363824,
+      "title": "Anthropic 将 Claude 语音对话带到 Apple Watch",
+      "titleEn": "Anthropic brings Claude voice conversations to Apple Watch",
+      "summary": "MacRumors 12月1日报道，Anthropic 推出 Apple Watch 版 Claude，免费及付费用户均可通过手表发起语音对话。",
+      "summaryEn": "MacRumors reported on December 1 that Anthropic launched Claude for Apple Watch, enabling voice conversations for free and paid users.",
+      "change": "Claude 新增手表端语音入口；使用需要 watchOS 26 或更高版本及配对 iPhone。",
+      "changeEn": "Claude gains a watch-based voice interface, requiring watchOS 26 or later and a paired iPhone.",
+      "why": "可穿戴入口降低了短语音交互的操作门槛，实际体验取决于网络连接和权限设置。",
+      "whyEn": "The wearable interface makes short voice interactions easier, with experience depending on connectivity and permissions.",
+      "watch": "观察中文语音识别、设备续航和离开手机时的连接稳定性。",
+      "watchEn": "Watch Chinese speech recognition, battery impact and connectivity when the phone is absent.",
+      "verification": "单一来源",
+      "source": "MacRumors",
+      "sources": [
+        "MacRumors"
+      ],
+      "sourceLinks": [
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-01T20:30:00.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-02T23:52:48Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "关注",
+      "score": 77,
+      "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Apple Watch"
+      ],
+      "rank": 75
     }
   ]
 }
