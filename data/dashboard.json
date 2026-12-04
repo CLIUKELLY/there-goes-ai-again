@@ -1,31 +1,33 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T23:45:43Z",
-  "contentUpdatedAt": "2026-12-03T23:45:43Z",
+  "generatedAt": "2026-12-04T23:50:16Z",
+  "contentUpdatedAt": "2026-12-04T23:50:16Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-03T23:45:43Z"
+    "lastSuccessfulAt": "2026-12-04T23:50:16Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 12,
-    "events": 66,
-    "chinaRatio": 30,
-    "highImpact": 11
+    "rawSignals": 11,
+    "events": 64,
+    "chinaRatio": 34,
+    "highImpact": 12
   },
   "sourceHealth": {
     "attempted": 14,
-    "healthy": 14,
-    "officialHealthy": 7,
-    "failed": []
+    "healthy": 13,
+    "officialHealthy": 11,
+    "failed": [
+      "Anthropic 研究音频转载页面：访问受限"
+    ]
   },
   "brief": {
-    "title": "语音模型、智能体开发与安全治理同步推进",
+    "title": "开放模型、智能体开发和安全治理迎来更新",
     "bullets": [
-      "Google 发布实时语音与翻译模型，开发者需按语言和场景实测可用性。",
-      "阿里云更新 Agent 平台与 Qoder 协作能力，企业仍需验证权限及交付效果。",
-      "Ai2 开放空间理解与网页智能体模型，为研究和领域适配提供新材料。",
-      "Docker 沙箱凭据漏洞提示团队检查第三方套件授权与修复版本。"
+      "Qwen 发布新开放权重模型，部署成本与量化效果需按硬件条件评估。",
+      "MiniMax M4 接入模型网关，开发者可以在现有编程工作流中测试。",
+      "智能体开发工具加强结构化输出和连接安全，升级时应核对默认行为。",
+      "安全研究与行业交易反映对智能体越界、权限和治理的持续关注。"
     ]
   },
   "items": [
@@ -243,6 +245,45 @@
       "rank": 5
     },
     {
+      "id": 3906363834,
+      "title": "Qwen 发布 Qwen4-35B-A3B 开放权重模型",
+      "titleEn": "Qwen releases Qwen4-35B-A3B open weights",
+      "summary": "Qwen 团队12月4日开放 Qwen4-35B-A3B 模型权重，开发者可通过 Hugging Face 和 ModelScope 下载。",
+      "summaryEn": "On December 4, the Qwen team released Qwen4-35B-A3B weights for download from Hugging Face and ModelScope.",
+      "change": "Qwen4 系列新增可下载模型，开发者可选择本地或托管方式进行部署。",
+      "changeEn": "The Qwen4 family gains downloadable weights for local or hosted deployment.",
+      "why": "开放权重让开发者能够测试部署成本及数据控制，但硬件需求与量化方式会影响实际体验。",
+      "whyEn": "Open weights let developers test deployment costs and data control, with hardware requirements varying by quantization.",
+      "watch": "观察不同量化版本的显存需求、中文任务效果及工具调用稳定性。",
+      "watchEn": "Watch memory requirements across quantizations, Chinese task quality and tool-calling stability.",
+      "verification": "官方一手",
+      "source": "Qwen",
+      "sources": [
+        "Qwen"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Qwen",
+          "url": "https://github.com/QwenLM/Qwen4/blob/main/README.md",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-04T23:49:41Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "高影响",
+      "score": 94,
+      "url": "https://github.com/QwenLM/Qwen4/blob/main/README.md",
+      "tags": [
+        "Qwen",
+        "开源模型",
+        "多模态"
+      ],
+      "rank": 6
+    },
+    {
       "id": 3906363778,
       "title": "腾讯开源 DFly2 草稿模型及训练代码",
       "titleEn": "Tencent open-sources DFly2 speculative decoding models",
@@ -284,7 +325,7 @@
       "changeEn": "The project expanded from training support to full code and draft weights for additional target models.",
       "whyEn": "Inference teams can evaluate speculative decoding for long contexts; reported speedups depend on hardware and workload.",
       "watchEn": "Watch throughput, acceptance rates, and compatibility across serving frameworks.",
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 3906363809,
@@ -329,7 +370,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 3906363811,
@@ -368,7 +409,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 3906363788,
@@ -406,7 +447,7 @@
       "changeEn": "The navigation workflow combines reusable spatial memory, object grounding and route prediction.",
       "whyEn": "Robotics teams can evaluate memory reuse across tasks, while real-world reliability remains to be tested.",
       "watchEn": "Watch localization errors, cross-task success rates and hardware requirements.",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 3906363808,
@@ -445,7 +486,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 3906363827,
@@ -490,7 +531,7 @@
         "Gemini",
         "语音"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 3906363779,
@@ -528,44 +569,6 @@
       "changeEn": "The model builds on the earlier multimodal architecture and provides downloadable weights and deployment guidance.",
       "whyEn": "Open weights enable teams to assess self-hosted multimodal workflows, subject to licensing and hardware constraints.",
       "watchEn": "Watch independent task evaluations, memory requirements, and actual inference cost.",
-      "rank": 12
-    },
-    {
-      "id": 3906363769,
-      "title": "腾讯开源 Hy-MT3 多语言翻译模型与评估工具",
-      "titleEn": "Tencent releases Hy-MT3 translation models and evaluation tools",
-      "summary": "腾讯混元于 11 月 24 日开源 Hy-MT3 的三个参数规模模型，并发布 TransRubric 翻译评估工具。",
-      "change": "相较上一代，模型扩展了多语言翻译支持，并提供不同规模供部署选择。",
-      "why": "不同规模权重让开发者可以根据资源与翻译质量选择部署方案。",
-      "watch": "观察各语言方向的独立评测、推理成本与实际部署表现。",
-      "source": "Tencent Hunyuan",
-      "sources": [
-        "Tencent Hunyuan"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Tencent Hunyuan",
-          "url": "https://github.com/Tencent-Hunyuan/Hy-MT3",
-          "tier": 1
-        }
-      ],
-      "url": "https://github.com/Tencent-Hunyuan/Hy-MT3",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 91,
-      "tags": [
-        "腾讯",
-        "Hy-MT3"
-      ],
-      "verification": "官方一手",
-      "summaryEn": "Tencent Hunyuan released three Hy-MT3 translation model sizes and TransRubric on November 24.",
-      "changeEn": "The release adds a new multilingual model generation in several sizes alongside an evaluation tool.",
-      "whyEn": "Multiple sizes let developers compare resource requirements and translation quality for deployment.",
-      "watchEn": "Watch independent language-pair benchmarks, inference costs, and production results.",
       "rank": 13
     },
     {
@@ -817,44 +820,6 @@
       "rank": 19
     },
     {
-      "id": 3906363768,
-      "title": "DeepL 发布 Aure v2，面向六种语言提供实时语音翻译",
-      "titleEn": "DeepL introduces Aure v2 for real-time voice translation",
-      "summary": "DeepL 于 11 月 26 日推出 Aure v2，向 DeepL Voice 和语音 API 用户开放六种语言的实时翻译。",
-      "change": "新版本自动用于受支持语言，覆盖线上会议、线下面谈和语音 API。",
-      "why": "语音翻译能力直接影响跨语言会议及应用集成体验；延迟改善幅度仍需独立验证。",
-      "watch": "观察中文等新语言何时加入，以及真实会议中的延迟和误译率。",
-      "source": "DeepL",
-      "sources": [
-        "DeepL"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DeepL",
-          "url": "https://www.deepl.com/en/press-release/aure-v2",
-          "tier": 1
-        }
-      ],
-      "url": "https://www.deepl.com/en/press-release/aure-v2",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "模型",
-      "region": "全球",
-      "impact": "关注",
-      "score": 90,
-      "tags": [
-        "DeepL",
-        "语音翻译"
-      ],
-      "verification": "官方一手",
-      "summaryEn": "DeepL launched Aure v2 on November 26 for Voice and voice API users across six languages.",
-      "changeEn": "The updated model is enabled for supported languages across meetings, conversations, and the voice API.",
-      "whyEn": "Speech translation affects multilingual workflows, although latency improvements require independent testing.",
-      "watchEn": "Watch for additional languages and real-world latency and translation error rates.",
-      "rank": 20
-    },
-    {
       "id": 3906363800,
       "title": "MCP 参考服务器 v2.6.0 修复多项安全问题",
       "titleEn": "MCP reference servers v2.6.0 security fixes",
@@ -891,7 +856,7 @@
         "安全",
         "Agent"
       ],
-      "rank": 21
+      "rank": 20
     },
     {
       "id": 3906363807,
@@ -930,7 +895,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 22
+      "rank": 21
     },
     {
       "id": 3906363815,
@@ -975,7 +940,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 23
+      "rank": 22
     },
     {
       "id": 3906363818,
@@ -1014,7 +979,7 @@
         "GLM-5.4",
         "API"
       ],
-      "rank": 24
+      "rank": 23
     },
     {
       "id": 3906363832,
@@ -1053,7 +1018,7 @@
         "Agent安全",
         "CVE-2026-136998"
       ],
-      "rank": 25
+      "rank": 24
     },
     {
       "id": 3906363791,
@@ -1091,7 +1056,7 @@
       "changeEn": "The release changes default stopping behavior for long tasks and lets teams configure an explicit tool-call budget.",
       "whyEn": "Unattended runs need a reviewed call limit to avoid unexpected costs from repeated tool use.",
       "watchEn": "Watch automation budgets, loop recovery and upgrade compatibility.",
-      "rank": 26
+      "rank": 25
     },
     {
       "id": 3906363794,
@@ -1129,45 +1094,7 @@
       "changeEn": "The next phase increases support for Canadian compute, with the first targeted call focused on health and life sciences.",
       "whyEn": "Compute subsidies may lower development barriers for eligible firms and affect demand for local cloud capacity.",
       "watchEn": "Watch eligibility, funding disbursement and whether domestic compute supply meets demand.",
-      "rank": 27
-    },
-    {
-      "id": 3906363770,
-      "title": "Together AI 开源 Hurdle，评估编程 Agent 使用开发平台的效果",
-      "titleEn": "Together AI opens Hurdle for coding agent evaluations",
-      "summary": "Together AI 于 11 月 25 日开源 Hurdle npm 库，可用代码检查、规则和模型裁判评估 Claude Code 与 Codex 的任务运行。",
-      "change": "开发团队现在可以用同一评估框架测试不同模型和条件下的 API、技能与文档。",
-      "why": "评测可帮助平台团队定位 Agent 调用接口和理解文档时的具体失败环节。",
-      "watch": "观察评测与真实开发任务的相关性，以及裁判模型造成的偏差。",
-      "source": "Together AI",
-      "sources": [
-        "Together AI"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Together AI",
-          "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
-          "tier": 1
-        }
-      ],
-      "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 89,
-      "tags": [
-        "Together AI",
-        "Agent评测"
-      ],
-      "verification": "官方一手",
-      "summaryEn": "Together AI open-sourced Hurdle on November 25 to evaluate Claude Code and Codex tasks using checks, guards, and a model judge.",
-      "changeEn": "The npm library provides a shared way to test an API, skills, and documentation across agent configurations.",
-      "whyEn": "Platform teams can use task-level evaluations to find where agents struggle with their interfaces.",
-      "watchEn": "Watch how well the evaluations predict real development outcomes and whether judge bias affects scores.",
-      "rank": 28
+      "rank": 26
     },
     {
       "id": 3906363801,
@@ -1211,7 +1138,7 @@
         "AI Coding",
         "Agent"
       ],
-      "rank": 29
+      "rank": 27
     },
     {
       "id": 3906363813,
@@ -1250,7 +1177,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 30
+      "rank": 28
     },
     {
       "id": 3906363797,
@@ -1294,7 +1221,7 @@
       "changeEn": "The update stops removed allow rules from automatically approving actions that policy should block or require approval for.",
       "whyEn": "Enterprises relying on centralized agent permissions should verify client versions and review prior activity.",
       "watchEn": "Watch policy synchronization, existing session grants and further security disclosures.",
-      "rank": 31
+      "rank": 29
     },
     {
       "id": 3906363781,
@@ -1332,7 +1259,7 @@
       "changeEn": "The system combines continuous audio-visual interaction with asynchronous task delegation.",
       "whyEn": "Background task execution during conversation offers a practical design to test in interactive assistants.",
       "watchEn": "Watch response latency during interruptions, task accuracy, and deployment resources.",
-      "rank": 32
+      "rank": 30
     },
     {
       "id": 3906363787,
@@ -1370,7 +1297,7 @@
       "changeEn": "The default moves from member entitlement to organization billing for affected accounts, while existing explicit choices remain in place.",
       "whyEn": "Teams running frequent pull-request reviews should check billing ownership, budgets, and organization policies.",
       "watchEn": "Watch administrator billing choices and changes in AI Credits consumption.",
-      "rank": 33
+      "rank": 31
     },
     {
       "id": 3906363812,
@@ -1409,7 +1336,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 34
+      "rank": 32
     },
     {
       "id": 3906363822,
@@ -1448,7 +1375,7 @@
         "AWS",
         "Vera Rubin"
       ],
-      "rank": 35
+      "rank": 33
     },
     {
       "id": 3906363829,
@@ -1486,6 +1413,90 @@
         "阿里云",
         "AgentCore",
         "Context Lake"
+      ],
+      "rank": 34
+    },
+    {
+      "id": 3906363838,
+      "title": "OpenAI Agents SDK 发布 1.0 alpha.4",
+      "titleEn": "OpenAI Agents SDK releases version 1.0 alpha.4",
+      "summary": "OpenAI 于12月4日发布 Agents SDK v1.0.0-alpha.4，新增最终答案 JSON Schema 校验及工具策略等能力。",
+      "summaryEn": "On December 4, OpenAI released Agents SDK v1.0.0-alpha.4 with final-answer JSON Schema validation and tool policy capabilities.",
+      "change": "在提供自定义指令时，默认行为改为替换 Codex 基础提示；可通过配置恢复附加方式。",
+      "changeEn": "Custom instructions now replace the Codex base prompt by default; a configuration option restores append behavior.",
+      "why": "使用预发布版本的团队需要检查提示行为和迁移步骤，避免升级后改变智能体执行方式。",
+      "whyEn": "Teams using the prerelease should review prompt behavior and migration steps to avoid changing agent execution unexpectedly.",
+      "watch": "观察正式版的接口稳定性、会话迁移路径和工具权限控制。",
+      "watchEn": "Watch API stability, session migration and tool permission controls in subsequent releases.",
+      "verification": "官方一手",
+      "source": "OpenAI",
+      "sources": [
+        "OpenAI"
+      ],
+      "sourceLinks": [
+        {
+          "name": "OpenAI",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-04T03:46:21.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-04T23:49:41Z",
+      "category": "AI Coding",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+      "tags": [
+        "OpenAI",
+        "Agents SDK",
+        "Codex"
+      ],
+      "rank": 35
+    },
+    {
+      "id": 3906363840,
+      "title": "F5 计划以约7亿美元收购 Agent 安全公司 Zenity",
+      "titleEn": "F5 plans to acquire agent security company Zenity",
+      "summary": "F5 于12月3日宣布计划以约7亿美元收购 Zenity，交易仍需获得监管批准并满足交割条件。",
+      "summaryEn": "On December 3, F5 announced plans to acquire Zenity for approximately $700 million, subject to regulatory approval and closing conditions.",
+      "change": "F5 拟将 Zenity 的智能体安全与治理能力纳入其 AI 安全平台，交易尚未完成。",
+      "changeEn": "F5 plans to integrate Zenity's agent security and governance capabilities into its AI security platform; the deal has not closed.",
+      "why": "该交易反映企业安全供应商正扩展对智能体行为及工具访问的治理能力。",
+      "whyEn": "The proposed deal shows security vendors expanding into governance of agent behavior and tool access.",
+      "watch": "观察审批及交割进度，以及整合后对现有客户的产品和定价影响。",
+      "watchEn": "Watch regulatory approval, closing progress, and the effects on products and pricing for existing customers.",
+      "verification": "多源核验",
+      "source": "F5",
+      "sources": [
+        "F5",
+        "SecurityWeek"
+      ],
+      "sourceLinks": [
+        {
+          "name": "F5",
+          "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity",
+          "tier": 1
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-04T23:49:41Z",
+      "category": "资本",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "url": "https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity",
+      "tags": [
+        "F5",
+        "Zenity",
+        "Agent安全"
       ],
       "rank": 36
     },
@@ -1526,44 +1537,6 @@
       "whyEn": "Healthcare application teams can assess evidence retrieval and citations while retaining professional review.",
       "watchEn": "Watch regional availability, privacy requirements, citation accuracy, and clinical validation.",
       "rank": 37
-    },
-    {
-      "id": 3906363771,
-      "title": "Pydantic 推出 Pax 编程 Agent 与 Harness 测试版",
-      "titleEn": "Pydantic releases Pax coding agent and Harness beta",
-      "summary": "Pydantic 于 11 月 25 日发布终端编程 Agent Pax，并推出 Pydantic AI Harness 测试版。",
-      "change": "Pax 将编程、MCP、可观测性等能力组织为可切换插件，Harness 可供自行构建 Agent。",
-      "why": "插件和统一工作区接口为团队组合不同模型、工具与执行环境提供了新选择。",
-      "watch": "观察插件安全配置、跨环境兼容性与正式版接口稳定性。",
-      "source": "Pydantic",
-      "sources": [
-        "Pydantic"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Pydantic",
-          "url": "https://pydantic.dev/articles/pax-harness-beta",
-          "tier": 1
-        }
-      ],
-      "url": "https://pydantic.dev/articles/pax-harness-beta",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 87,
-      "tags": [
-        "Pydantic",
-        "Agent工程"
-      ],
-      "verification": "官方一手",
-      "summaryEn": "Pydantic released the Pax terminal coding agent and a beta of its AI Harness on November 25.",
-      "changeEn": "Pax exposes coding, MCP, and observability as plugins, while the Harness supports custom agents.",
-      "whyEn": "Composable capabilities and workspace interfaces give teams more options when building agent workflows.",
-      "watchEn": "Watch plugin security configuration, environment compatibility, and the stability of the final API.",
-      "rank": 38
     },
     {
       "id": 3906363802,
@@ -1608,7 +1581,7 @@
         "医疗AI",
         "多模态"
       ],
-      "rank": 39
+      "rank": 38
     },
     {
       "id": 3906363814,
@@ -1647,7 +1620,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 40
+      "rank": 39
     },
     {
       "id": 3906363821,
@@ -1686,7 +1659,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 41
+      "rank": 40
     },
     {
       "id": 3906363830,
@@ -1725,7 +1698,7 @@
         "Qoder",
         "Agent"
       ],
-      "rank": 42
+      "rank": 41
     },
     {
       "id": 3906363833,
@@ -1763,6 +1736,45 @@
         "OpenAI",
         "Grok Build",
         "模型供应"
+      ],
+      "rank": 42
+    },
+    {
+      "id": 3906363835,
+      "title": "MiniMax M4 上架 Vercel AI Gateway",
+      "titleEn": "MiniMax M4 becomes available on Vercel AI Gateway",
+      "summary": "Vercel 于12月3日宣布 AI Gateway 接入 MiniMax M4，开发者可通过统一接口及支持的编程工具调用该模型。",
+      "summaryEn": "On December 3, Vercel announced MiniMax M4 on AI Gateway, accessible through its unified API and supported coding tools.",
+      "change": "Vercel 新增 M4 模型路由，并允许在 Claude Code、Codex 等工具中选择。",
+      "changeEn": "Vercel adds M4 routing and lets developers select it in tools including Claude Code and Codex.",
+      "why": "开发者可以在既有工作流中比较模型效果与成本；可用的服务商和数据保留条件需要另行核查。",
+      "whyEn": "Developers can compare quality and cost in existing workflows while checking provider and data-retention terms.",
+      "watch": "观察实际推理价格、延迟和零数据保留支持何时扩大。",
+      "watchEn": "Watch actual inference pricing, latency and wider availability of zero-data-retention support.",
+      "verification": "官方一手",
+      "source": "Vercel",
+      "sources": [
+        "Vercel"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-04T23:49:41Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 87,
+      "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+      "tags": [
+        "MiniMax",
+        "Vercel",
+        "API"
       ],
       "rank": 43
     },
@@ -1848,44 +1860,6 @@
       "rank": 45
     },
     {
-      "id": 3906363773,
-      "title": "Together AI 推出可中断 GPU 计算，按需价格减半",
-      "titleEn": "Together AI launches preemptible GPU capacity",
-      "summary": "Together AI 于 11 月 24 日宣布，其 GPU 集群在 Kubernetes 和 Slurm 环境正式提供可中断算力。",
-      "change": "新容量按公布的按需价格五折计费，资源回收前提供五分钟排空时间。",
-      "why": "可中断任务可能降低训练实验或批处理成本，但实际节省取决于恢复开销。",
-      "watch": "观察实际中断频率、任务恢复耗时和不同区域的可用容量。",
-      "source": "Together AI",
-      "sources": [
-        "Together AI"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Together AI",
-          "url": "https://www.together.ai/blog/introducing-preemptible-compute-the-same-compute-half-the-price",
-          "tier": 1
-        }
-      ],
-      "url": "https://www.together.ai/blog/introducing-preemptible-compute-the-same-compute-half-the-price",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "算力",
-      "region": "全球",
-      "impact": "关注",
-      "score": 86,
-      "tags": [
-        "Together AI",
-        "GPU"
-      ],
-      "verification": "官方一手",
-      "summaryEn": "Together AI announced generally available preemptible GPU capacity for Kubernetes and Slurm clusters on November 24.",
-      "changeEn": "The capacity is priced at half the on-demand rate and includes a five-minute drain window before reclamation.",
-      "whyEn": "Interruptible experiments and batch work may cost less, depending on interruption and recovery overhead.",
-      "watchEn": "Watch interruption frequency, recovery time, and capacity availability by region.",
-      "rank": 46
-    },
-    {
       "id": 3906363803,
       "title": "智源公布 Innata-0 具身模型与智能体协同方案",
       "titleEn": "Innata-0 embodied world system",
@@ -1922,7 +1896,7 @@
         "具身智能",
         "Agent"
       ],
-      "rank": 47
+      "rank": 46
     },
     {
       "id": 3906363828,
@@ -1960,6 +1934,45 @@
         "Ai2",
         "视觉模型",
         "机器人"
+      ],
+      "rank": 47
+    },
+    {
+      "id": 3906363839,
+      "title": "Anthropic 研究用蜜令牌限制智能体越界",
+      "titleEn": "Anthropic studies honeytokens for containing AI agents",
+      "summary": "Anthropic 于12月3日发布研究，介绍将蜜令牌与推理钩子结合，并开放相应 Rust 实现以检测智能体越界。",
+      "summaryEn": "On December 3, Anthropic published research combining honeytokens with inference hooks and released a Rust implementation for detecting agent boundary violations.",
+      "change": "团队将诱饵标记放在智能体不应访问的位置，再通过钩子拦截包含标记的请求。",
+      "changeEn": "The technique places decoy markers outside permitted scope and uses hooks to block requests containing them.",
+      "why": "这种方法可作为沙箱的补充控制，但论文结果来自回放测试，不能保证生产环境效果。",
+      "whyEn": "This can complement sandboxing, but the reported results come from replay tests and do not guarantee production effectiveness.",
+      "watch": "观察独立测试对绕过方式、误报和部署开销的评估。",
+      "watchEn": "Watch independent evaluations of bypasses, false positives and deployment overhead.",
+      "verification": "官方一手",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/honeytokens",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-04T23:49:41Z",
+      "category": "安全",
+      "region": "全球",
+      "impact": "关注",
+      "score": 86,
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "tags": [
+        "Anthropic",
+        "Agent安全",
+        "蜜令牌"
       ],
       "rank": 48
     },
@@ -2040,85 +2053,81 @@
       "rank": 50
     },
     {
-      "id": 3906363772,
-      "title": "Claude 测试将 Artifacts 安装为桌面应用",
-      "titleEn": "Claude tests installing artifacts as desktop apps",
-      "summary": "Anthropic 于 11 月 24 日开始为 Mac 和 Windows 版 Claude 测试将 Artifacts 安装为独立桌面应用。",
-      "change": "安装后的应用可在独立窗口运行，并由用户选择与电脑交互的权限。",
-      "why": "这让生成的工具更容易进入日常工作流，但权限治理和用量成本仍需评估。",
-      "watch": "观察企业管理员控制、连接器权限以及桌面应用的真实使用情况。",
-      "source": "Anthropic",
+      "id": 3906363836,
+      "title": "Google 发布 MedGemma 2 医疗开发模型",
+      "titleEn": "Google releases MedGemma 2 for health AI developers",
+      "summary": "Google Research 于12月3日发布 MedGemma 2，提供 26B MoE 和 E4B 两种模型，支持医疗相关工具调用。",
+      "summaryEn": "On December 3, Google Research released MedGemma 2 in 26B MoE and E4B variants with medical tool-calling support.",
+      "change": "新版本在医疗问答基础上加入工具调用，并针对服务器和边缘设备提供不同规模。",
+      "changeEn": "The new version adds tool calling to medical question answering, with variants for servers and edge devices.",
+      "why": "开发者可研究医疗信息工作流，但模型输出不能直接作为临床诊疗依据。",
+      "whyEn": "Developers can explore medical information workflows, but model outputs cannot serve directly as clinical decisions.",
+      "watch": "观察真实机构评估、隐私保护措施和不同设备的部署表现。",
+      "watchEn": "Watch real-world institutional evaluations, privacy protections and deployment performance across devices.",
+      "verification": "官方一手",
+      "source": "Google Research",
       "sources": [
-        "Anthropic"
+        "Google Research"
       ],
       "sourceLinks": [
         {
-          "name": "Anthropic",
-          "url": "https://claude.com/resources/articles/install-as-app",
+          "name": "Google Research",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
           "tier": 1
         }
       ],
-      "url": "https://claude.com/resources/articles/install-as-app",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
       "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "产品",
+      "firstSeenAt": "2026-12-04T23:49:41Z",
+      "category": "模型",
       "region": "全球",
       "impact": "关注",
       "score": 85,
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
       "tags": [
-        "Anthropic",
-        "Claude"
+        "Google",
+        "MedGemma",
+        "医疗AI"
       ],
-      "verification": "官方一手",
-      "summaryEn": "Anthropic began a beta on November 24 that lets Claude for Mac and Windows install artifacts as desktop apps.",
-      "changeEn": "Installed artifacts open in their own windows and request permission to interact with the computer.",
-      "whyEn": "The feature could make generated tools easier to use repeatedly, subject to access controls and usage costs.",
-      "watchEn": "Watch enterprise controls, connector permissions, and adoption of installed apps.",
       "rank": 51
     },
     {
-      "id": 3906363776,
-      "title": "工业 AI 公司 Mechademy 披露 950 万美元 A 轮融资",
-      "titleEn": "Mechademy discloses a 9.5 million dollar Series A",
-      "summary": "Mechademy 于 11 月 25 日披露 950 万美元 A 轮融资，将支持设备诊断平台从油气扩展至发电领域。",
-      "change": "公司表示融资已在今年更早时候完成，本次披露明确了其发电业务扩展计划。",
-      "why": "物理模型结合机器学习的设备诊断能否落地，取决于现场数据与维护流程整合。",
-      "watch": "观察发电客户的实际部署、设备覆盖和诊断结果的独立验证。",
-      "source": "Mechademy",
+      "id": 3906363837,
+      "title": "Qwen Code 0.29.4 加强托管智能体连接安全",
+      "titleEn": "Qwen Code 0.29.4 adds managed agent TLS controls",
+      "summary": "Qwen Code 于12月4日发布 0.29.4 版本，为托管智能体监听器增加 TLS 和可选双向 TLS 支持。",
+      "summaryEn": "Qwen Code released version 0.29.4 on December 4, adding TLS and optional mutual TLS to its managed agent listener.",
+      "change": "托管服务新增证书轮换和配置无效时拒绝启动，并支持定时任务向多个通道交付结果。",
+      "changeEn": "The managed service adds certificate rotation and fail-closed configuration, while scheduled tasks can deliver results to multiple channels.",
+      "why": "部署团队可更细致地控制服务间连接和任务分发，但升级前应核对现有配置。",
+      "whyEn": "Deployment teams can better control service connections and task delivery, while reviewing existing settings before upgrading.",
+      "watch": "观察多副本部署、证书轮换和通道通知的实际兼容性。",
+      "watchEn": "Watch compatibility of multi-replica deployments, certificate rotation and channel delivery.",
+      "verification": "官方一手",
+      "source": "Qwen",
       "sources": [
-        "Mechademy",
-        "DevCuration"
+        "Qwen"
       ],
       "sourceLinks": [
         {
-          "name": "Mechademy",
-          "url": "https://www.mechademy.com/resources/mechademy-raises-9-5-million-series-a",
+          "name": "Qwen",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
           "tier": 1
-        },
-        {
-          "name": "DevCuration",
-          "url": "https://devcuration.com/articles/mechademy-series-a-power-generation",
-          "tier": 2
         }
       ],
-      "url": "https://www.mechademy.com/resources/mechademy-raises-9-5-million-series-a",
-      "publishedAt": "2026-11-25T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "资本",
-      "region": "全球",
+      "publishedAt": "2026-12-04T01:10:38.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-04T23:49:41Z",
+      "category": "AI Coding",
+      "region": "中国",
       "impact": "关注",
       "score": 85,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
       "tags": [
-        "Mechademy",
-        "工业AI"
+        "Qwen",
+        "AI Coding",
+        "Agent"
       ],
-      "verification": "多源核验",
-      "summaryEn": "Mechademy disclosed a 9.5 million dollar Series A on November 25 to support expansion of its equipment diagnostics platform into power generation.",
-      "changeEn": "The company said the financing closed earlier in the year and outlined an expansion beyond oil and gas.",
-      "whyEn": "Deployment value depends on integrating physics-informed diagnostics with plant data and maintenance workflows.",
-      "watchEn": "Watch actual power-generation deployments, equipment coverage, and independent validation of diagnoses.",
       "rank": 52
     },
     {
@@ -2160,82 +2169,6 @@
       "rank": 53
     },
     {
-      "id": 3906363774,
-      "title": "Google BigQuery 内置 EmbeddingGemma 300M 正式可用",
-      "titleEn": "BigQuery makes EmbeddingGemma 300M generally available",
-      "summary": "Google Cloud 在 11 月 24 日的 BigQuery 更新中宣布，内置 embeddinggemma-300m 文本嵌入模型正式可用。",
-      "change": "此前处于预览阶段的模型现可通过 AI.EMBED 和 AI.SIMILARITY 函数正式使用。",
-      "why": "数据团队可在查询环境中构建向量与相似度流程，减少单独编排模型服务的需求。",
-      "watch": "观察不同语言的检索质量，以及槽位消耗与整体查询成本。",
-      "source": "Google Cloud",
-      "sources": [
-        "Google Cloud"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google Cloud",
-          "url": "https://docs.cloud.google.com/bigquery/docs/release-notes",
-          "tier": 1
-        }
-      ],
-      "url": "https://docs.cloud.google.com/bigquery/docs/release-notes",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "产品",
-      "region": "全球",
-      "impact": "关注",
-      "score": 84,
-      "tags": [
-        "Google Cloud",
-        "Embedding"
-      ],
-      "verification": "官方一手",
-      "summaryEn": "Google Cloud announced general availability of the built-in embeddinggemma-300m model in BigQuery on November 24.",
-      "changeEn": "The previously previewed model is now generally available through AI.EMBED and AI.SIMILARITY.",
-      "whyEn": "Data teams can generate embeddings in their query workflow without separately orchestrating a model service.",
-      "watchEn": "Watch multilingual retrieval quality and the total slot consumption and query cost.",
-      "rank": 54
-    },
-    {
-      "id": 3906363775,
-      "title": "商汤开放 RoboDojo 代码与具身 Agent 复现脚本",
-      "titleEn": "SenseTime releases RoboDojo code and reproduction scripts",
-      "summary": "商汤 SenseNova 项目于 11 月 26 日开放 RoboDojo 代码、使用指南及 RoboRSI-27B 一键复现脚本。",
-      "change": "此次更新补充了评估工具与复现流程；RoboRSI-27B 模型已于此前发布。",
-      "why": "具身智能团队可以检查评测流程并复现模型实验，减少环境搭建的不确定性。",
-      "watch": "观察外部团队能否复现结果，以及跨机器人平台的适配成本。",
-      "source": "SenseTime",
-      "sources": [
-        "SenseTime"
-      ],
-      "sourceLinks": [
-        {
-          "name": "SenseTime",
-          "url": "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
-          "tier": 1
-        }
-      ],
-      "url": "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 84,
-      "tags": [
-        "商汤",
-        "机器人"
-      ],
-      "verification": "官方一手",
-      "summaryEn": "SenseTime released RoboDojo code, guides, and reproduction scripts for RoboRSI-27B on November 26.",
-      "changeEn": "The update adds evaluation tooling and reproduction steps to a model released earlier.",
-      "whyEn": "Embodied AI teams can inspect the evaluation workflow and reproduce experiments with fewer setup unknowns.",
-      "watchEn": "Watch independent reproduction and the effort required to adapt to different robot platforms.",
-      "rank": 55
-    },
-    {
       "id": 3906363805,
       "title": "Liquid AI 推出支持排序的 d1.3-ultra 决策模型",
       "titleEn": "Liquid AI releases d1.3-ultra with rankings and audio timestamps",
@@ -2272,7 +2205,7 @@
         "决策模型",
         "多模态"
       ],
-      "rank": 56
+      "rank": 54
     },
     {
       "id": 3906363820,
@@ -2311,7 +2244,7 @@
         "Firestore",
         "Bigtable"
       ],
-      "rank": 57
+      "rank": 55
     },
     {
       "id": 3906363831,
@@ -2350,7 +2283,46 @@
         "Agent",
         "开源"
       ],
-      "rank": 58
+      "rank": 56
+    },
+    {
+      "id": 3906363841,
+      "title": "腾讯披露 Hy4 数学推理轨迹并开放 HyProver",
+      "titleEn": "Tencent publishes Hy4 math reasoning traces and HyProver",
+      "summary": "凤凰网科技12月4日报道，腾讯混元公开 Hy4 数学研究任务的推理轨迹，并开放多智能体证明系统 HyProver。",
+      "summaryEn": "Phoenix Technology reported on December 4 that Tencent published Hy4 mathematical reasoning traces and released the HyProver multi-agent proving system.",
+      "change": "腾讯将部分数学任务的推理过程与证明协作系统公开，供研究者检查。",
+      "changeEn": "Tencent made reasoning traces for selected math tasks and its proving system available for inspection.",
+      "why": "公开轨迹有助于研究模型如何尝试证明，但数学结论仍需领域专家独立审核。",
+      "whyEn": "Public traces help researchers inspect proof attempts, while mathematical conclusions still require independent expert review.",
+      "watch": "观察数学社区对证明正确性、可复现性和评测范围的审查。",
+      "watchEn": "Watch mathematical review of proof correctness, reproducibility and evaluation scope.",
+      "verification": "单一来源",
+      "source": "凤凰网科技",
+      "sources": [
+        "凤凰网科技"
+      ],
+      "sourceLinks": [
+        {
+          "name": "凤凰网科技",
+          "url": "https://tech.ifeng.com/c/8ya12Um8MkK",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-04T05:15:41.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-04T23:49:41Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 84,
+      "url": "https://tech.ifeng.com/c/8ya12Um8MkK",
+      "tags": [
+        "腾讯",
+        "Hy4",
+        "数学研究"
+      ],
+      "rank": 57
     },
     {
       "id": 3906363826,
@@ -2389,45 +2361,7 @@
         "Anthropic",
         "Agent"
       ],
-      "rank": 59
-    },
-    {
-      "id": 3906363777,
-      "title": "PrismML 推出 5.9 GB 的 Bonsai 2.5 量化模型",
-      "titleEn": "PrismML releases Ternary Bonsai 2.5 27B",
-      "summary": "PrismML 于 11 月 24 日发布基于 Qwen3.8 27B 的 Ternary Bonsai 2.5，公布模型占用约 5.9 GB。",
-      "change": "新版本延续前代模型体积，厂商称其改进了编程与多轮工具调用表现。",
-      "why": "较小模型体积有利于评估本地部署可行性，能力提升仍需第三方测试。",
-      "watch": "观察不同硬件上的延迟、任务成功率以及量化带来的精度损失。",
-      "source": "PrismML",
-      "sources": [
-        "PrismML"
-      ],
-      "sourceLinks": [
-        {
-          "name": "PrismML",
-          "url": "https://prismml.com/news/bonsai-2-5-27b",
-          "tier": 1
-        }
-      ],
-      "url": "https://prismml.com/news/bonsai-2-5-27b",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-26T23:50:25.540Z",
-      "category": "模型",
-      "region": "全球",
-      "impact": "关注",
-      "score": 82,
-      "tags": [
-        "PrismML",
-        "量化"
-      ],
-      "verification": "官方一手",
-      "summaryEn": "PrismML introduced Ternary Bonsai 2.5 on November 24, based on Qwen3.8 27B with a reported 5.9 GB footprint.",
-      "changeEn": "The release keeps the earlier footprint and claims improvements in coding and multi-turn tool use.",
-      "whyEn": "The smaller footprint supports evaluation for local deployment, while claimed gains need independent testing.",
-      "watchEn": "Watch latency across hardware, task completion rates, and accuracy loss from quantization.",
-      "rank": 60
+      "rank": 58
     },
     {
       "id": 3906363804,
@@ -2466,7 +2400,7 @@
         "多模态",
         "微调"
       ],
-      "rank": 61
+      "rank": 59
     },
     {
       "id": 3906363823,
@@ -2505,7 +2439,7 @@
         "昇腾",
         "推理"
       ],
-      "rank": 62
+      "rank": 60
     },
     {
       "id": 3906363825,
@@ -2550,7 +2484,7 @@
         "CellGemma",
         "生物研究"
       ],
-      "rank": 63
+      "rank": 61
     },
     {
       "id": 3906363795,
@@ -2588,7 +2522,7 @@
       "changeEn": "The company disclosed funding and described a platform linking agent actions to responsible employees.",
       "whyEn": "Action tracing and ownership can affect how enterprises govern agents with access to business systems.",
       "watchEn": "Watch commercial availability, permission coverage and customer deployments.",
-      "rank": 64
+      "rank": 62
     },
     {
       "id": 3906363785,
@@ -2626,7 +2560,7 @@
       "changeEn": "The proposed investment supports product development, Gulf expansion, and planned entry into the US market.",
       "whyEn": "The agreement signals funding interest in customer-experience AI but does not establish that expansion goals have been met.",
       "watchEn": "Watch closing of the investment, customer deployments, and progress toward US market entry.",
-      "rank": 65
+      "rank": 63
     },
     {
       "id": 3906363824,
@@ -2665,7 +2599,7 @@
         "Claude",
         "Apple Watch"
       ],
-      "rank": 66
+      "rank": 64
     }
   ]
 }
