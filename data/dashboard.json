@@ -1,35 +1,33 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T23:49:24Z",
-  "contentUpdatedAt": "2026-12-05T23:49:24Z",
+  "generatedAt": "2026-12-06T23:49:21Z",
+  "contentUpdatedAt": "2026-12-06T23:49:21Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-05T23:49:24Z"
+    "lastSuccessfulAt": "2026-12-06T23:49:21Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 14,
-    "events": 53,
-    "chinaRatio": 34,
+    "rawSignals": 12,
+    "events": 60,
+    "chinaRatio": 30,
     "highImpact": 13
   },
   "sourceHealth": {
-    "attempted": 19,
-    "healthy": 16,
-    "officialHealthy": 10,
+    "attempted": 14,
+    "healthy": 13,
+    "officialHealthy": 9,
     "failed": [
-      "YZ Radar 候选来源：访问受限",
-      "Claude Code 版本报道：访问受限",
-      "Mistral 社交帖镜像：访问受限"
+      "https://senrama.com/articles/news/comfy-agent-desktop-local-custom-nodes-skills/：访问失败"
     ]
   },
   "brief": {
-    "title": "智能体工具与模型扩展，密码学风险边界更清晰",
+    "title": "Agent 身份、桌面工具与预测模型出现新进展",
     "bullets": [
-      "两家实验室披露密码学研究边界，并提前规划后量子标准迁移。",
-      "端侧模型和文档解析模型开放权重，部署效果需结合硬件与目标数据验证。",
-      "编程工具新增后台运行和长任务控制，升级时应核查安全检查及错误处理。",
-      "语音转录与工业仿真推出新方案，价格、可用性和真实场景效果仍需评估。"
+      "Agent 身份管理进入预览，企业可测试短期凭证和工作负载追踪。",
+      "桌面创作与编程工具扩大自然语言操作范围，权限与适用地区仍是关键限制。",
+      "预测和机器人模型探索文本上下文及端侧部署，实际效果需要独立复现。",
+      "研究团队提出新的机器学习评测与模型能力衡量方法。"
     ]
   },
   "items": [
@@ -1113,6 +1111,45 @@
       "rank": 26
     },
     {
+      "id": 3906363853,
+      "title": "Amazon 发布可用文本引导的 Chronos-3 预测模型",
+      "titleEn": "Amazon releases Chronos-3 with text-steered forecasting",
+      "summary": "Amazon Science 12月4日发布 Chronos-3，模型结合时间序列与文本上下文生成预测，提供五种规模及 Apache 2.0 开放权重。",
+      "summaryEn": "Amazon Science released Chronos-3 on December 4, offering five model sizes and Apache 2.0 open weights for forecasts guided by time series and text.",
+      "change": "相较 Chronos-2，新版加入文本上下文编码和预测区间聚合。",
+      "changeEn": "Compared with Chronos-2, the new model adds text-context encoding and forecast-horizon aggregation.",
+      "why": "企业可以测试把节假日或运营变化纳入预测，但效果仍需业务数据验证。",
+      "whyEn": "Teams can test adding holidays or operational changes to forecasts, subject to validation on their own data.",
+      "watch": "观察第三方数据集复现、推理成本及文本提示对误差的影响。",
+      "watchEn": "Watch independent replication, inference costs, and how text prompts affect forecast errors.",
+      "verification": "官方一手",
+      "source": "Amazon Science",
+      "sources": [
+        "Amazon Science"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Amazon Science",
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-06T23:48:56Z",
+      "category": "模型",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "tags": [
+        "Amazon",
+        "Chronos-3",
+        "预测"
+      ],
+      "rank": 27
+    },
+    {
       "id": 3906363802,
       "title": "上海人工智能实验室发布医疗多模态模型 Sage-Med Preview",
       "titleEn": "Sage-Med-Preview: Scaling Medical Multimodal Intelligence",
@@ -1155,7 +1192,7 @@
         "医疗AI",
         "多模态"
       ],
-      "rank": 27
+      "rank": 28
     },
     {
       "id": 3906363814,
@@ -1194,7 +1231,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 28
+      "rank": 29
     },
     {
       "id": 3906363821,
@@ -1233,7 +1270,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 29
+      "rank": 30
     },
     {
       "id": 3906363830,
@@ -1272,7 +1309,7 @@
         "Qoder",
         "Agent"
       ],
-      "rank": 30
+      "rank": 31
     },
     {
       "id": 3906363833,
@@ -1311,7 +1348,7 @@
         "Grok Build",
         "模型供应"
       ],
-      "rank": 31
+      "rank": 32
     },
     {
       "id": 3906363835,
@@ -1350,7 +1387,7 @@
         "Vercel",
         "API"
       ],
-      "rank": 32
+      "rank": 33
     },
     {
       "id": 3906363844,
@@ -1389,7 +1426,7 @@
         "Claude Code",
         "开发工具"
       ],
-      "rank": 33
+      "rank": 34
     },
     {
       "id": 3906363803,
@@ -1428,7 +1465,7 @@
         "具身智能",
         "Agent"
       ],
-      "rank": 34
+      "rank": 35
     },
     {
       "id": 3906363828,
@@ -1467,7 +1504,7 @@
         "视觉模型",
         "机器人"
       ],
-      "rank": 35
+      "rank": 36
     },
     {
       "id": 3906363839,
@@ -1506,7 +1543,7 @@
         "Agent安全",
         "蜜令牌"
       ],
-      "rank": 36
+      "rank": 37
     },
     {
       "id": 3906363847,
@@ -1545,7 +1582,46 @@
         "Codex",
         "开发工具"
       ],
-      "rank": 37
+      "rank": 38
+    },
+    {
+      "id": 3906363856,
+      "title": "伯克利研究团队发布 FantasticML 研究智能体评测",
+      "titleEn": "Berkeley team releases FantasticML research-agent benchmark",
+      "summary": "伯克利牵头的研究团队12月5日介绍 FantasticML，包含48项经专家参与设计与核验的机器学习研究任务。",
+      "summaryEn": "On December 5, a Berkeley-led team introduced FantasticML, a benchmark of 48 machine-learning research tasks designed and verified with expert involvement.",
+      "change": "评测从单篇论文复现扩展为围绕研究问题比较多种方法。",
+      "changeEn": "The benchmark evaluates research questions against multiple methods instead of reproducing a single paper.",
+      "why": "该评测有助于分析研究智能体的实验能力，但结果受固定任务环境约束。",
+      "whyEn": "The benchmark helps assess research agents, though results remain bounded by fixed task environments.",
+      "watch": "观察独立团队复现、任务扩展及模型在更开放环境中的表现。",
+      "watchEn": "Watch independent replication, new tasks, and performance in more open research environments.",
+      "verification": "官方一手",
+      "source": "Berkeley AI Research",
+      "sources": [
+        "Berkeley AI Research"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Berkeley AI Research",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-06T23:48:56Z",
+      "category": "研究",
+      "region": "全球",
+      "impact": "关注",
+      "score": 86,
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "tags": [
+        "Berkeley",
+        "FantasticML",
+        "评测"
+      ],
+      "rank": 39
     },
     {
       "id": 3906363836,
@@ -1584,7 +1660,7 @@
         "MedGemma",
         "医疗AI"
       ],
-      "rank": 38
+      "rank": 40
     },
     {
       "id": 3906363837,
@@ -1623,7 +1699,7 @@
         "AI Coding",
         "Agent"
       ],
-      "rank": 39
+      "rank": 41
     },
     {
       "id": 3906363845,
@@ -1662,7 +1738,7 @@
         "AI SDK",
         "Agent"
       ],
-      "rank": 40
+      "rank": 42
     },
     {
       "id": 3906363805,
@@ -1701,7 +1777,7 @@
         "决策模型",
         "多模态"
       ],
-      "rank": 41
+      "rank": 43
     },
     {
       "id": 3906363820,
@@ -1740,7 +1816,7 @@
         "Firestore",
         "Bigtable"
       ],
-      "rank": 42
+      "rank": 44
     },
     {
       "id": 3906363831,
@@ -1779,7 +1855,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 43
+      "rank": 45
     },
     {
       "id": 3906363841,
@@ -1818,7 +1894,7 @@
         "Hy4",
         "数学研究"
       ],
-      "rank": 44
+      "rank": 46
     },
     {
       "id": 3906363848,
@@ -1857,7 +1933,84 @@
         "PaddleOCR",
         "文档解析"
       ],
-      "rank": 45
+      "rank": 47
+    },
+    {
+      "id": 3906363851,
+      "title": "Microsoft 为 Windows Insider 预览 Copilot Code",
+      "titleEn": "Copilot Code preview arrives for Windows Insiders",
+      "summary": "Microsoft 于12月4日宣布，Copilot Code 向美国和加拿大符合条件的 Windows Insider 开放预览，用户可用自然语言在电脑上构建工具。",
+      "summaryEn": "On December 4, Microsoft announced a Copilot Code preview for eligible Windows Insiders in the US and Canada, enabling tool creation through natural language.",
+      "change": "预览扩展至持有 Microsoft 365 Premium 或 Pro 的个人账户。",
+      "changeEn": "The preview expands to personal accounts with Microsoft 365 Premium or Pro.",
+      "why": "自然语言生成和可见代码可降低小工具原型的启动成本，但生成结果仍需检查。",
+      "whyEn": "Natural-language generation and visible code may make prototyping easier, but generated results still need review.",
+      "watch": "观察地区与订阅要求是否扩大，以及生成应用的安全与可维护性。",
+      "watchEn": "Watch for expanded regional and subscription access and evidence on application security and maintainability.",
+      "verification": "官方一手",
+      "source": "Microsoft",
+      "sources": [
+        "Microsoft"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Microsoft",
+          "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-06T23:48:56Z",
+      "category": "AI Coding",
+      "region": "全球",
+      "impact": "关注",
+      "score": 84,
+      "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "tags": [
+        "Microsoft",
+        "Copilot Code"
+      ],
+      "rank": 48
+    },
+    {
+      "id": 3906363852,
+      "title": "AWS 预览 Agent 与工作负载身份管理",
+      "titleEn": "AWS previews IAM identities for agents and workloads",
+      "summary": "AWS 12月4日介绍 IAM Agent 与工作负载身份预览，可为 Agent 分配身份并签发短期凭证，支持 EKS 和指定 AgentCore 运行环境。",
+      "summaryEn": "On December 4, AWS described its IAM agent and workload identity preview, with short-lived credentials for supported EKS and AgentCore environments.",
+      "change": "新增集中身份及短期凭证机制，适用于受支持的 Agent 工作负载。",
+      "changeEn": "The preview adds centralized workload identities and short-lived credentials for supported agents.",
+      "why": "独立身份可帮助企业按工作负载限制访问并追踪活动，实际效果取决于策略配置。",
+      "whyEn": "Distinct identities can help enterprises restrict and trace workload access, depending on policy configuration.",
+      "watch": "观察预览覆盖范围、正式可用时间和跨云身份集成。",
+      "watchEn": "Watch preview coverage, general availability, and cross-cloud identity integration.",
+      "verification": "官方一手",
+      "source": "AWS",
+      "sources": [
+        "AWS"
+      ],
+      "sourceLinks": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-06T23:48:56Z",
+      "category": "安全",
+      "region": "全球",
+      "impact": "关注",
+      "score": 84,
+      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "tags": [
+        "AWS",
+        "Agent",
+        "IAM"
+      ],
+      "rank": 49
     },
     {
       "id": 3906363826,
@@ -1896,7 +2049,7 @@
         "Anthropic",
         "Agent"
       ],
-      "rank": 46
+      "rank": 50
     },
     {
       "id": 3906363846,
@@ -1935,7 +2088,7 @@
         "语音识别",
         "API"
       ],
-      "rank": 47
+      "rank": 51
     },
     {
       "id": 3906363849,
@@ -1980,7 +2133,85 @@
         "工业AI",
         "仿真"
       ],
-      "rank": 48
+      "rank": 52
+    },
+    {
+      "id": 3906363854,
+      "title": "Comfy Agent 扩展至 ComfyUI 桌面版",
+      "titleEn": "Comfy Agent is now available in Desktop",
+      "summary": "Comfy Org 12月4日宣布 Comfy Agent 可用于桌面版，支持构建工作流和编写自定义节点；语言模型仍通过其 API 运行。",
+      "summaryEn": "On December 4, Comfy Org brought Comfy Agent to Desktop for workflow creation and custom nodes; its language model still runs through Comfy APIs.",
+      "change": "从云端工作流助手扩展至桌面环境，可使用本机 GPU 和已安装模型。",
+      "changeEn": "The cloud workflow assistant now extends to Desktop and can use installed models and local GPUs.",
+      "why": "创作者可用自然语言搭建本地生成工作流，同时需评估节点执行权限与费用。",
+      "whyEn": "Creators can build local generation workflows in natural language while assessing node execution permissions and costs.",
+      "watch": "观察本地语言模型支持、桌面兼容性和自定义节点安全性。",
+      "watchEn": "Watch local language-model support, desktop compatibility, and custom-node security.",
+      "verification": "官方一手",
+      "source": "Comfy Org",
+      "sources": [
+        "Comfy Org"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Comfy Org",
+          "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-06T23:48:56Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "关注",
+      "score": 83,
+      "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "tags": [
+        "ComfyUI",
+        "Agent",
+        "工作流"
+      ],
+      "rank": 53
+    },
+    {
+      "id": 3906363857,
+      "title": "Anthropic 公开训练损失曲线并讨论能力衡量",
+      "titleEn": "Anthropic publishes pretraining loss curve and pacing analysis",
+      "summary": "Anthropic 首席科学官 Jared Kaplan 12月4日公开预训练损失曲线，并讨论单用损失衡量前沿模型能力的局限。",
+      "summaryEn": "On December 4, Anthropic chief scientist Jared Kaplan shared a pretraining loss curve and discussed the limits of using loss alone to pace model capabilities.",
+      "change": "公司新增公开损失曲线，并提出结合能力指标与独立评估。",
+      "changeEn": "Anthropic disclosed its loss curve and proposed combining capability measures with independent evaluations.",
+      "why": "评估者可据此比较治理指标的覆盖边界，而不能直接比较两家公司损失数值。",
+      "whyEn": "Evaluators can examine the limits of governance metrics, but cannot directly compare the two labs' loss values.",
+      "watch": "观察行业是否形成可审计的共同指标，以及独立评估能否获得模型访问。",
+      "watchEn": "Watch for auditable shared metrics and independent evaluators' access to models.",
+      "verification": "官方一手",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-06T23:48:56Z",
+      "category": "研究",
+      "region": "全球",
+      "impact": "关注",
+      "score": 83,
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "tags": [
+        "Anthropic",
+        "模型评估",
+        "安全"
+      ],
+      "rank": 54
     },
     {
       "id": 3906363804,
@@ -2019,7 +2250,7 @@
         "多模态",
         "微调"
       ],
-      "rank": 49
+      "rank": 55
     },
     {
       "id": 3906363823,
@@ -2058,7 +2289,7 @@
         "昇腾",
         "推理"
       ],
-      "rank": 50
+      "rank": 56
     },
     {
       "id": 3906363825,
@@ -2103,7 +2334,46 @@
         "CellGemma",
         "生物研究"
       ],
-      "rank": 51
+      "rank": 57
+    },
+    {
+      "id": 3906363855,
+      "title": "Multiverse 发布可在边缘设备运行的 Ash 机器人模型",
+      "titleEn": "Multiverse releases Ash robot models for edge hardware",
+      "summary": "Multiverse Computing 12月4日发布 Ash-Droid 与 Ash-Libero 机器人模型，称可在 8GB Jetson 设备离线运行。",
+      "summaryEn": "On December 4, Multiverse Computing released Ash-Droid and Ash-Libero robot models, reporting offline operation on an 8 GB Jetson device.",
+      "change": "公司以 π0.5 为基础压缩并训练出面向不同任务的两个版本。",
+      "changeEn": "The company compressed and trained two task-oriented variants based on pi-zero-point-five.",
+      "why": "较小模型为机器人端侧部署提供新选项；厂商任务成功率目前来自仿真。",
+      "whyEn": "Smaller models offer another option for edge robotics; reported task success currently comes from simulation.",
+      "watch": "观察真实机器人对照测试、商业授权条件和不同硬件下的延迟。",
+      "watchEn": "Watch physical-robot comparisons, commercial license terms, and latency across hardware.",
+      "verification": "官方一手",
+      "source": "Multiverse Computing",
+      "sources": [
+        "Multiverse Computing"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Multiverse Computing",
+          "url": "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-06T23:48:56Z",
+      "category": "模型",
+      "region": "全球",
+      "impact": "关注",
+      "score": 82,
+      "url": "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics",
+      "tags": [
+        "机器人",
+        "边缘推理",
+        "Ash"
+      ],
+      "rank": 58
     },
     {
       "id": 3906363850,
@@ -2142,7 +2412,7 @@
         "Qwen",
         "科研"
       ],
-      "rank": 52
+      "rank": 59
     },
     {
       "id": 3906363824,
@@ -2181,7 +2451,7 @@
         "Claude",
         "Apple Watch"
       ],
-      "rank": 53
+      "rank": 60
     }
   ]
 }
