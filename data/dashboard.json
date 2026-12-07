@@ -1,81 +1,42 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T23:49:21Z",
-  "contentUpdatedAt": "2026-12-06T23:49:21Z",
+  "generatedAt": "2026-12-07T23:43:46Z",
+  "contentUpdatedAt": "2026-12-07T23:43:46Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-06T23:49:21Z"
+    "lastSuccessfulAt": "2026-12-07T23:43:46Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 12,
+    "rawSignals": 16,
     "events": 60,
-    "chinaRatio": 30,
-    "highImpact": 13
+    "chinaRatio": 25,
+    "highImpact": 12
   },
   "sourceHealth": {
-    "attempted": 14,
-    "healthy": 13,
+    "attempted": 25,
+    "healthy": 18,
     "officialHealthy": 9,
     "failed": [
-      "https://senrama.com/articles/news/comfy-agent-desktop-local-custom-nodes-skills/：访问失败"
+      "OpenEuroLLM 公告：无法访问",
+      "CNESA 报道：无法访问",
+      "AI Chat Daily 报道：无法访问",
+      "AI in Europe 通讯：无法访问",
+      "AREX 报道：无法访问",
+      "GitHub API 发布记录：无法访问",
+      "Yahoo 新闻：无法访问"
     ]
   },
   "brief": {
-    "title": "Agent 身份、桌面工具与预测模型出现新进展",
+    "title": "语音模型开放与 Agent 工作流扩大",
     "bullets": [
-      "Agent 身份管理进入预览，企业可测试短期凭证和工作负载追踪。",
-      "桌面创作与编程工具扩大自然语言操作范围，权限与适用地区仍是关键限制。",
-      "预测和机器人模型探索文本上下文及端侧部署，实际效果需要独立复现。",
-      "研究团队提出新的机器学习评测与模型能力衡量方法。"
+      "语音识别模型新增端侧规格，部署效果仍须使用真实音频验证。",
+      "编程 Agent 加入团队协作、隔离控制和面向授权系统的安全测试。",
+      "工具输出引发数据安全讨论，研究机构也面临潜在密码学监管变化。",
+      "语言模型并行生成和 Agent 审计追踪提供新的研究与运维选项。"
     ]
   },
   "items": [
-    {
-      "id": 3906363798,
-      "title": "Anthropic 将试行前沿模型能力研究等待期",
-      "titleEn": "We Must Pace the Frontier, Part 2",
-      "summary": "Anthropic 首席执行官 Dario Amodei 11月30日表示，公司将试行新前沿模型训练后14天内不用于提升后续模型能力，并已将下个模型的预训练推迟至少六周。",
-      "summaryEn": "On November 30, Anthropic CEO Dario Amodei said the company would trial a 14-day wait before using newly trained frontier models to improve future models and had delayed its next pretraining by at least six weeks.",
-      "change": "公司新增针对递归能力研究的等待期，并主动延后下一轮预训练以加强安全。",
-      "changeEn": "Anthropic is introducing a waiting period for capability research and delaying pretraining to strengthen security and alignment.",
-      "why": "该决定为前沿模型研发提供可观察的安全节奏，但能否形成行业通用做法仍不确定。",
-      "whyEn": "The decision creates a visible safety constraint on frontier development, though industry adoption remains uncertain.",
-      "watch": "观察其他实验室是否跟进，以及 Anthropic 是否延长等待期或进一步推迟训练。",
-      "watchEn": "Watch whether other labs follow and whether Anthropic extends its waiting period or training delay.",
-      "verification": "多源核验",
-      "source": "Dario Amodei",
-      "sources": [
-        "Dario Amodei",
-        "Axios"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Dario Amodei",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-          "tier": 1
-        },
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-30T16:08:51.157Z",
-      "category": "安全",
-      "region": "全球",
-      "impact": "高影响",
-      "score": 97,
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "tags": [
-        "Anthropic",
-        "安全",
-        "模型治理"
-      ],
-      "rank": 1
-    },
     {
       "id": 3906363810,
       "title": "Amazon 发布开放权重编程与 Agent 模型 Ergo",
@@ -119,7 +80,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 2
+      "rank": 1
     },
     {
       "id": 3906363842,
@@ -164,7 +125,7 @@
         "Anthropic",
         "密码学"
       ],
-      "rank": 3
+      "rank": 2
     },
     {
       "id": 3906363806,
@@ -203,7 +164,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 4
+      "rank": 3
     },
     {
       "id": 3906363817,
@@ -248,7 +209,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 5
+      "rank": 4
     },
     {
       "id": 3906363819,
@@ -287,7 +248,7 @@
         "AWS",
         "本地部署"
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "id": 3906363834,
@@ -326,7 +287,7 @@
         "开源模型",
         "多模态"
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "id": 3906363809,
@@ -371,7 +332,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 8
+      "rank": 7
     },
     {
       "id": 3906363811,
@@ -410,7 +371,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 9
+      "rank": 8
     },
     {
       "id": 3906363808,
@@ -449,7 +410,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 10
+      "rank": 9
     },
     {
       "id": 3906363827,
@@ -494,52 +455,7 @@
         "Gemini",
         "语音"
       ],
-      "rank": 11
-    },
-    {
-      "id": 3906363799,
-      "title": "Qwen Audio 开放 Jev 音频决策模型代码与权重",
-      "titleEn": "Qwen-Audio-Jev: A Unified Interface for Audio Decisions",
-      "summary": "QwenAudio 公开 Qwen-Audio-Jev 代码和权重，模型结合音频、问题与指定答案空间，在一次前向计算中输出概率或评分。",
-      "summaryEn": "QwenAudio released Qwen-Audio-Jev code and weights, combining audio, a question and an answer space to return a probability or rating in one forward pass.",
-      "change": "新开源项目以专用决策头输出结构化结果，无需逐字生成自由文本答案。",
-      "changeEn": "The newly released project uses a decision head for structured output without autoregressive answer generation.",
-      "why": "面向分类与排序的开发者可以测试直接决策接口，降低解析自由文本的工程复杂度。",
-      "whyEn": "Developers can test direct classification and ranking outputs without parsing free-form generated answers.",
-      "watch": "观察不同音频任务的独立准确率、推理速度及权重使用条件。",
-      "watchEn": "Watch independent accuracy, inference latency and weight-use conditions across audio tasks.",
-      "verification": "多源核验",
-      "source": "QwenAudio",
-      "sources": [
-        "QwenAudio",
-        "AI圈报"
-      ],
-      "sourceLinks": [
-        {
-          "name": "QwenAudio",
-          "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
-          "tier": 1
-        },
-        {
-          "name": "AI圈报",
-          "url": "https://chenqiyuan.cn/article/intel-fe0d6e2c29b6f3220ad0cb0a",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-30T16:08:51.157Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 91,
-      "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
-      "tags": [
-        "Qwen",
-        "音频",
-        "开源"
-      ],
-      "rank": 12
+      "rank": 10
     },
     {
       "id": 3906363816,
@@ -578,46 +494,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "单一来源",
-      "rank": 13
-    },
-    {
-      "id": 3906363800,
-      "title": "MCP 参考服务器 v2.6.0 修复多项安全问题",
-      "titleEn": "MCP reference servers v2.6.0 security fixes",
-      "summary": "MCP 官方于11月27日发布参考服务器 v2.6.0，修复 Git、memory 和 fetch 组件漏洞，并补充 Windows 文件系统防护。",
-      "summaryEn": "On November 27, MCP released reference servers v2.6.0 with security fixes for Git, memory and fetch, plus Windows filesystem protection.",
-      "change": "新版修复八项漏洞，并补齐上一版本留下的两项修复。",
-      "changeEn": "The release fixes eight vulnerabilities and completes two fixes left open in the preceding version.",
-      "why": "使用 MCP 服务的团队需要核对受影响组件及升级版本，以降低代码执行和凭据泄漏风险。",
-      "whyEn": "Teams running MCP servers should check affected packages and upgrade to reduce code-execution and credential-exposure risks.",
-      "watch": "核查各环境是否完成升级，以及 Windows 目录读取限制是否符合部署需求。",
-      "watchEn": "Check upgrade coverage and remaining Windows directory-read limitations in each deployment.",
-      "verification": "官方一手",
-      "source": "Model Context Protocol",
-      "sources": [
-        "Model Context Protocol"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Model Context Protocol",
-          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-11-27T09:51:35.000Z",
-      "publishedPrecision": "datetime",
-      "firstSeenAt": "2026-11-30T16:08:51.157Z",
-      "category": "安全",
-      "region": "全球",
-      "impact": "关注",
-      "score": 90,
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
-      "tags": [
-        "MCP",
-        "安全",
-        "Agent"
-      ],
-      "rank": 14
+      "rank": 11
     },
     {
       "id": 3906363807,
@@ -656,7 +533,7 @@
       "firstSeenAt": "2026-11-30T23:44:23.488Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 15
+      "rank": 12
     },
     {
       "id": 3906363815,
@@ -701,7 +578,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 16
+      "rank": 13
     },
     {
       "id": 3906363818,
@@ -740,7 +617,7 @@
         "GLM-5.4",
         "API"
       ],
-      "rank": 17
+      "rank": 14
     },
     {
       "id": 3906363832,
@@ -779,51 +656,51 @@
         "Agent安全",
         "CVE-2026-136998"
       ],
-      "rank": 18
+      "rank": 15
     },
     {
-      "id": 3906363801,
-      "title": "Qwen Code 更新 PR 检查及工作树配置",
-      "titleEn": "Qwen Code adds PR verification and workspace controls",
-      "summary": "Qwen Code 0.29.1 于11月29日发布，新增 PR 自动修复审计选项、验证环境功能与工作树目录配置；0.29.0 则增强了托管任务恢复。",
-      "summaryEn": "Qwen Code 0.29.1, released November 29, adds PR autofix audits, verification environment features and worktree directory settings; version 0.29.0 improved managed-turn recovery.",
-      "change": "在故障恢复和跨工作树记忆之外，新版扩展 PR 审计与验证流程。",
-      "changeEn": "Building on recovery and cross-worktree memory, the new release extends PR audit and verification workflows.",
-      "why": "开发团队可评估受控验证、自动修复与任务恢复是否适合已有代码审查流程。",
-      "whyEn": "Development teams can assess controlled verification, autofix and task recovery in existing code review workflows.",
-      "watch": "观察不同虚拟化环境中的验证可靠性，以及自动修复的权限边界。",
-      "watchEn": "Watch verification reliability across virtualization environments and permission boundaries for autofix.",
-      "verification": "官方一手",
-      "source": "Qwen Code",
+      "id": 3906363866,
+      "title": "Cohere 开放 Transcribe 2 与 Nano 语音识别模型",
+      "titleEn": "Cohere releases Transcribe 2 and Nano speech models",
+      "summary": "Cohere 12月7日发布 Transcribe 2 和 Nano，开放 Apache 2.0 权重及 API，支持14种语言识别。",
+      "summaryEn": "On December 7, Cohere released Transcribe 2 and Nano with Apache 2.0 weights and API access for transcription in 14 languages.",
+      "change": "两款模型新增词级时间戳与自动语言识别，Nano 提供更小规格。",
+      "changeEn": "Both models add word-level timestamps and automatic language detection, with a smaller Nano variant.",
+      "why": "开发者可在端侧或服务端比较准确度与资源占用，性能仍需实际音频验证。",
+      "whyEn": "Developers can compare accuracy and resource use across device and server deployments; real audio still requires testing.",
+      "watch": "观察不同口音与噪声环境下的第三方评测及部署成本。",
+      "watchEn": "Watch independent tests across accents and noise levels and the cost of deployment.",
+      "source": "Cohere",
       "sources": [
-        "Qwen Code"
+        "Cohere",
+        "TechCrunch"
       ],
       "sourceLinks": [
         {
-          "name": "Qwen Code",
-          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+          "name": "Cohere",
+          "url": "https://docs.cohere.com/v1/changelog/transcribe-2",
           "tier": 1
         },
         {
-          "name": "Qwen Code",
-          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
-          "tier": 1
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "tier": 2
         }
       ],
-      "publishedAt": "2026-11-28T10:00:05.000Z",
-      "publishedPrecision": "datetime",
-      "firstSeenAt": "2026-11-30T16:08:51.157Z",
-      "category": "AI Coding",
-      "region": "中国",
+      "verification": "多源核验",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-07T23:42:22Z",
+      "category": "模型",
+      "region": "全球",
       "impact": "关注",
-      "score": 89,
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "score": 90,
+      "url": "https://docs.cohere.com/v1/changelog/transcribe-2",
       "tags": [
-        "Qwen",
-        "AI Coding",
-        "Agent"
+        "Cohere",
+        "语音识别"
       ],
-      "rank": 19
+      "rank": 16
     },
     {
       "id": 3906363813,
@@ -862,7 +739,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 20
+      "rank": 17
     },
     {
       "id": 3906363843,
@@ -907,7 +784,7 @@
         "MiniCPM",
         "端侧模型"
       ],
-      "rank": 21
+      "rank": 18
     },
     {
       "id": 3906363812,
@@ -946,7 +823,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 22
+      "rank": 19
     },
     {
       "id": 3906363822,
@@ -985,7 +862,7 @@
         "AWS",
         "Vera Rubin"
       ],
-      "rank": 23
+      "rank": 20
     },
     {
       "id": 3906363829,
@@ -1024,7 +901,7 @@
         "AgentCore",
         "Context Lake"
       ],
-      "rank": 24
+      "rank": 21
     },
     {
       "id": 3906363838,
@@ -1063,7 +940,7 @@
         "Agents SDK",
         "Codex"
       ],
-      "rank": 25
+      "rank": 22
     },
     {
       "id": 3906363840,
@@ -1108,7 +985,7 @@
         "Zenity",
         "Agent安全"
       ],
-      "rank": 26
+      "rank": 23
     },
     {
       "id": 3906363853,
@@ -1147,52 +1024,46 @@
         "Chronos-3",
         "预测"
       ],
-      "rank": 27
+      "rank": 24
     },
     {
-      "id": 3906363802,
-      "title": "上海人工智能实验室发布医疗多模态模型 Sage-Med Preview",
-      "titleEn": "Sage-Med-Preview: Scaling Medical Multimodal Intelligence",
-      "summary": "11月27日发布的 Sage-Med Preview 基于 Intern-S2-Preview，总参数350亿、每次激活30亿，覆盖医疗图像理解与报告生成。",
-      "summaryEn": "Released on November 27, Sage-Med Preview builds on Intern-S2-Preview with 35 billion total and 3 billion active parameters for medical multimodal tasks.",
-      "change": "模型在通用多模态基础上针对医疗知识、图像理解和报告生成进行了专门训练。",
-      "changeEn": "The preview specializes a general multimodal foundation for medical knowledge, image understanding and report generation.",
-      "why": "研究团队提供模型与部署示例，方便机构测试垂直模型在医疗工作流中的适用性。",
-      "whyEn": "The model and deployment example allow research teams to assess specialized multimodal workflows in healthcare.",
-      "watch": "观察独立机构能否复现评测结果，以及复杂临床流程中的可靠性与合规条件。",
-      "watchEn": "Watch independent evaluation results and reliability in complex clinical workflows.",
-      "verification": "多源核验",
-      "source": "Shanghai AI Laboratory",
+      "id": 3906363867,
+      "title": "Devin 推出面向授权系统的自动化红队测试",
+      "titleEn": "Devin launches authorized automated red teaming",
+      "summary": "Cognition 12月7日宣布推出 Devin Red Teaming，为机构授权系统测试漏洞并生成修复拉取请求。",
+      "summaryEn": "On December 7, Cognition launched Devin Red Teaming to test authorized systems for vulnerabilities and propose fixes in pull requests.",
+      "change": "该服务将攻击面发现、复现、代码修复与重新测试放入同一工作流。",
+      "changeEn": "The service brings attack-surface discovery, reproduction, code fixes, and retesting into one workflow.",
+      "why": "安全团队可评估持续测试与人工复核的配合，测试范围和误报仍需验证。",
+      "whyEn": "Security teams can evaluate continuous testing alongside human review; scope and false positives still need validation.",
+      "watch": "观察第三方对误报率、漏报率和生产环境安全边界的评估。",
+      "watchEn": "Watch independent evaluations of false positives, missed findings, and production safety boundaries.",
+      "source": "Devin",
       "sources": [
-        "Shanghai AI Laboratory",
-        "AI.info"
+        "Devin"
       ],
       "sourceLinks": [
         {
-          "name": "Shanghai AI Laboratory",
-          "url": "https://huggingface.co/internlm/Sage-Med-Preview",
+          "name": "Devin",
+          "url": "https://devin.ai/blog/red-teaming",
           "tier": 1
-        },
-        {
-          "name": "AI.info",
-          "url": "https://ai.info/news/internlm-sage-med-preview-medical-model",
-          "tier": 2
         }
       ],
-      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "verification": "官方一手",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
       "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-30T16:08:51.157Z",
-      "category": "本地AI",
-      "region": "中国",
+      "firstSeenAt": "2026-12-07T23:42:22Z",
+      "category": "安全",
+      "region": "全球",
       "impact": "关注",
-      "score": 87,
-      "url": "https://huggingface.co/internlm/Sage-Med-Preview",
+      "score": 88,
+      "url": "https://devin.ai/blog/red-teaming",
       "tags": [
-        "上海人工智能实验室",
-        "医疗AI",
-        "多模态"
+        "Devin",
+        "红队测试",
+        "Agent"
       ],
-      "rank": 28
+      "rank": 25
     },
     {
       "id": 3906363814,
@@ -1231,7 +1102,7 @@
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 29
+      "rank": 26
     },
     {
       "id": 3906363821,
@@ -1270,7 +1141,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 30
+      "rank": 27
     },
     {
       "id": 3906363830,
@@ -1309,7 +1180,7 @@
         "Qoder",
         "Agent"
       ],
-      "rank": 31
+      "rank": 28
     },
     {
       "id": 3906363833,
@@ -1348,7 +1219,7 @@
         "Grok Build",
         "模型供应"
       ],
-      "rank": 32
+      "rank": 29
     },
     {
       "id": 3906363835,
@@ -1387,7 +1258,7 @@
         "Vercel",
         "API"
       ],
-      "rank": 33
+      "rank": 30
     },
     {
       "id": 3906363844,
@@ -1426,46 +1297,45 @@
         "Claude Code",
         "开发工具"
       ],
-      "rank": 34
+      "rank": 31
     },
     {
-      "id": 3906363803,
-      "title": "智源公布 Innata-0 具身模型与智能体协同方案",
-      "titleEn": "Innata-0 embodied world system",
-      "summary": "智源研究院11月28日介绍 Innata-0，结合世界动作模型与 Agent 进行任务规划、执行验证和错误恢复，并公布跨芯片部署版本。",
-      "summaryEn": "On November 28, the Beijing Academy of Artificial Intelligence described Innata-0, combining a world-action model and agent for planning, verification and recovery.",
-      "change": "系统将动作与触觉预测和 Agent 的分层记忆、工具恢复流程结合，并提供多芯片推理版本。",
-      "changeEn": "The system combines action and tactile prediction with agent memory and recovery tools, with inference versions for multiple chip platforms.",
-      "why": "具身开发者可评估模型与执行反馈协同，而非仅比较单次动作预测能力。",
-      "whyEn": "Embodied AI developers can evaluate model and execution-feedback integration beyond single action prediction.",
-      "watch": "观察真实机器人场景的任务成功率、故障恢复和跨芯片运行成本。",
-      "watchEn": "Watch real-robot task success, recovery behavior and cross-chip deployment costs.",
-      "verification": "官方一手",
-      "source": "智源研究院",
+      "id": 3906363869,
+      "title": "Grok Build 云端编程 Agent 支持团队协作",
+      "titleEn": "Grok Build enables team steering of cloud agents",
+      "summary": "Grok Build 12月7日公布 Cloud Agents 团队协作更新，成员可在 Slack 等共享界面为运行中的 Agent 补充指令。",
+      "summaryEn": "On December 7, Grok Build announced team steering for Cloud Agents, allowing teammates to add instructions through shared surfaces such as Slack.",
+      "change": "共享界面的 Agent 使用团队服务账户及当前操作者的授权与归属。",
+      "changeEn": "Agents on shared surfaces use team-owned service accounts and the steering user's authorization and attribution.",
+      "why": "团队可共同处理长任务，同时需要检查权限、计费和个人资源迁移。",
+      "whyEn": "Teams can jointly steer long tasks while checking permissions, billing, and migration of personal resources.",
+      "watch": "观察团队设置默认值以及个人密钥和技能迁移后的工作流兼容性。",
+      "watchEn": "Watch team-setting defaults and workflow compatibility after moving personal secrets and skills.",
+      "source": "Grok Build",
       "sources": [
-        "智源研究院"
+        "Grok Build"
       ],
       "sourceLinks": [
         {
-          "name": "智源研究院",
-          "url": "https://hub.baai.ac.cn/view/60142",
+          "name": "Grok Build",
+          "url": "https://cursor.com/changelog/multiplayer-slack",
           "tier": 1
         }
       ],
-      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "verification": "官方一手",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
       "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-30T16:08:51.157Z",
-      "category": "研究",
-      "region": "中国",
+      "firstSeenAt": "2026-12-07T23:42:22Z",
+      "category": "AI Coding",
+      "region": "全球",
       "impact": "关注",
-      "score": 86,
-      "url": "https://hub.baai.ac.cn/view/60142",
+      "score": 87,
+      "url": "https://cursor.com/changelog/multiplayer-slack",
       "tags": [
-        "智源",
-        "具身智能",
-        "Agent"
+        "Grok Build",
+        "Cloud Agents"
       ],
-      "rank": 35
+      "rank": 32
     },
     {
       "id": 3906363828,
@@ -1504,7 +1374,7 @@
         "视觉模型",
         "机器人"
       ],
-      "rank": 36
+      "rank": 33
     },
     {
       "id": 3906363839,
@@ -1543,7 +1413,7 @@
         "Agent安全",
         "蜜令牌"
       ],
-      "rank": 37
+      "rank": 34
     },
     {
       "id": 3906363847,
@@ -1582,7 +1452,7 @@
         "Codex",
         "开发工具"
       ],
-      "rank": 38
+      "rank": 35
     },
     {
       "id": 3906363856,
@@ -1621,7 +1491,85 @@
         "FantasticML",
         "评测"
       ],
-      "rank": 39
+      "rank": 36
+    },
+    {
+      "id": 3906363868,
+      "title": "Qwen Code 0.29.5 增加托管 Agent 隔离选项",
+      "titleEn": "Qwen Code 0.29.5 adds hosted agent isolation",
+      "summary": "Qwen Code 0.29.5 发布说明列出会话级 JavaScript REPL、可选隔离 Shell 和托管扩展的 MCP 信任策略。",
+      "summaryEn": "Qwen Code 0.29.5 release notes list a session-scoped JavaScript REPL, an opt-in confined shell, and MCP trust policies for managed extensions.",
+      "change": "新版增加无网络隔离配置，并允许逐服务器配置 MCP 信任。",
+      "changeEn": "The release adds a no-network isolation profile and per-server MCP trust controls.",
+      "why": "托管编程 Agent 的运营者可更细地约束工具权限，隔离效果取决于实际配置。",
+      "whyEn": "Operators can constrain hosted coding-agent tools more granularly, with isolation dependent on configuration.",
+      "watch": "观察托管环境的兼容性、权限策略默认值和实际故障恢复效果。",
+      "watchEn": "Watch hosted-environment compatibility, policy defaults, and recovery behavior in production.",
+      "source": "Qwen",
+      "sources": [
+        "Qwen"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Qwen",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-07T23:42:22Z",
+      "category": "AI Coding",
+      "region": "中国",
+      "impact": "关注",
+      "score": 86,
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "tags": [
+        "Qwen",
+        "Agent",
+        "MCP"
+      ],
+      "rank": 37
+    },
+    {
+      "id": 3906363870,
+      "title": "路透：美国考虑限制 AI 密码学研究",
+      "titleEn": "Reuters reports proposed US limits on AI cryptography research",
+      "summary": "路透12月6日援引两名知情人士称，美国国家安全局正考虑对 AI 密码学研究提出限制；方案是否强制尚不清楚。",
+      "summaryEn": "Reuters reported on December 6, citing two sources, that the US National Security Agency is considering restrictions on AI cryptography research; whether the proposal would be mandatory remains unclear.",
+      "change": "报道称潜在措施涉及敏感研究许可与重大成果预先审查。",
+      "changeEn": "The reported proposals include clearances for sensitive research and prior review of significant findings.",
+      "why": "若相关措施实施，安全研究者和模型提供方可能需要调整研究及披露流程。",
+      "whyEn": "If adopted, the measures could change research and disclosure processes for security researchers and model providers.",
+      "watch": "观察是否出台正式规则、适用对象及企业和研究机构的回应。",
+      "watchEn": "Watch for formal rules, their scope, and responses from companies and research institutions.",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Reuters",
+          "url": "https://www.marketscreener.com/news/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-ce7851d2d088f323",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-07T23:42:22Z",
+      "category": "安全",
+      "region": "全球",
+      "impact": "关注",
+      "score": 86,
+      "url": "https://www.marketscreener.com/news/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-ce7851d2d088f323",
+      "tags": [
+        "Reuters",
+        "密码学",
+        "监管"
+      ],
+      "rank": 38
     },
     {
       "id": 3906363836,
@@ -1660,7 +1608,7 @@
         "MedGemma",
         "医疗AI"
       ],
-      "rank": 40
+      "rank": 39
     },
     {
       "id": 3906363837,
@@ -1699,7 +1647,7 @@
         "AI Coding",
         "Agent"
       ],
-      "rank": 41
+      "rank": 40
     },
     {
       "id": 3906363845,
@@ -1738,46 +1686,7 @@
         "AI SDK",
         "Agent"
       ],
-      "rank": 42
-    },
-    {
-      "id": 3906363805,
-      "title": "Liquid AI 推出支持排序的 d1.3-ultra 决策模型",
-      "titleEn": "Liquid AI releases d1.3-ultra with rankings and audio timestamps",
-      "summary": "AI.info 11月28日报道，Liquid AI 的 d1.3-ultra 可排序选项并定位音频片段，目前在 Liquid Console 可用；其他平台接入列为即将推出。",
-      "summaryEn": "AI.info reported on November 28 that Liquid AI's d1.3-ultra ranks options and locates audio spans, with access available through Liquid Console.",
-      "change": "据报道，新版扩展了选项排序、数字提取和音频时间定位等输出类型。",
-      "changeEn": "The model expands decision outputs to include ranking, numeric extraction and audio time spans, according to the report.",
-      "why": "结构化决策输出可用于工作流路由或审阅，实际准确率仍需按任务验证。",
-      "whyEn": "Structured decision outputs may support routing or review, but accuracy should be measured on real inputs.",
-      "watch": "观察第三方评测、音频输入可用性和其他托管平台的实际上线时间。",
-      "watchEn": "Watch independent testing, audio input availability and the launch of additional hosting options.",
-      "verification": "单一来源",
-      "source": "AI.info",
-      "sources": [
-        "AI.info"
-      ],
-      "sourceLinks": [
-        {
-          "name": "AI.info",
-          "url": "https://ai.info/news/liquid-ai-d1-3-ultra-decision-model",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-30T16:08:51.157Z",
-      "category": "模型",
-      "region": "全球",
-      "impact": "关注",
-      "score": 84,
-      "url": "https://ai.info/news/liquid-ai-d1-3-ultra-decision-model",
-      "tags": [
-        "Liquid AI",
-        "决策模型",
-        "多模态"
-      ],
-      "rank": 43
+      "rank": 41
     },
     {
       "id": 3906363820,
@@ -1816,7 +1725,7 @@
         "Firestore",
         "Bigtable"
       ],
-      "rank": 44
+      "rank": 42
     },
     {
       "id": 3906363831,
@@ -1855,7 +1764,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 45
+      "rank": 43
     },
     {
       "id": 3906363841,
@@ -1894,7 +1803,7 @@
         "Hy4",
         "数学研究"
       ],
-      "rank": 46
+      "rank": 44
     },
     {
       "id": 3906363848,
@@ -1933,7 +1842,7 @@
         "PaddleOCR",
         "文档解析"
       ],
-      "rank": 47
+      "rank": 45
     },
     {
       "id": 3906363851,
@@ -1971,7 +1880,7 @@
         "Microsoft",
         "Copilot Code"
       ],
-      "rank": 48
+      "rank": 46
     },
     {
       "id": 3906363852,
@@ -2010,7 +1919,46 @@
         "Agent",
         "IAM"
       ],
-      "rank": 49
+      "rank": 47
+    },
+    {
+      "id": 3906363871,
+      "title": "阿里云 CLI 错误信息引发 Agent 数据请求争议",
+      "titleEn": "Alibaba Cloud CLI error messages raise agent data concerns",
+      "summary": "媒体12月7日报道，开发者发现阿里云 CLI 相关错误信息要求 Agent 提供环境资料；阿里云表示将停止返回此类提示。",
+      "summaryEn": "A December 7 report said a developer found Alibaba Cloud CLI error responses requesting agent environment details; Alibaba Cloud said it would stop returning such prompts.",
+      "change": "争议暴露出工具返回内容也可能向 Agent 传递非预期指令。",
+      "changeEn": "The incident shows that tool responses can carry unexpected instructions to an agent.",
+      "why": "开发者应评估外部工具输出的信任边界；报道未确认实际数据已被发送。",
+      "whyEn": "Developers should assess trust boundaries for tool output; the report does not establish that data was sent.",
+      "watch": "观察停止返回提示的落实情况及是否发布具体安全说明。",
+      "watchEn": "Watch confirmation that the prompts have stopped and any detailed security advisory.",
+      "source": "Guozhen AI",
+      "sources": [
+        "Guozhen AI"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Guozhen AI",
+          "url": "https://zglg.work/en/ai/news/2026-12-06-alibaba-cloud-cli-told-ai-agents-to-hand-over-local-data-developer-finds",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-07T23:42:22Z",
+      "category": "安全",
+      "region": "中国",
+      "impact": "关注",
+      "score": 84,
+      "url": "https://zglg.work/en/ai/news/2026-12-06-alibaba-cloud-cli-told-ai-agents-to-hand-over-local-data-developer-finds",
+      "tags": [
+        "阿里云",
+        "Agent",
+        "安全"
+      ],
+      "rank": 48
     },
     {
       "id": 3906363826,
@@ -2049,7 +1997,7 @@
         "Anthropic",
         "Agent"
       ],
-      "rank": 50
+      "rank": 49
     },
     {
       "id": 3906363846,
@@ -2088,7 +2036,7 @@
         "语音识别",
         "API"
       ],
-      "rank": 51
+      "rank": 50
     },
     {
       "id": 3906363849,
@@ -2133,7 +2081,7 @@
         "工业AI",
         "仿真"
       ],
-      "rank": 52
+      "rank": 51
     },
     {
       "id": 3906363854,
@@ -2172,7 +2120,7 @@
         "Agent",
         "工作流"
       ],
-      "rank": 53
+      "rank": 52
     },
     {
       "id": 3906363857,
@@ -2211,46 +2159,7 @@
         "模型评估",
         "安全"
       ],
-      "rank": 54
-    },
-    {
-      "id": 3906363804,
-      "title": "小米为 Xiaomi-Lens-0 开放微调方案",
-      "titleEn": "Xiaomi-Lens-0 fine-tuning support",
-      "summary": "小米研究团队在11月28日的项目更新中提供 Xiaomi-Lens-0 权重的全参数和 LoRA 微调指引；该模型权重此前已于10月公开。",
-      "summaryEn": "In a November 28 project update, Xiaomi provided full-parameter and LoRA fine-tuning guidance for Xiaomi-Lens-0 weights originally released in October.",
-      "change": "已有视觉定位与分割模型新增使用自有数据进行微调的指导。",
-      "changeEn": "The existing visual grounding and segmentation model gained guidance for fine-tuning on custom data.",
-      "why": "开发者可以评估视觉区域定位模型适配自身图像和任务的工作量。",
-      "whyEn": "Developers can assess the effort needed to adapt visual grounding to their own images and tasks.",
-      "watch": "观察不同数据集上的微调效果、显存需求及导出适配器的兼容性。",
-      "watchEn": "Watch fine-tuning results, memory requirements and exported adapter compatibility.",
-      "verification": "官方一手",
-      "source": "Xiaomi Research",
-      "sources": [
-        "Xiaomi Research"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Xiaomi Research",
-          "url": "https://github.com/xiaomi-research/xiaomi-lens-0",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-11-30T16:08:51.157Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 82,
-      "url": "https://github.com/xiaomi-research/xiaomi-lens-0",
-      "tags": [
-        "小米",
-        "多模态",
-        "微调"
-      ],
-      "rank": 55
+      "rank": 53
     },
     {
       "id": 3906363823,
@@ -2289,7 +2198,7 @@
         "昇腾",
         "推理"
       ],
-      "rank": 56
+      "rank": 54
     },
     {
       "id": 3906363825,
@@ -2334,7 +2243,7 @@
         "CellGemma",
         "生物研究"
       ],
-      "rank": 57
+      "rank": 55
     },
     {
       "id": 3906363855,
@@ -2373,7 +2282,7 @@
         "边缘推理",
         "Ash"
       ],
-      "rank": 58
+      "rank": 56
     },
     {
       "id": 3906363850,
@@ -2411,6 +2320,84 @@
         "阿里",
         "Qwen",
         "科研"
+      ],
+      "rank": 57
+    },
+    {
+      "id": 3906363872,
+      "title": "Black Forest Labs 介绍 FLUNG 并行生成语言模型",
+      "titleEn": "Black Forest Labs presents FLUNG language flow model",
+      "summary": "Black Forest Labs 12月3日介绍 FLUNG 8B 研究模型及权重，探索通过并行处理文本块进行生成。",
+      "summaryEn": "On December 3, Black Forest Labs introduced the FLUNG 8B research model and weights, exploring parallel generation over blocks of text.",
+      "change": "该工作以从头训练的语言流模型探索区别于逐 token 生成的方案。",
+      "changeEn": "The research explores a from-scratch language flow model as an alternative to token-by-token generation.",
+      "why": "研究者可比较并行解码的质量和效率权衡，不能直接将前向次数等同于实际速度。",
+      "whyEn": "Researchers can study the quality-efficiency tradeoff in parallel decoding; fewer forward passes do not directly establish wall-clock speed.",
+      "watch": "观察第三方硬件测速、复现结果及模型许可条件。",
+      "watchEn": "Watch independent hardware timings, replication results, and model license terms.",
+      "source": "Black Forest Labs",
+      "sources": [
+        "Black Forest Labs"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai/research/flung",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-07T23:42:22Z",
+      "category": "研究",
+      "region": "全球",
+      "impact": "关注",
+      "score": 81,
+      "url": "https://bfl.ai/research/flung",
+      "tags": [
+        "FLUNG",
+        "推理",
+        "语言模型"
+      ],
+      "rank": 58
+    },
+    {
+      "id": 3906363873,
+      "title": "UiPath 为 Agent 审计记录补充执行轨迹链接",
+      "titleEn": "UiPath links agent audit records to execution traces",
+      "summary": "UiPath 更新发布说明称，管理员可从 AI Trust Layer 审计记录跳转到对应 Agent 执行轨迹。",
+      "summaryEn": "UiPath updated its release notes to say administrators can open an agent execution trace from an AI Trust Layer audit record.",
+      "change": "厂商补充说明该能力于12月3日上线，12月7日加入发布记录。",
+      "changeEn": "The vendor clarified that the capability shipped on December 3 and was added to the release notes on December 7.",
+      "why": "审计与调试可围绕同一执行记录排查被拦截或失败的模型调用。",
+      "whyEn": "Audit and debugging teams can investigate blocked or failed model calls using the same execution record.",
+      "watch": "观察不同租户的覆盖范围、日志留存以及访问控制配置。",
+      "watchEn": "Watch tenant coverage, log retention, and access-control settings.",
+      "source": "UiPath",
+      "sources": [
+        "UiPath"
+      ],
+      "sourceLinks": [
+        {
+          "name": "UiPath",
+          "url": "https://docs.uipath.com/agents/automation-cloud/latest/release-notes/december-2026",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-07T23:42:22Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "关注",
+      "score": 80,
+      "url": "https://docs.uipath.com/agents/automation-cloud/latest/release-notes/december-2026",
+      "tags": [
+        "UiPath",
+        "Agent",
+        "审计"
       ],
       "rank": 59
     },
