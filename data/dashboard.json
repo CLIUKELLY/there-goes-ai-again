@@ -1,87 +1,42 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T23:43:46Z",
-  "contentUpdatedAt": "2026-12-07T23:43:46Z",
+  "generatedAt": "2026-12-08T23:50:29Z",
+  "contentUpdatedAt": "2026-12-08T23:50:29Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-07T23:43:46Z"
+    "lastSuccessfulAt": "2026-12-08T23:50:29Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 16,
+    "rawSignals": 18,
     "events": 60,
-    "chinaRatio": 25,
-    "highImpact": 12
+    "chinaRatio": 28,
+    "highImpact": 6
   },
   "sourceHealth": {
-    "attempted": 25,
-    "healthy": 18,
-    "officialHealthy": 9,
+    "attempted": 34,
+    "healthy": 27,
+    "officialHealthy": 18,
     "failed": [
-      "OpenEuroLLM 公告：无法访问",
-      "CNESA 报道：无法访问",
-      "AI Chat Daily 报道：无法访问",
-      "AI in Europe 通讯：无法访问",
-      "AREX 报道：无法访问",
-      "GitHub API 发布记录：无法访问",
-      "Yahoo 新闻：无法访问"
+      "Sage-Evolve 模型卡：访问受限",
+      "互通倡议原文：访问受限",
+      "音频模型报道：访问受限",
+      "中国经营报报道：访问受限",
+      "HappyWan 报道：访问受限",
+      "Claude Tag 报道：访问受限",
+      "GitHub 博客追踪链接：访问受限"
     ]
   },
   "brief": {
-    "title": "语音模型开放与 Agent 工作流扩大",
+    "title": "图像模型、Agent 协作和推理缓存同步更新",
     "bullets": [
-      "语音识别模型新增端侧规格，部署效果仍须使用真实音频验证。",
-      "编程 Agent 加入团队协作、隔离控制和面向授权系统的安全测试。",
-      "工具输出引发数据安全讨论，研究机构也面临潜在密码学监管变化。",
-      "语言模型并行生成和 Agent 审计追踪提供新的研究与运维选项。"
+      "Google 与阿里发布图像和视频能力，实际生成质量仍需测试。",
+      "Agent 增加团队协作、授权和财务工作流，权限边界成为部署重点。",
+      "Meta 调整模型价格，MiniMax 开放缓存引擎以探索推理容量。",
+      "编程工具探索模型路由和双向测试，实际费用与可靠性需要验证。"
     ]
   },
   "items": [
-    {
-      "id": 3906363810,
-      "title": "Amazon 发布开放权重编程与 Agent 模型 Ergo",
-      "titleEn": "Introducing Amazon Ergo",
-      "summary": "Amazon 12月1日发布面向软件工程和 Agent 工作流的开放权重模型 Ergo，并在 Bedrock 提供按输入每百万词元1美元、输出3美元的服务。",
-      "summaryEn": "On December 1, Amazon released Ergo, an open-weight model for software engineering and agent workflows, with Bedrock pricing of $1 per million input tokens and $3 per million output tokens.",
-      "change": "Amazon 新增可下载权重的自研模型，同时提供基于 Trainium 的托管推理。",
-      "changeEn": "Amazon adds a self-developed model with downloadable weights alongside managed inference on Trainium.",
-      "why": "开发团队获得新的模型和部署选项，但性能与速度仍需在自身代码任务中验证。",
-      "whyEn": "Development teams gain another model and deployment option, but should validate quality and speed on their own coding tasks.",
-      "watch": "观察权重许可、第三方基准以及不同硬件上的推理成本。",
-      "watchEn": "Watch the weights license, independent benchmarks and inference costs across hardware.",
-      "category": "模型",
-      "region": "全球",
-      "impact": "高影响",
-      "score": 96,
-      "tags": [
-        "Amazon",
-        "Ergo",
-        "AI Coding"
-      ],
-      "source": "Amazon",
-      "sources": [
-        "Amazon",
-        "Axios"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Amazon",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "tier": 1
-        },
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model",
-          "tier": 2
-        }
-      ],
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "firstSeenAt": "2026-12-01T23:45:30.951Z",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "verification": "多源核验",
-      "rank": 1
-    },
     {
       "id": 3906363842,
       "title": "OpenAI 与 Anthropic 说明密码学发现并加快迁移",
@@ -125,91 +80,7 @@
         "Anthropic",
         "密码学"
       ],
-      "rank": 2
-    },
-    {
-      "id": 3906363806,
-      "title": "Mistral 开放多模态检索模型 Clipstral",
-      "titleEn": "Introducing Mistral Multimodal Embed",
-      "summary": "Mistral 11月30日发布开放权重的 Clipstral，将图片、视频和多语言文本映射到同一向量空间，提供模型权重与推理代码。",
-      "summaryEn": "On November 30, Mistral released Clipstral, an open-weight model that maps images, video and multilingual text into a shared embedding space, with weights and inference code.",
-      "change": "新增约12亿参数的统一多模态嵌入模型，支持图文及视频检索。",
-      "changeEn": "The new roughly 1.2-billion-parameter embedding model supports unified image, video and text retrieval.",
-      "why": "开发团队可用同一模型构建跨模态搜索和数据筛选，并评估私有化部署。",
-      "whyEn": "Developers can evaluate a single model for cross-modal search, dataset curation and private deployment.",
-      "watch": "观察独立检索评测、不同语言效果和实际硬件成本。",
-      "watchEn": "Watch independent retrieval evaluations, multilingual performance and deployment hardware costs.",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "category": "模型",
-      "region": "全球",
-      "impact": "高影响",
-      "score": 95,
-      "tags": [
-        "Mistral",
-        "多模态",
-        "检索"
-      ],
-      "source": "Mistral",
-      "sources": [
-        "Mistral"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Mistral",
-          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-          "tier": 1
-        }
-      ],
-      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "firstSeenAt": "2026-11-30T23:44:23.488Z",
-      "publishedPrecision": "date",
-      "verification": "官方一手",
-      "rank": 3
-    },
-    {
-      "id": 3906363817,
-      "title": "英国网络安全中心回应 Anthropic 格密码学研究",
-      "titleEn": "NCSC assesses Anthropic lattice cryptography research",
-      "summary": "英国国家网络安全中心12月1日表示，Anthropic 发表的格密码学理论研究不构成对已部署 ML-KEM 和 ML-DSA 标准的实际威胁。",
-      "summaryEn": "On December 1, the UK National Cyber Security Centre said Anthropic's theoretical lattice cryptography research does not pose a practical threat to deployed ML-KEM and ML-DSA standards.",
-      "change": "针对新发表的理论结果，安全机构给出了现行后量子迁移建议不变的评估。",
-      "changeEn": "The security authority assessed the new theoretical result and left its post-quantum migration advice unchanged.",
-      "why": "安全团队可区分研究突破与现实攻击条件，避免据此误判现有系统已被攻破。",
-      "whyEn": "Security teams can distinguish theoretical research from practical attack conditions instead of assuming deployed systems are compromised.",
-      "watch": "观察研究论文的独立复核，以及标准机构是否更新相关迁移建议。",
-      "watchEn": "Watch independent review of the papers and any updated guidance from standards bodies.",
-      "category": "安全",
-      "region": "全球",
-      "impact": "高影响",
-      "score": 94,
-      "tags": [
-        "Anthropic",
-        "密码学",
-        "安全"
-      ],
-      "source": "UK NCSC",
-      "sources": [
-        "UK NCSC",
-        "Associated Press"
-      ],
-      "sourceLinks": [
-        {
-          "name": "UK NCSC",
-          "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf",
-          "tier": 1
-        },
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596",
-          "tier": 2
-        }
-      ],
-      "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_0.pdf",
-      "firstSeenAt": "2026-12-01T23:45:30.951Z",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "verification": "多源核验",
-      "rank": 4
+      "rank": 1
     },
     {
       "id": 3906363819,
@@ -248,7 +119,7 @@
         "AWS",
         "本地部署"
       ],
-      "rank": 5
+      "rank": 2
     },
     {
       "id": 3906363834,
@@ -287,130 +158,51 @@
         "开源模型",
         "多模态"
       ],
-      "rank": 6
+      "rank": 3
     },
     {
-      "id": 3906363809,
-      "title": "NVIDIA 与伙伴规划在以色列分阶段部署逾20万颗 GPU",
-      "titleEn": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
-      "summary": "NVIDIA 11月30日宣布与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，计划到2030年分阶段在以色列部署超过20万颗 GPU。",
-      "summaryEn": "On November 30, NVIDIA and partners announced plans to deploy more than 200,000 GPUs in Israel in phases through 2030.",
-      "change": "多家运营商计划扩充本地 Blackwell 与 Rubin 算力，建设仍将分阶段推进。",
-      "changeEn": "Multiple operators plan to expand local Blackwell and Rubin capacity through phased deployments.",
-      "why": "本地训练与推理算力供给可能扩大，实际可用性取决于各项目交付。",
-      "whyEn": "Local training and inference capacity could expand, depending on delivery of the individual projects.",
-      "watch": "观察项目落地时间、各设施投运规模以及客户获得算力的条件。",
-      "watchEn": "Watch commissioning dates, capacity delivered at each site and customer access terms.",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "category": "算力",
-      "region": "全球",
-      "impact": "高影响",
-      "score": 93,
-      "tags": [
-        "NVIDIA",
-        "GPU",
-        "算力"
-      ],
-      "source": "NVIDIA",
+      "id": 3906363874,
+      "title": "Google 推出 Nano Banana 3 图像模型",
+      "titleEn": "Google launches Nano Banana 3 image model",
+      "summary": "Google 12月8日发布 Nano Banana 3，并更新 Gemini 中的图像生成和编辑体验。",
+      "summaryEn": "On December 8, Google launched Nano Banana 3 and updated image creation and editing in Gemini.",
+      "change": "新版加入对象级编辑、自定义视觉风格和透明背景等功能。",
+      "changeEn": "The update adds object-level editing, custom visual styles, and transparent backgrounds.",
+      "why": "设计团队可测试较细粒度的图像修改，但编辑一致性仍需实测。",
+      "whyEn": "Design teams can test finer-grained image changes, while editing consistency still needs evaluation.",
+      "watch": "观察跨轮编辑稳定性、实际使用限制及输出质量。",
+      "watchEn": "Watch multi-turn consistency, usage limits, and output quality.",
+      "source": "Google",
       "sources": [
-        "NVIDIA",
-        "Associated Press"
+        "Google",
+        "The Verge"
       ],
       "sourceLinks": [
         {
-          "name": "NVIDIA",
-          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
           "tier": 1
         },
         {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/nvidia-israel-blackwell-ai-eb8da43ddb57206f53777f53a6b877fe",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
           "tier": 2
         }
       ],
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
-      "firstSeenAt": "2026-11-30T23:44:23.488Z",
-      "publishedPrecision": "date",
       "verification": "多源核验",
-      "rank": 7
-    },
-    {
-      "id": 3906363811,
-      "title": "AWS 预览 Trainium3SR 推理加速系统",
-      "titleEn": "AWS previews Trainium3SR inference acceleration",
-      "summary": "AWS 12月1日宣布 Trainium3SR 系统进入有限预览，由 Trainium3 处理输入，配合基于 SRAM 的专用芯片加速输出生成。",
-      "summaryEn": "On December 1, AWS announced a limited preview of Trainium3SR, pairing Trainium3 input processing with an SRAM-based chip for output generation.",
-      "change": "相比单独使用 Trainium3，新系统将推理的输入处理与生成阶段分配给不同芯片。",
-      "changeEn": "The new system divides inference input processing and output generation between different chips.",
-      "why": "芯片与服务商可评估分离推理阶段对延迟和成本的影响，厂商速度数据不等于普遍性能。",
-      "whyEn": "Infrastructure teams can assess disaggregated inference latency and cost; vendor speed figures are not universal results.",
-      "watch": "观察预览容量、定价、其他模型支持以及独立测试的吞吐和延迟。",
-      "watchEn": "Watch preview capacity, pricing, support for other models and independent throughput and latency tests.",
-      "category": "算力",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "模型",
       "region": "全球",
-      "impact": "高影响",
+      "impact": "关注",
       "score": 93,
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
       "tags": [
-        "AWS",
-        "Trainium",
-        "推理"
+        "Google",
+        "图像生成"
       ],
-      "source": "AWS",
-      "sources": [
-        "AWS"
-      ],
-      "sourceLinks": [
-        {
-          "name": "AWS",
-          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
-          "tier": 1
-        }
-      ],
-      "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
-      "firstSeenAt": "2026-12-01T23:45:30.951Z",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "verification": "官方一手",
-      "rank": 8
-    },
-    {
-      "id": 3906363808,
-      "title": "AWS Quick 推出面向 Agent 协作的文档套件",
-      "titleEn": "AWS Quick AI-native productivity tools",
-      "summary": "AWS 11月30日宣布 Quick Docs、Sheets 和 Slides：Docs 计划12月开放预览，Sheets 与 Slides 计划2027年1月预览。",
-      "summaryEn": "On November 30, AWS announced Quick Docs, Sheets and Slides, with Docs preview planned for December and Sheets and Slides preview for January 2027.",
-      "change": "Quick 从工作助手扩展到可由人和 Agent 共同编辑的文档、表格与演示文稿。",
-      "changeEn": "Quick is expanding from an assistant into documents, spreadsheets and presentations designed for collaboration with agents.",
-      "why": "企业可评估 Agent 在办公文件中的数据连接和建议式编辑，但具体权限和效果需要试用确认。",
-      "whyEn": "Enterprises can assess connected data and agent-suggested edits in documents, subject to testing permissions and real-world performance.",
-      "watch": "观察预览开放范围、价格、数据访问权限与现有办公文件兼容性。",
-      "watchEn": "Watch preview access, pricing, data permissions and compatibility with existing office files.",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "category": "产品",
-      "region": "全球",
-      "impact": "高影响",
-      "score": 92,
-      "tags": [
-        "AWS",
-        "Agent",
-        "办公"
-      ],
-      "source": "AWS",
-      "sources": [
-        "AWS"
-      ],
-      "sourceLinks": [
-        {
-          "name": "AWS",
-          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-          "tier": 1
-        }
-      ],
-      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-      "firstSeenAt": "2026-11-30T23:44:23.488Z",
-      "publishedPrecision": "date",
-      "verification": "官方一手",
-      "rank": 9
+      "rank": 4
     },
     {
       "id": 3906363827,
@@ -455,130 +247,7 @@
         "Gemini",
         "语音"
       ],
-      "rank": 10
-    },
-    {
-      "id": 3906363816,
-      "title": "阶跃星辰发布旗舰模型 Step 5",
-      "titleEn": "StepFun releases flagship model Step 5",
-      "summary": "据澎湃新闻12月1日报道，阶跃星辰发布 Step 5，面向软件工程、工具调用和专业知识工作，并通过多个平台提供使用。",
-      "summaryEn": "The Paper reported on December 1 that StepFun released Step 5 for software engineering, tool use and professional workflows, available through several platforms.",
-      "change": "Step 5 正式版延续预览版的稀疏混合专家架构，并针对实际任务做了优化。",
-      "changeEn": "The final Step 5 model retains the preview's sparse mixture-of-experts architecture and is optimized for practical tasks.",
-      "why": "开发者获得新的模型服务选项，可在自身任务中比较质量、响应时间和成本。",
-      "whyEn": "Developers have another model service option to compare quality, response time and cost on their own tasks.",
-      "watch": "观察独立编程评测、各平台价格和长上下文稳定性。",
-      "watchEn": "Watch independent coding evaluations, platform pricing and long-context reliability.",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 91,
-      "tags": [
-        "阶跃星辰",
-        "Step 5",
-        "模型"
-      ],
-      "source": "澎湃新闻",
-      "sources": [
-        "澎湃新闻"
-      ],
-      "sourceLinks": [
-        {
-          "name": "澎湃新闻",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34598882",
-          "tier": 2
-        }
-      ],
-      "url": "https://www.thepaper.cn/newsDetail_forward_34598882",
-      "firstSeenAt": "2026-12-01T23:45:30.951Z",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "verification": "单一来源",
-      "rank": 11
-    },
-    {
-      "id": 3906363807,
-      "title": "Ai2 开放五款 Olmicro 小模型及训练过程",
-      "titleEn": "Introducing Olmicro: Small, efficient hybrid models",
-      "summary": "Ai2 11月30日发布五款 Olmicro 基础语言模型，规模从2.75亿至27亿参数，并公开训练数据、代码和中间检查点。",
-      "summaryEn": "On November 30, Ai2 released five Olmicro base language models ranging from 275 million to 2.7 billion parameters, along with training data, code and checkpoints.",
-      "change": "同一混合架构训练方案覆盖五种规模，模型支持最长64K上下文。",
-      "changeEn": "A shared hybrid training recipe now spans five model sizes, each supporting context lengths up to 64K.",
-      "why": "开放中间检查点帮助研究者在较小资源条件下比较训练方法与能力形成。",
-      "whyEn": "Open intermediate checkpoints allow researchers to compare training methods and capability development at smaller scale.",
-      "watch": "观察外部复现实验、后训练表现和不同硬件的实际资源占用。",
-      "watchEn": "Watch external replications, post-training results and resource requirements across hardware.",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "category": "研究",
-      "region": "全球",
-      "impact": "关注",
-      "score": 90,
-      "tags": [
-        "Ai2",
-        "开源",
-        "小模型"
-      ],
-      "source": "Ai2",
-      "sources": [
-        "Ai2"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Ai2",
-          "url": "https://allenai.org/blog/olmicro",
-          "tier": 1
-        }
-      ],
-      "url": "https://allenai.org/blog/olmicro",
-      "firstSeenAt": "2026-11-30T23:44:23.488Z",
-      "publishedPrecision": "date",
-      "verification": "官方一手",
-      "rank": 12
-    },
-    {
-      "id": 3906363815,
-      "title": "百度开源图像转矢量模型 Unlimited SVG",
-      "titleEn": "Baidu releases Unlimited SVG model",
-      "summary": "百度12月1日公开 Unlimited SVG 模型及代码，可将图片等输入转换为可编辑 SVG 矢量代码；项目提供本地推理方案。",
-      "summaryEn": "On December 1, Baidu released the Unlimited SVG model and code for converting images into editable SVG vector code, with local inference options.",
-      "change": "新增基于 DeepSeek-OCR 的专用视觉模型，用于生成可编辑的矢量图形。",
-      "changeEn": "The newly released specialized visual model builds on DeepSeek-OCR to generate editable vector graphics.",
-      "why": "图表和设计工具开发者可评估图像转可编辑图层的效果及后处理工作量。",
-      "whyEn": "Developers of charting and design tools can assess editable vector conversion and the post-processing effort required.",
-      "watch": "观察复杂图纸的几何准确性、文字保真度和本地部署资源需求。",
-      "watchEn": "Watch geometric accuracy, text fidelity and local deployment requirements for complex diagrams.",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 90,
-      "tags": [
-        "百度",
-        "SVG",
-        "开源"
-      ],
-      "source": "Baidu",
-      "sources": [
-        "Baidu",
-        "IT之家"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Baidu",
-          "url": "https://github.com/baidu/Unlimited-SVG",
-          "tier": 1
-        },
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/035/053.htm",
-          "tier": 2
-        }
-      ],
-      "url": "https://github.com/baidu/Unlimited-SVG",
-      "firstSeenAt": "2026-12-01T23:45:30.951Z",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "verification": "多源核验",
-      "rank": 13
+      "rank": 5
     },
     {
       "id": 3906363818,
@@ -617,7 +286,7 @@
         "GLM-5.4",
         "API"
       ],
-      "rank": 14
+      "rank": 6
     },
     {
       "id": 3906363832,
@@ -656,7 +325,7 @@
         "Agent安全",
         "CVE-2026-136998"
       ],
-      "rank": 15
+      "rank": 7
     },
     {
       "id": 3906363866,
@@ -700,46 +369,7 @@
         "Cohere",
         "语音识别"
       ],
-      "rank": 16
-    },
-    {
-      "id": 3906363813,
-      "title": "Bedrock 预览统一预算控制与智能模型路由",
-      "titleEn": "Amazon Bedrock Gateway and smart routing preview",
-      "summary": "AWS 12月1日发布 Bedrock Gateway 与智能路由的受限预览，可按用户或角色设定费用限额，并将请求路由至所选模型。",
-      "summaryEn": "On December 1, AWS announced gated previews of Bedrock Gateway and smart routing, with per-user or role spending controls and routing across selected models.",
-      "change": "企业可在请求到达模型前执行预算限制，并在影子模式测试路由选择。",
-      "changeEn": "Organizations can enforce budgets before model requests and test routing decisions in shadow mode.",
-      "why": "按任务路由与可见的预算边界有助于管理 Agent 用量，但节省幅度应以真实流量验证。",
-      "whyEn": "Task routing and budget boundaries may help manage agent spending, but savings should be validated on real workloads.",
-      "watch": "观察正式可用日期、支持的模型和各类任务的成本与质量变化。",
-      "watchEn": "Watch general availability, supported models and task-level cost and quality.",
-      "category": "产品",
-      "region": "全球",
-      "impact": "关注",
-      "score": 89,
-      "tags": [
-        "AWS",
-        "Bedrock",
-        "模型路由"
-      ],
-      "source": "AWS",
-      "sources": [
-        "AWS"
-      ],
-      "sourceLinks": [
-        {
-          "name": "AWS",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
-          "tier": 1
-        }
-      ],
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
-      "firstSeenAt": "2026-12-01T23:45:30.951Z",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "verification": "官方一手",
-      "rank": 17
+      "rank": 8
     },
     {
       "id": 3906363843,
@@ -784,46 +414,135 @@
         "MiniCPM",
         "端侧模型"
       ],
-      "rank": 18
+      "rank": 9
     },
     {
-      "id": 3906363812,
-      "title": "AWS Greenlight 预览 Agent 策略检查",
-      "titleEn": "AWS Greenlight previews agent policy controls",
-      "summary": "AWS 12月1日推出 Greenlight 预览版，利用自动推理检查 Agent 规则，并在团队批准策略后对工具调用实施约束。",
-      "summaryEn": "On December 1, AWS introduced Greenlight in preview to check agent policies with automated reasoning and enforce approved rules on tool calls.",
-      "change": "新服务从业务资料和运行记录生成候选规则，并提供人工批准和确定性执行环节。",
-      "changeEn": "The new service drafts policies from business material and traces, with human approval and deterministic enforcement.",
-      "why": "企业开发者可评估策略在自动化流程中的覆盖范围，而规则正确性仍取决于配置与审查。",
-      "whyEn": "Enterprise developers can assess policy coverage for automated workflows, while rule quality still depends on configuration and review.",
-      "watch": "观察预览可用范围、策略误拦截率和多 Agent 支持进度。",
-      "watchEn": "Watch preview availability, false blocks and progress on multi-agent support.",
-      "category": "安全",
-      "region": "全球",
-      "impact": "关注",
-      "score": 88,
-      "tags": [
-        "AWS",
-        "Agent",
-        "安全"
-      ],
-      "source": "AWS",
+      "id": 3906363875,
+      "title": "Meta 发布 Muse Ember 1.1 并调整模型价格",
+      "titleEn": "Meta releases Muse Ember 1.1 with new pricing",
+      "summary": "Meta 12月8日发布 Muse Ember 1.1，提供 Muse Code 和模型 API，并宣布试用期后的价格。",
+      "summaryEn": "Meta released Muse Ember 1.1 on December 8 through Muse Code and its model API and announced post-trial pricing.",
+      "change": "厂商称新版本降低输入输出价格，并取消长上下文溢价。",
+      "changeEn": "Meta says the new version lowers input and output prices and removes the long-context premium.",
+      "why": "长上下文工作流可重新比较预算，实际任务质量和费用仍须独立测试。",
+      "whyEn": "Long-context workflows can reassess budgets, while real task quality and costs still require independent testing.",
+      "watch": "观察试用结束后定价、地区可用性和第三方评测。",
+      "watchEn": "Watch post-trial pricing, regional access, and independent evaluations.",
+      "source": "Meta",
       "sources": [
-        "AWS"
+        "Meta"
       ],
       "sourceLinks": [
         {
-          "name": "AWS",
-          "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+          "name": "Meta",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
           "tier": 1
         }
       ],
-      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
-      "firstSeenAt": "2026-12-01T23:45:30.951Z",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 19
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "模型",
+      "region": "全球",
+      "impact": "关注",
+      "score": 89,
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "tags": [
+        "Meta",
+        "Muse Ember"
+      ],
+      "rank": 10
+    },
+    {
+      "id": 3906363879,
+      "title": "阿里云上架 HappyWan 视频生成模型",
+      "titleEn": "Alibaba Cloud lists the HappyWan video model",
+      "summary": "阿里云模型更新记录于12月7日列出 HappyWan，支持文本、图片和参考素材生成及视频延长。",
+      "summaryEn": "Alibaba Cloud listed HappyWan on December 7, supporting text, image and reference-guided video generation and extensions.",
+      "change": "模型提供标准与快速版本，官方列出的单次输出时长最长45秒。",
+      "changeEn": "The model has standard and faster variants, with up to 45 seconds of output listed by the provider.",
+      "why": "创作者可评估长片段生成，但跨镜头一致性和总制作成本仍需验证。",
+      "whyEn": "Creators can evaluate longer clips, while cross-shot consistency and total production costs remain unproven.",
+      "watch": "观察真实项目中的一致性、修改次数及各地区 API 费用。",
+      "watchEn": "Watch consistency in real projects, revision counts, and regional API charges.",
+      "source": "Alibaba Cloud",
+      "sources": [
+        "Alibaba Cloud",
+        "TechNode"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Alibaba Cloud",
+          "url": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models?cb=3",
+          "tier": 1
+        },
+        {
+          "name": "TechNode",
+          "url": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+          "tier": 2
+        }
+      ],
+      "verification": "多源核验",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 89,
+      "url": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models?cb=3",
+      "tags": [
+        "阿里",
+        "HappyWan",
+        "视频"
+      ],
+      "rank": 11
+    },
+    {
+      "id": 3906363882,
+      "title": "MiniMax 开放 MFlashKV 推理存储组件",
+      "titleEn": "MiniMax open-sources the MFlashKV inference component",
+      "summary": "MiniMax 12月7日宣布开放 MFlashKV 远程 NVMe 读写引擎，用于长上下文推理的 KV 缓存。",
+      "summaryEn": "On December 7, MiniMax open-sourced the MFlashKV remote NVMe engine for long-context inference caches.",
+      "change": "组件将部分缓存移至 SSD，并支持昇腾 950DT 实现。",
+      "changeEn": "The component moves part of the cache to SSD and supports an Ascend 950DT implementation.",
+      "why": "部署者可探索扩大并发容量，厂商性能结果不能直接等同于其他环境。",
+      "whyEn": "Operators can explore greater concurrency, but vendor results do not automatically transfer to other environments.",
+      "watch": "观察第三方复现、硬件兼容性与真实延迟和总成本。",
+      "watchEn": "Watch independent replication, hardware compatibility, real latency, and total cost.",
+      "source": "MiniMax",
+      "sources": [
+        "MiniMax",
+        "StorageReview"
+      ],
+      "sourceLinks": [
+        {
+          "name": "MiniMax",
+          "url": "https://www.minimax.io/blog/mflashkv-open",
+          "tier": 1
+        },
+        {
+          "name": "StorageReview",
+          "url": "https://www.storagereview.com/news/minimax-mflashkv-open-source-kv-cache-nvme-ssd",
+          "tier": 2
+        }
+      ],
+      "verification": "多源核验",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "算力",
+      "region": "中国",
+      "impact": "关注",
+      "score": 89,
+      "url": "https://www.minimax.io/blog/mflashkv-open",
+      "tags": [
+        "MiniMax",
+        "推理",
+        "KV缓存"
+      ],
+      "rank": 12
     },
     {
       "id": 3906363822,
@@ -862,7 +581,7 @@
         "AWS",
         "Vera Rubin"
       ],
-      "rank": 20
+      "rank": 13
     },
     {
       "id": 3906363829,
@@ -901,7 +620,7 @@
         "AgentCore",
         "Context Lake"
       ],
-      "rank": 21
+      "rank": 14
     },
     {
       "id": 3906363838,
@@ -940,7 +659,7 @@
         "Agents SDK",
         "Codex"
       ],
-      "rank": 22
+      "rank": 15
     },
     {
       "id": 3906363840,
@@ -985,7 +704,7 @@
         "Zenity",
         "Agent安全"
       ],
-      "rank": 23
+      "rank": 16
     },
     {
       "id": 3906363853,
@@ -1024,7 +743,7 @@
         "Chronos-3",
         "预测"
       ],
-      "rank": 24
+      "rank": 17
     },
     {
       "id": 3906363867,
@@ -1063,46 +782,85 @@
         "红队测试",
         "Agent"
       ],
-      "rank": 25
+      "rank": 18
     },
     {
-      "id": 3906363814,
-      "title": "OpenAI 与 AWS 扩大企业安全和部署合作",
-      "titleEn": "OpenAI and AWS expand enterprise partnership",
-      "summary": "OpenAI 与 AWS 12月1日宣布扩大合作，将 Daybreak 与 AWS Continuum 连接，并为企业提供联合工程部署支持。",
-      "summaryEn": "On December 1, OpenAI and AWS expanded their partnership, connecting Daybreak with AWS Continuum and offering joint engineering support for enterprise deployments.",
-      "change": "既有模型与云服务合作增加安全工作流整合和联合现场工程服务。",
-      "changeEn": "The existing model and cloud partnership now includes security workflow integration and joint deployment engineering.",
-      "why": "使用 AWS 的安全团队可评估漏洞发现与修复工作流的衔接及权限控制。",
-      "whyEn": "Security teams using AWS can assess integrated vulnerability discovery, remediation and access controls.",
-      "watch": "观察服务覆盖范围、申请资格、漏洞修复质量和实际部署方式。",
-      "watchEn": "Watch service availability, eligibility, remediation quality and deployment arrangements.",
-      "category": "安全",
-      "region": "全球",
-      "impact": "关注",
-      "score": 87,
-      "tags": [
-        "OpenAI",
-        "AWS",
-        "安全"
-      ],
-      "source": "OpenAI",
+      "id": 3906363876,
+      "title": "Anthropic 为 Agent 引入 WAG 授权方案",
+      "titleEn": "Anthropic introduces WAG support for agent access",
+      "summary": "Anthropic 12月8日宣布在 Claude Tag 和 Claude Managed Agents 测试基于 OAuth 的 WAG 授权支持。",
+      "summaryEn": "On December 8, Anthropic announced beta support for OAuth-based WAG authorization in Claude Tag and Claude Managed Agents.",
+      "change": "该方案为 Agent 提供短期凭证及范围受限的系统访问。",
+      "changeEn": "The approach provides agents with short-lived credentials and scoped system access.",
+      "why": "企业可探索按 Agent 追踪及撤销权限，跨平台兼容性仍依赖生态支持。",
+      "whyEn": "Organizations can explore agent-specific tracing and revocation, subject to ecosystem interoperability.",
+      "watch": "观察 IETF 草案进度、身份提供商支持及企业部署案例。",
+      "watchEn": "Watch the IETF draft, identity-provider support, and enterprise deployments.",
+      "source": "Anthropic",
       "sources": [
-        "OpenAI"
+        "Anthropic"
       ],
       "sourceLinks": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/workload-authorization-grant",
           "tier": 1
         }
       ],
-      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
-      "firstSeenAt": "2026-12-01T23:45:30.951Z",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "publishedPrecision": "date",
       "verification": "官方一手",
-      "rank": 26
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "安全",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "tags": [
+        "Anthropic",
+        "Agent",
+        "授权"
+      ],
+      "rank": 19
+    },
+    {
+      "id": 3906363881,
+      "title": "GitHub Copilot Fusion 面向所有计划正式可用",
+      "titleEn": "GitHub Copilot Fusion reaches general availability",
+      "summary": "GitHub 12月7日宣布 Copilot Fusion 面向所有 Copilot 计划正式可用，可在编程任务中按轮次选择工作流。",
+      "summaryEn": "On December 7, GitHub made Copilot Fusion generally available on all Copilot plans, selecting workflows for each coding turn.",
+      "change": "Fusion 从 HydraFusion 研究预览转为正式版，提供三个努力程度选项。",
+      "changeEn": "Fusion moves from the HydraFusion research preview to general availability with three effort levels.",
+      "why": "开发者可按任务复杂度比较多模型路由效果，同时应关注缓存成本。",
+      "whyEn": "Developers can compare multi-model routing by task complexity while monitoring cache costs.",
+      "watch": "观察真实代码库中的任务完成率、费用及路由稳定性。",
+      "watchEn": "Watch task completion, cost, and routing stability in real codebases.",
+      "source": "GitHub",
+      "sources": [
+        "GitHub"
+      ],
+      "sourceLinks": [
+        {
+          "name": "GitHub",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "AI Coding",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "tags": [
+        "GitHub",
+        "Copilot",
+        "Agent"
+      ],
+      "rank": 20
     },
     {
       "id": 3906363821,
@@ -1141,7 +899,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 27
+      "rank": 21
     },
     {
       "id": 3906363830,
@@ -1180,7 +938,7 @@
         "Qoder",
         "Agent"
       ],
-      "rank": 28
+      "rank": 22
     },
     {
       "id": 3906363833,
@@ -1219,7 +977,7 @@
         "Grok Build",
         "模型供应"
       ],
-      "rank": 29
+      "rank": 23
     },
     {
       "id": 3906363835,
@@ -1258,7 +1016,7 @@
         "Vercel",
         "API"
       ],
-      "rank": 30
+      "rank": 24
     },
     {
       "id": 3906363844,
@@ -1297,7 +1055,7 @@
         "Claude Code",
         "开发工具"
       ],
-      "rank": 31
+      "rank": 25
     },
     {
       "id": 3906363869,
@@ -1335,7 +1093,7 @@
         "Grok Build",
         "Cloud Agents"
       ],
-      "rank": 32
+      "rank": 26
     },
     {
       "id": 3906363828,
@@ -1374,7 +1132,7 @@
         "视觉模型",
         "机器人"
       ],
-      "rank": 33
+      "rank": 27
     },
     {
       "id": 3906363839,
@@ -1413,7 +1171,7 @@
         "Agent安全",
         "蜜令牌"
       ],
-      "rank": 34
+      "rank": 28
     },
     {
       "id": 3906363847,
@@ -1452,7 +1210,7 @@
         "Codex",
         "开发工具"
       ],
-      "rank": 35
+      "rank": 29
     },
     {
       "id": 3906363856,
@@ -1491,7 +1249,7 @@
         "FantasticML",
         "评测"
       ],
-      "rank": 36
+      "rank": 30
     },
     {
       "id": 3906363868,
@@ -1530,7 +1288,7 @@
         "Agent",
         "MCP"
       ],
-      "rank": 37
+      "rank": 31
     },
     {
       "id": 3906363870,
@@ -1569,7 +1327,46 @@
         "密码学",
         "监管"
       ],
-      "rank": 38
+      "rank": 32
+    },
+    {
+      "id": 3906363878,
+      "title": "Claude 新增 QuickBooks 账务插件",
+      "titleEn": "Claude adds QuickBooks financial workflow plugins",
+      "summary": "Anthropic 与 Intuit 12月8日推出 QuickBooks in Claude 及 Accountant Suite 插件，账务变更须经用户审批。",
+      "summaryEn": "On December 8, Anthropic and Intuit launched QuickBooks and Accountant Suite plugins in Claude, with user approval before ledger changes are saved.",
+      "change": "新插件在原有查询能力之外增加总账读写，会计师插件处于测试阶段。",
+      "changeEn": "The plugin adds general-ledger read and write access beyond earlier lookups; the accountant plugin is in beta.",
+      "why": "财务团队可测试对账与分类工作流，同时保留审批和审计要求。",
+      "whyEn": "Finance teams can test reconciliation and categorization while retaining approval and audit requirements.",
+      "watch": "观察美国以外的可用范围、权限设置和错误处理。",
+      "watchEn": "Watch availability outside the US, permission settings, and error handling.",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "关注",
+      "score": 86,
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "tags": [
+        "Anthropic",
+        "Intuit",
+        "企业"
+      ],
+      "rank": 33
     },
     {
       "id": 3906363836,
@@ -1608,7 +1405,7 @@
         "MedGemma",
         "医疗AI"
       ],
-      "rank": 39
+      "rank": 34
     },
     {
       "id": 3906363837,
@@ -1647,7 +1444,7 @@
         "AI Coding",
         "Agent"
       ],
-      "rank": 40
+      "rank": 35
     },
     {
       "id": 3906363845,
@@ -1686,7 +1483,46 @@
         "AI SDK",
         "Agent"
       ],
-      "rank": 41
+      "rank": 36
+    },
+    {
+      "id": 3906363877,
+      "title": "Claude Tag 在 Slack 面向团队正式开放",
+      "titleEn": "Claude Tag becomes generally available in Slack",
+      "summary": "Anthropic 12月8日宣布 Claude Tag 在 Slack 面向 Team 和 Enterprise 计划正式可用。",
+      "summaryEn": "On December 8, Anthropic made Claude Tag generally available in Slack for Team and Enterprise plans.",
+      "change": "服务从测试版进入正式可用，并提供频道和管理员控制。",
+      "changeEn": "The service moves from beta to general availability with channel and administrator controls.",
+      "why": "团队可在对话中分配任务，使用前需审查连接器权限和使用费用。",
+      "whyEn": "Teams can delegate work in conversation after reviewing connector permissions and usage costs.",
+      "watch": "观察管理员权限配置、跨频道行为和实际使用账单。",
+      "watchEn": "Watch administrator settings, cross-channel behavior, and actual usage bills.",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "关注",
+      "score": 85,
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "tags": [
+        "Anthropic",
+        "Slack",
+        "Agent"
+      ],
+      "rank": 37
     },
     {
       "id": 3906363820,
@@ -1725,7 +1561,7 @@
         "Firestore",
         "Bigtable"
       ],
-      "rank": 42
+      "rank": 38
     },
     {
       "id": 3906363831,
@@ -1764,7 +1600,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 43
+      "rank": 39
     },
     {
       "id": 3906363841,
@@ -1803,7 +1639,7 @@
         "Hy4",
         "数学研究"
       ],
-      "rank": 44
+      "rank": 40
     },
     {
       "id": 3906363848,
@@ -1842,7 +1678,7 @@
         "PaddleOCR",
         "文档解析"
       ],
-      "rank": 45
+      "rank": 41
     },
     {
       "id": 3906363851,
@@ -1880,7 +1716,7 @@
         "Microsoft",
         "Copilot Code"
       ],
-      "rank": 46
+      "rank": 42
     },
     {
       "id": 3906363852,
@@ -1919,7 +1755,7 @@
         "Agent",
         "IAM"
       ],
-      "rank": 47
+      "rank": 43
     },
     {
       "id": 3906363871,
@@ -1958,7 +1794,7 @@
         "Agent",
         "安全"
       ],
-      "rank": 48
+      "rank": 44
     },
     {
       "id": 3906363826,
@@ -1997,7 +1833,7 @@
         "Anthropic",
         "Agent"
       ],
-      "rank": 49
+      "rank": 45
     },
     {
       "id": 3906363846,
@@ -2036,7 +1872,7 @@
         "语音识别",
         "API"
       ],
-      "rank": 50
+      "rank": 46
     },
     {
       "id": 3906363849,
@@ -2081,7 +1917,7 @@
         "工业AI",
         "仿真"
       ],
-      "rank": 51
+      "rank": 47
     },
     {
       "id": 3906363854,
@@ -2120,7 +1956,7 @@
         "Agent",
         "工作流"
       ],
-      "rank": 52
+      "rank": 48
     },
     {
       "id": 3906363857,
@@ -2159,7 +1995,84 @@
         "模型评估",
         "安全"
       ],
-      "rank": 53
+      "rank": 49
+    },
+    {
+      "id": 3906363880,
+      "title": "QwenCloud 上架音频理解模型",
+      "titleEn": "QwenCloud adds audio understanding model",
+      "summary": "QwenCloud 12月8日上架 Qwen-Audio-3.1-Understanding，覆盖新加坡和北京区域。",
+      "summaryEn": "QwenCloud listed Qwen-Audio-3.1-Understanding on December 8 in Singapore and Beijing.",
+      "change": "模型在同一服务中提供语音识别、说话人区分和环境声音理解。",
+      "changeEn": "The service combines speech recognition, speaker-attributed transcription, and environmental audio understanding.",
+      "why": "开发者可减少多步骤音频处理的集成工作，效果取决于录音条件。",
+      "whyEn": "Developers may simplify multi-step audio processing, with performance dependent on recording conditions.",
+      "watch": "观察多人重叠语音、方言和噪声条件下的实际识别表现。",
+      "watchEn": "Watch performance on overlapping speakers, dialects, and noisy recordings.",
+      "source": "QwenCloud",
+      "sources": [
+        "QwenCloud"
+      ],
+      "sourceLinks": [
+        {
+          "name": "QwenCloud",
+          "url": "https://docs.qwencloud.com/changelog/models?model=qwen3.7-max",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 83,
+      "url": "https://docs.qwencloud.com/changelog/models?model=qwen3.7-max",
+      "tags": [
+        "Qwen",
+        "音频理解"
+      ],
+      "rank": 50
+    },
+    {
+      "id": 3906363884,
+      "title": "OpenAI 等公司倡议 Agent 上下文互通",
+      "titleEn": "Companies propose interoperable agent context",
+      "summary": "据 Neural Brew 报道，OpenAI、Microsoft、NVIDIA 和 Notion 12月7日发布开放信，支持 Agent 上下文互通。",
+      "summaryEn": "Neural Brew reported that OpenAI, Microsoft, NVIDIA and Notion published a December 7 open letter supporting interoperable agent context.",
+      "change": "倡议提出复用技能、插件与知识材料，但尚无实施时间表。",
+      "changeEn": "The initiative proposes reusable skills, plugins, and knowledge materials but gives no implementation timeline.",
+      "why": "跨工具迁移可能减少重复配置，实际互通仍取决于后续规范和产品实现。",
+      "whyEn": "Cross-tool portability could reduce repeated setup, depending on future specifications and implementation.",
+      "watch": "观察规范、治理机制及更多 Agent 平台是否加入。",
+      "watchEn": "Watch specifications, governance, and whether more agent platforms join.",
+      "source": "Neural Brew",
+      "sources": [
+        "Neural Brew"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Neural Brew",
+          "url": "https://neuralbrew.ai/en/articles/2026/12/interoperable-context-openai-microsoft-nvidia-notion-portable-agents/",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "产品",
+      "region": "全球",
+      "impact": "关注",
+      "score": 83,
+      "url": "https://neuralbrew.ai/en/articles/2026/12/interoperable-context-openai-microsoft-nvidia-notion-portable-agents/",
+      "tags": [
+        "OpenAI",
+        "Microsoft",
+        "互通"
+      ],
+      "rank": 51
     },
     {
       "id": 3906363823,
@@ -2198,7 +2111,7 @@
         "昇腾",
         "推理"
       ],
-      "rank": 54
+      "rank": 52
     },
     {
       "id": 3906363825,
@@ -2243,7 +2156,7 @@
         "CellGemma",
         "生物研究"
       ],
-      "rank": 55
+      "rank": 53
     },
     {
       "id": 3906363855,
@@ -2281,6 +2194,83 @@
         "机器人",
         "边缘推理",
         "Ash"
+      ],
+      "rank": 54
+    },
+    {
+      "id": 3906363883,
+      "title": "中国电信发布 Xing4.1-Preview 模型",
+      "titleEn": "China Telecom introduces Xing4.1-Preview model",
+      "summary": "据 IT之家报道，中国电信12月4日正式介绍 Xing4.1-Preview，模型此前已在平台开放。",
+      "summaryEn": "IT Home reported that China Telecom formally introduced Xing4.1-Preview on December 4 after its earlier platform release.",
+      "change": "发布活动明确了该模型面向代码与智能体任务的定位。",
+      "changeEn": "The launch event clarified the model's focus on coding and agent tasks.",
+      "why": "开发者可评估另一种国产算力训练模型，效果仍需独立基准和任务验证。",
+      "whyEn": "Developers can evaluate another model trained on domestic infrastructure, with independent task testing still needed.",
+      "watch": "观察模型部署兼容性、第三方编码评测与平台可用范围。",
+      "watchEn": "Watch deployment compatibility, independent coding evaluations, and platform availability.",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceLinks": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/037/086.htm",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-04T09:00:16.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 82,
+      "url": "https://www.ithome.com/1/037/086.htm",
+      "tags": [
+        "中国电信",
+        "Xing4.1"
+      ],
+      "rank": 55
+    },
+    {
+      "id": 3906363885,
+      "title": "Google 介绍内部 BugFixAgent 双向测试流程",
+      "titleEn": "Google details internal BugFixAgent verification",
+      "summary": "Google 12月8日介绍内部 BugFixAgent，使用 Gemini 将缺陷报告转为待审核的代码修复。",
+      "summaryEn": "On December 8, Google described its internal Gemini-based BugFixAgent for turning defect reports into review-ready patches.",
+      "change": "该流程对补丁前后分别运行回归测试，并保留人工合并审批。",
+      "changeEn": "The workflow runs regression tests with and without a patch and retains human merge approval.",
+      "why": "工程团队可借鉴双向验证来识别无效测试，但该内部系统并未作为产品发布。",
+      "whyEn": "Engineering teams can learn from bidirectional verification; this internal system is not a released product.",
+      "watch": "观察其他代码库能否复现测试方法及人工审核负担。",
+      "watchEn": "Watch replication in other codebases and the workload remaining for reviewers.",
+      "source": "Google Cloud",
+      "sources": [
+        "Google Cloud"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Google Cloud",
+          "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-08T23:50:03Z",
+      "category": "AI Coding",
+      "region": "全球",
+      "impact": "关注",
+      "score": 82,
+      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale",
+      "tags": [
+        "Google",
+        "Agent",
+        "测试"
       ],
       "rank": 56
     },
