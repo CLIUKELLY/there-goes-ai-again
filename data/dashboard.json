@@ -1,77 +1,76 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T23:51:12Z",
-  "contentUpdatedAt": "2026-12-11T23:51:12Z",
+  "generatedAt": "2026-12-12T23:54:01Z",
+  "contentUpdatedAt": "2026-12-12T23:54:01Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-11T23:51:12Z"
+    "lastSuccessfulAt": "2026-12-12T23:54:01Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 15,
-    "events": 73,
+    "rawSignals": 7,
+    "events": 71,
     "chinaRatio": 25,
     "highImpact": 1
   },
   "sourceHealth": {
-    "attempted": 24,
-    "healthy": 23,
-    "officialHealthy": 17,
+    "attempted": 14,
+    "healthy": 13,
+    "officialHealthy": 9,
     "failed": [
-      "Financial Times MiniMax 报道：正文受订阅限制"
+      "Cloudflare Infire 带查询参数的公告链接访问失败；无参数原文可访问"
     ]
   },
   "brief": {
-    "title": "语音模型与智能体开发工具继续更新",
+    "title": "长任务模型与推理工具带来新选项",
     "bullets": [
-      "Claude Duet 扩大开放范围，Gemini 推出批量及实时转录模型。",
-      "Qwen Code 和 Codex 更新开发工具与云端会话能力。",
-      "Grafana 提供可观测性和智能体评估模型，火山引擎推出知识视频接口。"
+      "OpenAI 开始发布可直接理解音视频的 GPT-6.3 Astra。",
+      "Cloudflare 开源推理引擎并推出多模态决策模型。",
+      "Qwen 更新开发工具与多媒体研究，上海人工智能实验室开放模型权重。"
     ]
   },
   "items": [
     {
-      "id": 3906363842,
-      "title": "OpenAI 与 Anthropic 说明密码学发现并加快迁移",
-      "titleEn": "OpenAI and Anthropic clarify cryptography discoveries",
-      "summary": "OpenAI 与 Anthropic 12月5日联合表示，两家公司测试未发布模型时分别发现部分互联网密码学的弱点；双方称这些发现不影响 NIST 后量子标准，也不构成对公众的即时威胁。",
-      "summaryEn": "On December 5, OpenAI and Anthropic said researchers separately found weaknesses in some internet cryptography while testing unreleased models; they said the findings do not affect NIST post-quantum standards or pose an immediate public threat.",
-      "change": "两家公司首次联合说明各自发现，并将自身系统的后量子迁移计划提前至2027年上半年。",
-      "changeEn": "The companies jointly described their separate findings and moved their own post-quantum migrations forward to the first half of 2027.",
-      "why": "企业安全团队可据此盘点密码资产及迁移计划，但尚不能从声明推断具体攻击方法或影响范围。",
-      "whyEn": "Security teams can inventory cryptographic assets and migration plans, but the statement does not establish specific attack methods or scope.",
-      "watch": "观察相关机构是否公开受影响算法、技术细节及迁移实施指南。",
-      "watchEn": "Watch whether authorities publish affected algorithms, technical details and migration guidance.",
-      "verification": "多源核验",
+      "id": 3906363924,
+      "title": "OpenAI 推出 GPT-6.3 Astra，支持音视频理解",
+      "titleEn": "OpenAI launches GPT-6.3 Astra with audio and video understanding",
+      "summary": "OpenAI 12月11日开始在 ChatGPT、Codex 和 API 推出 GPT-6.3 Astra，支持直接理解音频与视频。",
+      "summaryEn": "On December 11, OpenAI began rolling out GPT-6.3 Astra in ChatGPT, Codex and the API, with direct audio and video understanding.",
+      "change": "Responses API 的持续推理测试版允许单次请求运行最长24小时，可能消耗更多 token。",
+      "changeEn": "Persistent reasoning in the Responses API beta supports a request for up to 24 hours and may use more tokens.",
+      "why": "开发者获得多模态分析和长时间任务的新选项，效果与成本仍需实际测试。",
+      "whyEn": "Developers gain options for multimodal analysis and long-running tasks, subject to real-world cost and reliability testing.",
+      "watch": "比较实际任务的完成率、费用与长时间运行的安全表现。",
+      "watchEn": "Compare completion rates, costs and safety in long-running real-world tasks.",
+      "category": "模型",
+      "region": "全球",
+      "score": 96,
+      "impact": "高影响",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-12T23:54:01Z",
       "source": "OpenAI",
       "sources": [
         "OpenAI",
-        "Axios"
+        "Reuters"
       ],
       "sourceLinks": [
         {
           "name": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
           "tier": 1
         },
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
           "tier": 2
         }
       ],
-      "publishedAt": "2026-12-05T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "安全",
-      "region": "全球",
-      "impact": "高影响",
-      "score": 96,
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "verification": "多源核验",
+      "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
       "tags": [
         "OpenAI",
-        "Anthropic",
-        "密码学"
+        "多模态"
       ],
       "rank": 1
     },
@@ -526,51 +525,6 @@
       "rank": 12
     },
     {
-      "id": 3906363843,
-      "title": "面壁与 OpenBMB 发布 MiniCPM5 端侧模型",
-      "titleEn": "OpenBMB releases MiniCPM5 for on-device agents",
-      "summary": "OpenBMB 官方仓库记录，MiniCPM5-15B-A2.5B 于12月3日发布，提供模型权重及部署、微调资料。",
-      "summaryEn": "OpenBMB's repository records the December 3 release of MiniCPM5-15B-A2.5B, with model weights and deployment and fine-tuning resources.",
-      "change": "MiniCPM5 系列新增 15B 总参数、每次激活约 2.5B 参数的混合专家模型。",
-      "changeEn": "The MiniCPM5 family adds a mixture-of-experts model with 15B total and approximately 2.5B active parameters.",
-      "why": "开发团队可以评估较小模型在设备端执行智能体任务的可行性，硬件和量化条件仍需单独确认。",
-      "whyEn": "Teams can assess a smaller model for on-device agent tasks, subject to their hardware and quantization constraints.",
-      "watch": "观察中文任务、工具调用成功率及不同设备的内存和速度表现。",
-      "watchEn": "Watch Chinese task quality, tool-calling success, and memory and speed across devices.",
-      "verification": "多源核验",
-      "source": "OpenBMB",
-      "sources": [
-        "OpenBMB",
-        "IT之家"
-      ],
-      "sourceLinks": [
-        {
-          "name": "OpenBMB",
-          "url": "https://github.com/OpenBMB/MiniCPM/",
-          "tier": 1
-        },
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/036/912.htm",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 89,
-      "url": "https://github.com/OpenBMB/MiniCPM/",
-      "tags": [
-        "OpenBMB",
-        "MiniCPM",
-        "端侧模型"
-      ],
-      "rank": 13
-    },
-    {
       "id": 3906363876,
       "title": "Anthropic 为 Agent 引入 WAG 授权方案",
       "titleEn": "Anthropic introduces WAG support for agent access",
@@ -607,7 +561,7 @@
         "Agent",
         "授权"
       ],
-      "rank": 14
+      "rank": 13
     },
     {
       "id": 3906363867,
@@ -646,7 +600,7 @@
         "红队测试",
         "Agent"
       ],
-      "rank": 15
+      "rank": 14
     },
     {
       "id": 3906363881,
@@ -685,7 +639,7 @@
         "Copilot",
         "Agent"
       ],
-      "rank": 16
+      "rank": 15
     },
     {
       "id": 3906363853,
@@ -724,7 +678,7 @@
         "Chronos-3",
         "预测"
       ],
-      "rank": 17
+      "rank": 16
     },
     {
       "id": 3906363900,
@@ -763,7 +717,7 @@
         "Copilot",
         "图像"
       ],
-      "rank": 18
+      "rank": 17
     },
     {
       "id": 3906363888,
@@ -802,7 +756,7 @@
         "Codex",
         "CLI"
       ],
-      "rank": 19
+      "rank": 18
     },
     {
       "id": 3906363901,
@@ -841,7 +795,7 @@
         "Gemini",
         "AI Coding"
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "id": 3906363869,
@@ -879,46 +833,7 @@
         "Grok Build",
         "Cloud Agents"
       ],
-      "rank": 21
-    },
-    {
-      "id": 3906363844,
-      "title": "Claude Code 2.1.337 增加后台技能与安全退出",
-      "titleEn": "Claude Code 2.1.337 adds background skills and fail-closed runs",
-      "summary": "Anthropic 的更新日志显示，Claude Code 2.1.337 于12月4日发布，支持将技能移至后台并调整自动模式检查失败的退出行为。",
-      "summaryEn": "Anthropic's changelog says Claude Code 2.1.337 was released on December 4, adding background skills and changing exit behavior when automatic checks fail.",
-      "change": "桌面、云端及远程控制会话新增技能后台运行；自动模式无法检查操作时，命令行和 SDK 默认报错退出。",
-      "changeEn": "Desktop, cloud and remote sessions gain background skill execution; CLI and SDK runs now fail by default when auto mode cannot check an action.",
-      "why": "依赖自动化脚本的开发团队需要检查退出码处理，以免版本更新改变持续集成或任务调度行为。",
-      "whyEn": "Teams using automation should review exit-code handling because the update can change CI and scheduled-task behavior.",
-      "watch": "观察后台运行的供应商限制，以及既有脚本对错误状态的兼容性。",
-      "watchEn": "Watch provider restrictions on background execution and compatibility of existing error-handling scripts.",
-      "verification": "官方一手",
-      "source": "Anthropic",
-      "sources": [
-        "Anthropic"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Anthropic",
-          "url": "https://code.claude.com/docs/en/changelog",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 87,
-      "url": "https://code.claude.com/docs/en/changelog",
-      "tags": [
-        "Anthropic",
-        "Claude Code",
-        "开发工具"
-      ],
-      "rank": 22
+      "rank": 20
     },
     {
       "id": 3906363914,
@@ -957,7 +872,7 @@
         "扩散模型",
         "开源"
       ],
-      "rank": 23
+      "rank": 21
     },
     {
       "id": 3906363915,
@@ -996,7 +911,7 @@
         "AI Coding",
         "CLI"
       ],
-      "rank": 24
+      "rank": 22
     },
     {
       "id": 3906363891,
@@ -1035,7 +950,7 @@
         "Claude",
         "数据驻留"
       ],
-      "rank": 25
+      "rank": 23
     },
     {
       "id": 3906363878,
@@ -1074,7 +989,7 @@
         "Intuit",
         "企业"
       ],
-      "rank": 26
+      "rank": 24
     },
     {
       "id": 3906363902,
@@ -1113,7 +1028,7 @@
         "多模态",
         "开源"
       ],
-      "rank": 27
+      "rank": 25
     },
     {
       "id": 3906363868,
@@ -1152,7 +1067,7 @@
         "Agent",
         "MCP"
       ],
-      "rank": 28
+      "rank": 26
     },
     {
       "id": 3906363870,
@@ -1191,7 +1106,7 @@
         "密码学",
         "监管"
       ],
-      "rank": 29
+      "rank": 27
     },
     {
       "id": 3906363856,
@@ -1230,46 +1145,51 @@
         "FantasticML",
         "评测"
       ],
-      "rank": 30
+      "rank": 28
     },
     {
-      "id": 3906363847,
-      "title": "Codex CLI 0.174 增加云会话入口",
-      "titleEn": "Codex CLI 0.174 adds cloud conversation controls",
-      "summary": "OpenAI 于12月4日发布 Codex CLI 0.174.0，新增从终端启动或恢复云会话以及统一浏览本地和云任务的能力。",
-      "summaryEn": "On December 4, OpenAI released Codex CLI 0.174.0 with terminal commands for starting or resuming cloud chats and browsing local and cloud tasks together.",
-      "change": "新版本增加云会话命令、任务面板及断线后恢复遗漏回复的改进。",
-      "changeEn": "The release adds cloud session commands, a task panel and improved recovery of replies after disconnection.",
-      "why": "开发者可以在终端更方便地切换工作上下文，但功能可用性取决于账户与环境设置。",
-      "whyEn": "Developers can navigate task contexts more easily in the terminal, subject to account and environment availability.",
-      "watch": "观察云会话连接稳定性、任务恢复及组织权限配置。",
-      "watchEn": "Watch cloud connection reliability, task recovery and organizational permission settings.",
-      "verification": "官方一手",
-      "source": "OpenAI",
+      "id": 3906363925,
+      "title": "Cloudflare 开源 Rust 推理引擎 Infire",
+      "titleEn": "Cloudflare open-sources its Rust inference engine Infire",
+      "summary": "Cloudflare 12月11日以 Apache 2.0 开源 Rust 推理引擎 Infire，定位为研究与工程参考。",
+      "summaryEn": "On December 11, Cloudflare released its Rust inference engine Infire under Apache 2.0 as a research and engineering reference.",
+      "change": "Infire 源码现已公开；公司表示新模型部署将采用其他推理引擎。",
+      "changeEn": "Infire source code is now public; the company says other engines will serve new model deployments.",
+      "why": "开发者可研究推理引擎设计，但不能假定这一参考实现适合生产部署。",
+      "whyEn": "Developers can study inference engine design, but should not assume the reference implementation is production-ready.",
+      "watch": "关注社区维护和目标模型上的独立兼容性与性能测试。",
+      "watchEn": "Watch community maintenance and independent compatibility and performance tests.",
+      "category": "算力",
+      "region": "全球",
+      "score": 86,
+      "impact": "关注",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-12T23:54:01Z",
+      "source": "Cloudflare",
       "sources": [
-        "OpenAI"
+        "Cloudflare",
+        "The Next Web"
       ],
       "sourceLinks": [
         {
-          "name": "OpenAI",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+          "name": "Cloudflare",
+          "url": "https://blog.cloudflare.com/open-sourcing-infire/",
           "tier": 1
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/cloudflare-open-sources-infire-rust-inference-engine",
+          "tier": 2
         }
       ],
-      "publishedAt": "2026-12-04T02:05:00.000Z",
-      "publishedPrecision": "datetime",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 86,
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "verification": "多源核验",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
       "tags": [
-        "OpenAI",
-        "Codex",
-        "开发工具"
+        "Cloudflare",
+        "推理"
       ],
-      "rank": 31
+      "rank": 29
     },
     {
       "id": 3906363919,
@@ -1308,7 +1228,7 @@
         "Codex",
         "开发工具"
       ],
-      "rank": 32
+      "rank": 30
     },
     {
       "id": 3906363904,
@@ -1347,7 +1267,7 @@
         "SynthID",
         "内容溯源"
       ],
-      "rank": 33
+      "rank": 31
     },
     {
       "id": 3906363905,
@@ -1386,7 +1306,7 @@
         "Agent",
         "安全"
       ],
-      "rank": 34
+      "rank": 32
     },
     {
       "id": 3906363889,
@@ -1425,7 +1345,7 @@
         "Agent SDK",
         "开发者"
       ],
-      "rank": 35
+      "rank": 33
     },
     {
       "id": 3906363877,
@@ -1464,7 +1384,7 @@
         "Slack",
         "Agent"
       ],
-      "rank": 36
+      "rank": 34
     },
     {
       "id": 3906363892,
@@ -1503,46 +1423,7 @@
         "检索",
         "开源"
       ],
-      "rank": 37
-    },
-    {
-      "id": 3906363845,
-      "title": "Vercel AI SDK 7.1 增强长任务控制",
-      "titleEn": "Vercel AI SDK 7.1 adds controls for long-running agents",
-      "summary": "Vercel 于12月3日发布 AI SDK 7.1，加入运行中纠偏、流重试及跨进程工作流追踪等能力。",
-      "summaryEn": "On December 3, Vercel released AI SDK 7.1 with in-flight steering, stream retries and tracing across multi-process workflows.",
-      "change": "新版增加五种编程智能体适配器，并为长任务提供超时和失败恢复控制。",
-      "changeEn": "The release adds five coding-agent adapters and timeout and failure-recovery controls for long-running tasks.",
-      "why": "团队可更灵活地连接不同智能体并排查长任务，但需评估迁移成本和工具权限。",
-      "whyEn": "Teams can connect different agents and debug long tasks more flexibly, while assessing migration costs and tool permissions.",
-      "watch": "观察不同适配器的功能差异、重试语义及生产环境稳定性。",
-      "watchEn": "Watch feature differences across adapters, retry semantics and production stability.",
-      "verification": "官方一手",
-      "source": "Vercel",
-      "sources": [
-        "Vercel"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Vercel",
-          "url": "https://vercel.com/blog/ai-sdk-7-1",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "产品",
-      "region": "全球",
-      "impact": "关注",
-      "score": 85,
-      "url": "https://vercel.com/blog/ai-sdk-7-1",
-      "tags": [
-        "Vercel",
-        "AI SDK",
-        "Agent"
-      ],
-      "rank": 38
+      "rank": 35
     },
     {
       "id": 3906363903,
@@ -1581,7 +1462,7 @@
         "AI Gateway",
         "预算"
       ],
-      "rank": 39
+      "rank": 36
     },
     {
       "id": 3906363910,
@@ -1620,7 +1501,7 @@
         "企业Agent",
         "数据"
       ],
-      "rank": 40
+      "rank": 37
     },
     {
       "id": 3906363916,
@@ -1659,7 +1540,7 @@
         "Qwen",
         "可观测性"
       ],
-      "rank": 41
+      "rank": 38
     },
     {
       "id": 3906363895,
@@ -1704,7 +1585,7 @@
         "LingDT",
         "Agent"
       ],
-      "rank": 42
+      "rank": 39
     },
     {
       "id": 3906363871,
@@ -1743,7 +1624,7 @@
         "Agent",
         "安全"
       ],
-      "rank": 43
+      "rank": 40
     },
     {
       "id": 3906363851,
@@ -1781,7 +1662,7 @@
         "Microsoft",
         "Copilot Code"
       ],
-      "rank": 44
+      "rank": 41
     },
     {
       "id": 3906363852,
@@ -1820,46 +1701,7 @@
         "Agent",
         "IAM"
       ],
-      "rank": 45
-    },
-    {
-      "id": 3906363848,
-      "title": "百度开放 PaddleOCR-VL-1.8 文档解析模型",
-      "titleEn": "PaddlePaddle releases PaddleOCR-VL-1.8 for document parsing",
-      "summary": "PaddlePaddle 于12月3日发布 PaddleOCR-VL-1.8 模型及技术报告，面向文档版面、表格和公式解析。",
-      "summaryEn": "On December 3, PaddlePaddle released the PaddleOCR-VL-1.8 model and technical report for document layout, table and formula parsing.",
-      "change": "新版本更新版面分析组件和识别权重，保留两阶段文档解析设计。",
-      "changeEn": "The new release updates its layout component and recognition weights while retaining a two-stage parsing design.",
-      "why": "文档处理团队可以评估对复杂扫描件的解析效果，但厂商基准不能代替自身样本测试。",
-      "whyEn": "Document teams can evaluate complex scans, but vendor benchmarks do not replace tests on their own documents.",
-      "watch": "观察跨页表格、低质量扫描件以及部署吞吐的独立测试结果。",
-      "watchEn": "Watch independent tests on cross-page tables, degraded scans and deployment throughput.",
-      "verification": "官方一手",
-      "source": "PaddlePaddle",
-      "sources": [
-        "PaddlePaddle"
-      ],
-      "sourceLinks": [
-        {
-          "name": "PaddlePaddle",
-          "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 84,
-      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
-      "tags": [
-        "百度",
-        "PaddleOCR",
-        "文档解析"
-      ],
-      "rank": 46
+      "rank": 42
     },
     {
       "id": 3906363917,
@@ -1898,7 +1740,7 @@
         "Agent",
         "评测"
       ],
-      "rank": 47
+      "rank": 43
     },
     {
       "id": 3906363893,
@@ -1937,7 +1779,7 @@
         "SkyAudio",
         "音频"
       ],
-      "rank": 48
+      "rank": 44
     },
     {
       "id": 3906363880,
@@ -1975,7 +1817,7 @@
         "Qwen",
         "音频理解"
       ],
-      "rank": 49
+      "rank": 45
     },
     {
       "id": 3906363884,
@@ -2014,7 +1856,7 @@
         "Microsoft",
         "互通"
       ],
-      "rank": 50
+      "rank": 46
     },
     {
       "id": 3906363854,
@@ -2053,7 +1895,7 @@
         "Agent",
         "工作流"
       ],
-      "rank": 51
+      "rank": 47
     },
     {
       "id": 3906363857,
@@ -2092,91 +1934,45 @@
         "模型评估",
         "安全"
       ],
-      "rank": 52
+      "rank": 48
     },
     {
-      "id": 3906363846,
-      "title": "Microsoft 推出 MAI Transcribe 2.5 语音转录",
-      "titleEn": "Microsoft releases MAI Transcribe 2.5 speech recognition",
-      "summary": "Microsoft AI 于12月3日发布 MAI Transcribe 2.5，支持65种语言的语音转文字并公布每小时音频0.10美元的价格。",
-      "summaryEn": "On December 3, Microsoft AI released MAI Transcribe 2.5, supporting speech transcription in 65 languages at a stated price of $0.10 per audio hour.",
-      "change": "新版本在前代基础上扩展关键词支持，并更新转录和说话人区分能力。",
-      "changeEn": "The successor expands keyword support and updates transcription and speaker diarization capabilities.",
-      "why": "语音产品团队获得新的多语言转录选择，质量和成本仍应在目标口音及录音条件下测试。",
-      "whyEn": "Speech product teams gain another multilingual transcription option, with quality and cost to be tested on target accents and recordings.",
-      "watch": "观察中文口音、嘈杂会议场景的准确率以及不同服务渠道的实际计费。",
-      "watchEn": "Watch accuracy on Chinese accents and noisy meetings, and billing across service providers.",
-      "verification": "官方一手",
-      "source": "Microsoft AI",
+      "id": 3906363926,
+      "title": "Cloudflare Workers AI 上线多模态决策模型 Clef 2",
+      "titleEn": "Cloudflare adds multimodal decision model Clef 2 to Workers AI",
+      "summary": "Cloudflare 12月11日在 Workers AI 发布 Clef 2，并以 Apache 2.0 开放模型权重。",
+      "summaryEn": "On December 11, Cloudflare released Clef 2 on Workers AI and made its weights available under Apache 2.0.",
+      "change": "每次请求最多可处理32张图片，前代上限为4张；每百万输入 token 收费0.24美元，输出不收费。",
+      "changeEn": "Requests accept up to 32 images versus four before; input costs $0.24 per million tokens and output is free.",
+      "why": "多图决策接口可用于图片及文档分类，价值取决于实际任务的误判成本。",
+      "whyEn": "The multi-image interface can support image and document classification, subject to task-specific error costs.",
+      "watch": "使用代表性图片测试分类准确率、延迟和完整请求成本。",
+      "watchEn": "Test classification accuracy, latency and total request costs on representative images.",
+      "category": "产品",
+      "region": "全球",
+      "score": 83,
+      "impact": "关注",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-12T23:54:01Z",
+      "source": "Cloudflare",
       "sources": [
-        "Microsoft AI"
+        "Cloudflare"
       ],
       "sourceLinks": [
         {
-          "name": "Microsoft AI",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "name": "Cloudflare",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
           "tier": 1
         }
       ],
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "模型",
-      "region": "全球",
-      "impact": "关注",
-      "score": 83,
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "verification": "官方一手",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
       "tags": [
-        "Microsoft",
-        "语音识别",
+        "Cloudflare",
         "API"
       ],
-      "rank": 53
-    },
-    {
-      "id": 3906363849,
-      "title": "Mistral 预览汽车碰撞预测模型 Crashtral",
-      "titleEn": "Mistral previews Crashtral for vehicle crash prediction",
-      "summary": "Mistral 于12月3日预览物理基础模型 Crashtral，面向车辆正面碰撞的结构变形预测；公司计划2027年1月开放权重。",
-      "summaryEn": "On December 3, Mistral previewed Crashtral, a physics foundation model for predicting vehicle deformation in frontal impacts, with weights planned for January 2027.",
-      "change": "Mistral 将其专业模型扩展至碰撞仿真预览，权重尚未发布。",
-      "changeEn": "Mistral expands its specialized model portfolio to crash simulation in preview; weights are not yet available.",
-      "why": "工程团队可评估其作为仿真筛选工具的价值，但模型输出不能替代物理测试。",
-      "whyEn": "Engineering teams can assess it for simulation screening, but model output cannot replace physical testing.",
-      "watch": "观察公开权重、跨车型误差和工程验证流程是否按计划发布。",
-      "watchEn": "Watch the planned weight release, cross-vehicle errors and engineering validation process.",
-      "verification": "多源核验",
-      "source": "Mistral AI",
-      "sources": [
-        "Mistral AI",
-        "The Wall Street Journal"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Mistral AI",
-          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-          "tier": 1
-        },
-        {
-          "name": "The Wall Street Journal",
-          "url": "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "研究",
-      "region": "全球",
-      "impact": "关注",
-      "score": 83,
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "tags": [
-        "Mistral",
-        "工业AI",
-        "仿真"
-      ],
-      "rank": 54
+      "rank": 49
     },
     {
       "id": 3906363921,
@@ -2215,7 +2011,7 @@
         "Agent",
         "视频"
       ],
-      "rank": 55
+      "rank": 50
     },
     {
       "id": 3906363890,
@@ -2254,7 +2050,7 @@
         "Droid",
         "MCP"
       ],
-      "rank": 56
+      "rank": 51
     },
     {
       "id": 3906363894,
@@ -2293,7 +2089,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 57
+      "rank": 52
     },
     {
       "id": 3906363908,
@@ -2332,7 +2128,7 @@
         "Copilot",
         "Office"
       ],
-      "rank": 58
+      "rank": 53
     },
     {
       "id": 3906363920,
@@ -2371,7 +2167,7 @@
         "Agent",
         "AI Coding"
       ],
-      "rank": 59
+      "rank": 54
     },
     {
       "id": 3906363885,
@@ -2410,7 +2206,7 @@
         "Agent",
         "测试"
       ],
-      "rank": 60
+      "rank": 55
     },
     {
       "id": 3906363883,
@@ -2448,7 +2244,7 @@
         "中国电信",
         "Xing4.1"
       ],
-      "rank": 61
+      "rank": 56
     },
     {
       "id": 3906363855,
@@ -2487,7 +2283,45 @@
         "边缘推理",
         "Ash"
       ],
-      "rank": 62
+      "rank": 57
+    },
+    {
+      "id": 3906363927,
+      "title": "Thinking Machines 开放 Inkling 2 Mini Base 模型",
+      "titleEn": "Thinking Machines releases Inkling 2 Mini Base weights",
+      "summary": "Thinking Machines Lab 于12月11日开放 Inkling 2 Mini Base 权重，支持文字和图片输入，采用 Apache 2.0。",
+      "summaryEn": "On December 11, Thinking Machines Lab released Inkling 2 Mini Base weights under Apache 2.0, supporting text and image input.",
+      "change": "该检查点处于预训练之后、后训练之前，可下载权重并在 Tinker 平台微调。",
+      "changeEn": "This checkpoint precedes post-training, and its weights are downloadable and available for fine-tuning on Tinker.",
+      "why": "研究者可以从基础模型测试后训练方法，而不完全继承现成聊天模型的行为。",
+      "whyEn": "Researchers can test post-training from a base model without inheriting all behaviors of a finished chat model.",
+      "watch": "观察独立微调、安全评估和计算资源需求；官方不建议直接用于生产聊天。",
+      "watchEn": "Watch independent fine-tuning, safety evaluation and compute needs; direct production chatbot use is not recommended.",
+      "category": "模型",
+      "region": "全球",
+      "score": 82,
+      "impact": "关注",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-12T23:54:01Z",
+      "source": "Thinking Machines Lab",
+      "sources": [
+        "Thinking Machines Lab"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+      "tags": [
+        "Thinking Machines",
+        "模型"
+      ],
+      "rank": 58
     },
     {
       "id": 3906363922,
@@ -2526,7 +2360,7 @@
         "科研",
         "蛋白质"
       ],
-      "rank": 63
+      "rank": 59
     },
     {
       "id": 3906363907,
@@ -2565,7 +2399,7 @@
         "SDK",
         "缓存"
       ],
-      "rank": 64
+      "rank": 60
     },
     {
       "id": 3906363909,
@@ -2604,46 +2438,7 @@
         "代码审查",
         "Copilot"
       ],
-      "rank": 65
-    },
-    {
-      "id": 3906363850,
-      "title": "阿里向科研人员开放 Qwen 科研系统 BermudaScope",
-      "titleEn": "Alibaba opens Qwen-based BermudaScope to scientists",
-      "summary": "南华早报12月4日报道，阿里巴巴向全球科学家开放基于 Qwen 的 BermudaScope 科研系统。",
-      "summaryEn": "On December 4, the South China Morning Post reported that Alibaba made its Qwen-based BermudaScope research system available to scientists worldwide.",
-      "change": "据报道，研究人员可提供猜想、领域知识和实验数据，并调整研究路径。",
-      "changeEn": "The report says researchers can provide hypotheses, domain knowledge and experimental data and adjust research paths.",
-      "why": "科研团队可以评估人机协作研究流程，但系统透明度和实际可用范围仍需验证。",
-      "whyEn": "Research teams can evaluate human-led workflows, while checking transparency and actual access conditions.",
-      "watch": "观察申请条件、覆盖学科和独立研究团队的使用反馈。",
-      "watchEn": "Watch access requirements, covered disciplines and feedback from independent research teams.",
-      "verification": "单一来源",
-      "source": "South China Morning Post",
-      "sources": [
-        "South China Morning Post"
-      ],
-      "sourceLinks": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push?module=top_story&pgtype=section",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-12-04T13:30:00.000Z",
-      "publishedPrecision": "datetime",
-      "firstSeenAt": "2026-12-05T23:48:44Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 81,
-      "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push?module=top_story&pgtype=section",
-      "tags": [
-        "阿里",
-        "Qwen",
-        "科研"
-      ],
-      "rank": 66
+      "rank": 61
     },
     {
       "id": 3906363872,
@@ -2682,7 +2477,7 @@
         "推理",
         "语言模型"
       ],
-      "rank": 67
+      "rank": 62
     },
     {
       "id": 3906363906,
@@ -2721,7 +2516,7 @@
         "SDK",
         "费用"
       ],
-      "rank": 68
+      "rank": 63
     },
     {
       "id": 3906363911,
@@ -2760,7 +2555,7 @@
         "语音",
         "搜索"
       ],
-      "rank": 69
+      "rank": 64
     },
     {
       "id": 3906363923,
@@ -2799,7 +2594,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 70
+      "rank": 65
     },
     {
       "id": 3906363896,
@@ -2844,7 +2639,7 @@
         "脑科学",
         "研究"
       ],
-      "rank": 71
+      "rank": 66
     },
     {
       "id": 3906363897,
@@ -2883,7 +2678,7 @@
         "企业AI",
         "组织调整"
       ],
-      "rank": 72
+      "rank": 67
     },
     {
       "id": 3906363873,
@@ -2922,7 +2717,133 @@
         "Agent",
         "审计"
       ],
-      "rank": 73
+      "rank": 68
+    },
+    {
+      "id": 3906363930,
+      "title": "上海人工智能实验室开放 Sage-Evolve-35B 权重",
+      "titleEn": "Shanghai AI Laboratory releases Sage-Evolve-35B weights",
+      "summary": "上海人工智能实验室开放 Sage-Evolve-35B 模型权重；媒体根据仓库记录称完整权重于12月8日上传。",
+      "summaryEn": "Shanghai AI Laboratory released Sage-Evolve-35B weights; reporting based on repository records dates the completed upload to December 8.",
+      "change": "模型采用混合专家架构，通过 Sage Evolve 自动化后训练流程生成，并采用 MIT 许可。",
+      "changeEn": "The mixture-of-experts model was produced through the Sage Evolve automated post-training process under the MIT license.",
+      "why": "开放权重可供研究自动化后训练与本地部署，但模型效果仍需独立评估。",
+      "whyEn": "Public weights support research into automated post-training and local deployment, while performance needs independent evaluation.",
+      "watch": "关注技术报告、第三方评测与部署硬件需求。",
+      "watchEn": "Watch for the technical report, independent evaluations and deployment hardware requirements.",
+      "category": "本地AI",
+      "region": "中国",
+      "score": 76,
+      "impact": "关注",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-12T23:54:01Z",
+      "source": "Shanghai AI Laboratory",
+      "sources": [
+        "Shanghai AI Laboratory",
+        "OrcaRouter"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Shanghai AI Laboratory",
+          "url": "https://huggingface.co/internlm/Sage-Evolve-35B",
+          "tier": 1
+        },
+        {
+          "name": "OrcaRouter",
+          "url": "https://www.orcarouter.ai/blog/sage-evolve-35b-release-date",
+          "tier": 2
+        }
+      ],
+      "verification": "多源核验",
+      "url": "https://huggingface.co/internlm/Sage-Evolve-35B",
+      "tags": [
+        "上海人工智能实验室",
+        "开源模型"
+      ],
+      "rank": 69
+    },
+    {
+      "id": 3906363929,
+      "title": "通义团队展示 Qwen-SVG 多媒体生成研究",
+      "titleEn": "Qwen team demonstrates Qwen-SVG multimedia research",
+      "summary": "通义团队展示 Qwen-SVG 研究，用 SVG 承载图形、动画和字幕，并通过 JavaScript 解码声音。",
+      "summaryEn": "The Qwen team demonstrated Qwen-SVG research using SVG for graphics, animation and subtitles, with audio decoded in JavaScript.",
+      "change": "项目展示浏览器渲染示例；媒体报道指出，目前尚未发布可供使用的模型。",
+      "changeEn": "The project shows browser-rendered examples; reporting notes that no usable model has been released yet.",
+      "why": "研究为可编辑的代码式多媒体表示提供案例，尚不能视作可部署生成模型。",
+      "whyEn": "The work illustrates editable code-based multimedia representation but is not yet a deployable generation model.",
+      "watch": "关注模型权重、训练方法和浏览器兼容性是否公开。",
+      "watchEn": "Watch for model weights, training methods and browser compatibility details.",
+      "category": "研究",
+      "region": "中国",
+      "score": 74,
+      "impact": "关注",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-12T23:54:01Z",
+      "source": "Qwen",
+      "sources": [
+        "Qwen",
+        "RuntimeWire"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Qwen",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "tier": 1
+        },
+        {
+          "name": "RuntimeWire",
+          "url": "https://runtimewire.com/article/qwen-s-svg-demo-packs-animation-subtitles-and-speech-into-one-file-but-ships-no",
+          "tier": 2
+        }
+      ],
+      "verification": "多源核验",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "tags": [
+        "Qwen",
+        "多模态"
+      ],
+      "rank": 70
+    },
+    {
+      "id": 3906363928,
+      "title": "Qwen Code 0.29.10 改进 Web Shell 提示历史",
+      "titleEn": "Qwen Code 0.29.10 improves Web Shell prompt history",
+      "summary": "Qwen Code 12月12日发布 0.29.10，Web Shell 提示历史可按使用频率排序并固定常用提示。",
+      "summaryEn": "On December 12, Qwen Code released version 0.29.10 with frequency-ranked and pinnable Web Shell prompt history.",
+      "change": "用户最多可固定30条提示，同一守护进程上的桌面与移动客户端可以同步记录。",
+      "changeEn": "Users can pin up to 30 prompts and synchronize them across desktop and mobile clients using the same daemon.",
+      "why": "重复执行工作流的开发者可减少输入，收益取决于具体部署方式。",
+      "whyEn": "Developers repeating workflows may save prompt re-entry time, depending on their deployment.",
+      "watch": "检查跨设备同步及共享守护进程中的提示隔离。",
+      "watchEn": "Check cross-device synchronization and prompt isolation on shared daemons.",
+      "category": "AI Coding",
+      "region": "中国",
+      "score": 73,
+      "impact": "关注",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-12T23:54:01Z",
+      "source": "Qwen",
+      "sources": [
+        "Qwen"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Qwen",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "tags": [
+        "Qwen",
+        "开发工具"
+      ],
+      "rank": 71
     }
   ]
 }
