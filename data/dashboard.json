@@ -1,32 +1,40 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T23:54:01Z",
-  "contentUpdatedAt": "2026-12-12T23:54:01Z",
+  "generatedAt": "2026-12-13T23:44:53Z",
+  "contentUpdatedAt": "2026-12-13T23:44:53Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-12T23:54:01Z"
+    "lastSuccessfulAt": "2026-12-13T23:44:53Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 7,
-    "events": 71,
-    "chinaRatio": 25,
+    "rawSignals": 10,
+    "events": 80,
+    "chinaRatio": 28,
     "highImpact": 1
   },
   "sourceHealth": {
-    "attempted": 14,
-    "healthy": 13,
-    "officialHealthy": 9,
+    "attempted": 29,
+    "healthy": 20,
+    "officialHealthy": 13,
     "failed": [
-      "Cloudflare Infire 带查询参数的公告链接访问失败；无参数原文可访问"
+      "GitHub 原公告 github.blog 域名入口无法读取，blog.github.com 原文可读",
+      "Senrama ACE Music 报道无法读取",
+      "On The Wire Copilot 报道无法读取",
+      "Copilot Changelog Archive 无法读取",
+      "东方财富昇腾报道无法读取",
+      "GEroundtable Copilot 报道无法读取",
+      "FramesField ACE Music 报道无法读取",
+      "Microsoft Research Freehand 论文页无法读取",
+      "Pandaily DeepSeek Harness 页面无可读正文"
     ]
   },
   "brief": {
-    "title": "长任务模型与推理工具带来新选项",
+    "title": "编程智能体与模型部署进展",
     "bullets": [
-      "OpenAI 开始发布可直接理解音视频的 GPT-6.3 Astra。",
-      "Cloudflare 开源推理引擎并推出多模态决策模型。",
-      "Qwen 更新开发工具与多媒体研究，上海人工智能实验室开放模型权重。"
+      "DeepSeek Harness 候选版增加代码审阅和连接器管理。",
+      "GitHub Copilot 开始预览可编程决策模型；Google 预告缓存计费变化。",
+      "智源视频理解研究和国产算力适配带来新的部署线索。"
     ]
   },
   "items": [
@@ -525,6 +533,44 @@
       "rank": 12
     },
     {
+      "id": 3906363931,
+      "title": "DeepSeek Harness 候选版加入代码审阅和连接器",
+      "titleEn": "DeepSeek Harness candidate adds code review and connectors",
+      "summary": "DeepSeek 12月12日发布 Harness 0.3.0-rc.1 候选版，新增代码审阅页面和 MCP、CLI 连接器管理。",
+      "summaryEn": "On December 12, DeepSeek released Harness 0.3.0-rc.1 with a code review page and MCP and CLI connector management.",
+      "change": "新页面集中展示相关 PR；连接器支持飞书、企业微信及从 Codex 和 Claude Code 导入 MCP 配置。",
+      "changeEn": "The review page groups relevant PRs; connectors include Feishu and WeCom and can import MCP settings from Codex and Claude Code.",
+      "why": "团队可在一个工作台组织代码审阅和外部工具，但候选版的插件兼容性需要测试。",
+      "whyEn": "Teams can organize code review and external tools in one workspace, subject to release-candidate compatibility testing.",
+      "watch": "检查插件迁移、连接器授权边界和候选版稳定性。",
+      "watchEn": "Check plugin migration, connector authorization boundaries and release-candidate stability.",
+      "category": "AI Coding",
+      "region": "中国",
+      "score": 89,
+      "impact": "关注",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "DeepSeek",
+      "sources": [
+        "DeepSeek"
+      ],
+      "sourceLinks": [
+        {
+          "name": "DeepSeek",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+      "tags": [
+        "DeepSeek",
+        "Agent"
+      ],
+      "rank": 13
+    },
+    {
       "id": 3906363876,
       "title": "Anthropic 为 Agent 引入 WAG 授权方案",
       "titleEn": "Anthropic introduces WAG support for agent access",
@@ -561,7 +607,7 @@
         "Agent",
         "授权"
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 3906363867,
@@ -600,7 +646,7 @@
         "红队测试",
         "Agent"
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 3906363881,
@@ -639,7 +685,7 @@
         "Copilot",
         "Agent"
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": 3906363853,
@@ -678,7 +724,7 @@
         "Chronos-3",
         "预测"
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": 3906363900,
@@ -717,7 +763,7 @@
         "Copilot",
         "图像"
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": 3906363888,
@@ -756,7 +802,7 @@
         "Codex",
         "CLI"
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": 3906363901,
@@ -795,7 +841,7 @@
         "Gemini",
         "AI Coding"
       ],
-      "rank": 19
+      "rank": 20
     },
     {
       "id": 3906363869,
@@ -833,7 +879,45 @@
         "Grok Build",
         "Cloud Agents"
       ],
-      "rank": 20
+      "rank": 21
+    },
+    {
+      "id": 3906363932,
+      "title": "GitHub Copilot 预览可编程决策模型",
+      "titleEn": "GitHub Copilot previews programmable decision models",
+      "summary": "GitHub 12月12日宣布决策模型进入公开预览，面向所有 Copilot 方案的程序化和无界面调用。",
+      "summaryEn": "On December 12, GitHub announced a public preview of decision models for programmatic and headless use across Copilot plans.",
+      "change": "SDK 的 decisions.ask 可在共享上下文下提交最多32个结构化问题，CLI 支持 decision 选项。",
+      "changeEn": "The SDK decisions.ask method accepts up to 32 structured questions with shared context, and the CLI offers a decision option.",
+      "why": "分类、路由和评分工作流可采用结构化决策接口；概率可靠性仍应针对任务验证。",
+      "whyEn": "Classification, routing and scoring workflows gain a structured interface; probability calibration still requires task-specific testing.",
+      "watch": "测试路由准确率、概率校准、延迟以及具体使用成本。",
+      "watchEn": "Test routing accuracy, probability calibration, latency and actual usage costs.",
+      "category": "AI Coding",
+      "region": "全球",
+      "score": 87,
+      "impact": "关注",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "GitHub",
+      "sources": [
+        "GitHub"
+      ],
+      "sourceLinks": [
+        {
+          "name": "GitHub",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "tags": [
+        "GitHub",
+        "Agent"
+      ],
+      "rank": 22
     },
     {
       "id": 3906363914,
@@ -872,7 +956,7 @@
         "扩散模型",
         "开源"
       ],
-      "rank": 21
+      "rank": 23
     },
     {
       "id": 3906363915,
@@ -911,7 +995,7 @@
         "AI Coding",
         "CLI"
       ],
-      "rank": 22
+      "rank": 24
     },
     {
       "id": 3906363891,
@@ -950,7 +1034,7 @@
         "Claude",
         "数据驻留"
       ],
-      "rank": 23
+      "rank": 25
     },
     {
       "id": 3906363878,
@@ -989,7 +1073,7 @@
         "Intuit",
         "企业"
       ],
-      "rank": 24
+      "rank": 26
     },
     {
       "id": 3906363902,
@@ -1028,7 +1112,7 @@
         "多模态",
         "开源"
       ],
-      "rank": 25
+      "rank": 27
     },
     {
       "id": 3906363868,
@@ -1067,7 +1151,7 @@
         "Agent",
         "MCP"
       ],
-      "rank": 26
+      "rank": 28
     },
     {
       "id": 3906363870,
@@ -1106,7 +1190,7 @@
         "密码学",
         "监管"
       ],
-      "rank": 27
+      "rank": 29
     },
     {
       "id": 3906363856,
@@ -1145,7 +1229,7 @@
         "FantasticML",
         "评测"
       ],
-      "rank": 28
+      "rank": 30
     },
     {
       "id": 3906363925,
@@ -1189,7 +1273,7 @@
         "Cloudflare",
         "推理"
       ],
-      "rank": 29
+      "rank": 31
     },
     {
       "id": 3906363919,
@@ -1228,7 +1312,7 @@
         "Codex",
         "开发工具"
       ],
-      "rank": 30
+      "rank": 32
     },
     {
       "id": 3906363904,
@@ -1267,7 +1351,7 @@
         "SynthID",
         "内容溯源"
       ],
-      "rank": 31
+      "rank": 33
     },
     {
       "id": 3906363905,
@@ -1306,7 +1390,7 @@
         "Agent",
         "安全"
       ],
-      "rank": 32
+      "rank": 34
     },
     {
       "id": 3906363889,
@@ -1345,7 +1429,7 @@
         "Agent SDK",
         "开发者"
       ],
-      "rank": 33
+      "rank": 35
     },
     {
       "id": 3906363877,
@@ -1384,7 +1468,7 @@
         "Slack",
         "Agent"
       ],
-      "rank": 34
+      "rank": 36
     },
     {
       "id": 3906363892,
@@ -1423,7 +1507,46 @@
         "检索",
         "开源"
       ],
-      "rank": 35
+      "rank": 37
+    },
+    {
+      "id": 3906363935,
+      "title": "Google 预告 Gemini 4 缓存写入计费变化",
+      "titleEn": "Google announces upcoming Gemini 4 cache-write pricing",
+      "summary": "Google 12月11日的 Gemini API 更新记录称，Gemini 4 缓存写入将从2027年1月12日起收费。",
+      "summaryEn": "Google's December 11 Gemini API release notes say Gemini 4 cache writes will be charged starting January 12, 2027.",
+      "change": "所有 Gemini 4 模型的缓存写入默认按服务层基础输入价格的1.25倍计费，读取折扣设置默认至少五分钟有效期。",
+      "changeEn": "Writes for all Gemini 4 models default to 1.25 times the service tier input rate, with a minimum five-minute TTL for the read discount.",
+      "why": "使用长提示和缓存的开发者需要重新估算写入与复用之间的成本。",
+      "whyEn": "Developers using long prompts and caching need to recalculate the economics of writes and reuse.",
+      "watch": "核对请求级关闭选项及实际账单中的缓存写入和读取量。",
+      "watchEn": "Check request-level opt-out settings and billed cache writes and reads.",
+      "category": "产品",
+      "region": "全球",
+      "score": 85,
+      "impact": "关注",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "Google",
+      "sources": [
+        "Google"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Google",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "tags": [
+        "Google",
+        "API",
+        "价格"
+      ],
+      "rank": 38
     },
     {
       "id": 3906363903,
@@ -1462,7 +1585,7 @@
         "AI Gateway",
         "预算"
       ],
-      "rank": 36
+      "rank": 39
     },
     {
       "id": 3906363910,
@@ -1501,7 +1624,7 @@
         "企业Agent",
         "数据"
       ],
-      "rank": 37
+      "rank": 40
     },
     {
       "id": 3906363916,
@@ -1540,7 +1663,7 @@
         "Qwen",
         "可观测性"
       ],
-      "rank": 38
+      "rank": 41
     },
     {
       "id": 3906363895,
@@ -1585,7 +1708,7 @@
         "LingDT",
         "Agent"
       ],
-      "rank": 39
+      "rank": 42
     },
     {
       "id": 3906363871,
@@ -1624,7 +1747,7 @@
         "Agent",
         "安全"
       ],
-      "rank": 40
+      "rank": 43
     },
     {
       "id": 3906363851,
@@ -1662,7 +1785,7 @@
         "Microsoft",
         "Copilot Code"
       ],
-      "rank": 41
+      "rank": 44
     },
     {
       "id": 3906363852,
@@ -1701,7 +1824,45 @@
         "Agent",
         "IAM"
       ],
-      "rank": 42
+      "rank": 45
+    },
+    {
+      "id": 3906363933,
+      "title": "月之暗面称 Kimi K3.1 Pro 完成昇腾训推适配",
+      "titleEn": "Moonshot reports Ascend training and inference adaptation for Kimi K3.1 Pro",
+      "summary": "据 IT之家12月12日报道，月之暗面在昇腾开源软件大会介绍 Kimi K3.1 Pro 的训推适配进展。",
+      "summaryEn": "IT Home reported on December 12 that Moonshot described Kimi K3.1 Pro training and inference adaptation at the Ascend open-source conference.",
+      "change": "公司代表称已完成推理适配及128卡 Atlas 950 SuperPOD 的 LoRA 微调验证。",
+      "changeEn": "A company representative said inference adaptation and LoRA fine-tuning validation on a 128-card Atlas 950 SuperPOD had been completed.",
+      "why": "国产算力用户可关注该模型的部署路径，但公开报道尚不足以证明实际性能和可获得性。",
+      "whyEn": "The reported work may expand domestic compute deployment options, though performance and availability remain unverified.",
+      "watch": "等待详细部署文档、配置要求和第三方性能测试。",
+      "watchEn": "Watch for detailed deployment documentation, configuration requirements and independent performance tests.",
+      "category": "本地AI",
+      "region": "中国",
+      "score": 84,
+      "impact": "关注",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "IT Home",
+      "sources": [
+        "IT Home"
+      ],
+      "sourceLinks": [
+        {
+          "name": "IT Home",
+          "url": "https://m.ithome.com/html/1040929.htm",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "url": "https://m.ithome.com/html/1040929.htm",
+      "tags": [
+        "Kimi",
+        "昇腾"
+      ],
+      "rank": 46
     },
     {
       "id": 3906363917,
@@ -1740,7 +1901,7 @@
         "Agent",
         "评测"
       ],
-      "rank": 43
+      "rank": 47
     },
     {
       "id": 3906363893,
@@ -1779,7 +1940,7 @@
         "SkyAudio",
         "音频"
       ],
-      "rank": 44
+      "rank": 48
     },
     {
       "id": 3906363880,
@@ -1817,7 +1978,7 @@
         "Qwen",
         "音频理解"
       ],
-      "rank": 45
+      "rank": 49
     },
     {
       "id": 3906363884,
@@ -1856,7 +2017,7 @@
         "Microsoft",
         "互通"
       ],
-      "rank": 46
+      "rank": 50
     },
     {
       "id": 3906363854,
@@ -1895,7 +2056,7 @@
         "Agent",
         "工作流"
       ],
-      "rank": 47
+      "rank": 51
     },
     {
       "id": 3906363857,
@@ -1934,7 +2095,7 @@
         "模型评估",
         "安全"
       ],
-      "rank": 48
+      "rank": 52
     },
     {
       "id": 3906363926,
@@ -1972,7 +2133,51 @@
         "Cloudflare",
         "API"
       ],
-      "rank": 49
+      "rank": 53
+    },
+    {
+      "id": 3906363934,
+      "title": "智源与北大发布流式视频理解模型 StreamDLM",
+      "titleEn": "BAAI and Peking University release StreamDLM for streaming video",
+      "summary": "据新京报12月11日报道，智源与北京大学联合发布 StreamDLM 流式视频理解模型，提供4B和8B规格。",
+      "summaryEn": "On December 11, Beijing News reported that BAAI and Peking University released the 4B and 8B StreamDLM streaming-video models.",
+      "change": "项目采用块扩散方法并区分观察与回答历史；研究团队公布了主动响应和实时打断设计。",
+      "changeEn": "The project uses block diffusion and separates observation from response history, with designs for proactive replies and interruptions.",
+      "why": "流式视觉交互提供新的研究路线，延迟和理解质量仍需在实际设备与任务中验证。",
+      "whyEn": "The work offers a streaming-vision research approach; latency and understanding still need testing on real devices and tasks.",
+      "watch": "关注代码与权重可用性，以及不同芯片上的独立测评。",
+      "watchEn": "Watch code and weight availability and independent evaluations across chips.",
+      "category": "研究",
+      "region": "中国",
+      "score": 83,
+      "impact": "关注",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "Beijing News",
+      "sources": [
+        "Beijing News",
+        "StreamDLM"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Beijing News",
+          "url": "https://www.bjnews.com.cn/detail/1796981084129897.html",
+          "tier": 2
+        },
+        {
+          "name": "StreamDLM",
+          "url": "https://streamdlm.github.io/",
+          "tier": 1
+        }
+      ],
+      "verification": "多源核验",
+      "url": "https://www.bjnews.com.cn/detail/1796981084129897.html",
+      "tags": [
+        "BAAI",
+        "多模态"
+      ],
+      "rank": 54
     },
     {
       "id": 3906363921,
@@ -2011,7 +2216,7 @@
         "Agent",
         "视频"
       ],
-      "rank": 50
+      "rank": 55
     },
     {
       "id": 3906363890,
@@ -2050,7 +2255,7 @@
         "Droid",
         "MCP"
       ],
-      "rank": 51
+      "rank": 56
     },
     {
       "id": 3906363894,
@@ -2089,7 +2294,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 52
+      "rank": 57
     },
     {
       "id": 3906363908,
@@ -2128,7 +2333,7 @@
         "Copilot",
         "Office"
       ],
-      "rank": 53
+      "rank": 58
     },
     {
       "id": 3906363920,
@@ -2167,7 +2372,7 @@
         "Agent",
         "AI Coding"
       ],
-      "rank": 54
+      "rank": 59
     },
     {
       "id": 3906363885,
@@ -2206,7 +2411,7 @@
         "Agent",
         "测试"
       ],
-      "rank": 55
+      "rank": 60
     },
     {
       "id": 3906363883,
@@ -2244,7 +2449,7 @@
         "中国电信",
         "Xing4.1"
       ],
-      "rank": 56
+      "rank": 61
     },
     {
       "id": 3906363855,
@@ -2283,7 +2488,7 @@
         "边缘推理",
         "Ash"
       ],
-      "rank": 57
+      "rank": 62
     },
     {
       "id": 3906363927,
@@ -2321,7 +2526,45 @@
         "Thinking Machines",
         "模型"
       ],
-      "rank": 58
+      "rank": 63
+    },
+    {
+      "id": 3906363936,
+      "title": "Proton 推出开源编程工具 Lumo Code 与 API",
+      "titleEn": "Proton introduces open-source Lumo Code and its API",
+      "summary": "Proton 12月10日发布终端编程工具 Lumo Code 和 Lumo API，提供可检查源码的开发工具。",
+      "summaryEn": "On December 10, Proton introduced the open-source Lumo Code terminal agent and the Lumo API.",
+      "change": "工具可使用默认 Lumo 模型、第三方模型或本地模型，API 提供兼容 OpenAI 的接口。",
+      "changeEn": "The tool can use its default Lumo model, third-party models or local models; its API offers an OpenAI-compatible endpoint.",
+      "why": "团队可比较不同模型和权限配置；第三方模型请求仍适用对应服务商的数据政策。",
+      "whyEn": "Teams can compare model and permission configurations; third-party requests remain subject to those providers' data policies.",
+      "watch": "验证模型选择、权限控制、数据处理及实际 API 价格。",
+      "watchEn": "Verify model selection, permission controls, data handling and actual API pricing.",
+      "category": "AI Coding",
+      "region": "全球",
+      "score": 82,
+      "impact": "关注",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "Proton",
+      "sources": [
+        "Proton"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Proton",
+          "url": "https://proton.me/blog/lumo-code-api",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://proton.me/blog/lumo-code-api",
+      "tags": [
+        "Proton",
+        "开发工具"
+      ],
+      "rank": 64
     },
     {
       "id": 3906363922,
@@ -2360,7 +2603,7 @@
         "科研",
         "蛋白质"
       ],
-      "rank": 59
+      "rank": 65
     },
     {
       "id": 3906363907,
@@ -2399,7 +2642,7 @@
         "SDK",
         "缓存"
       ],
-      "rank": 60
+      "rank": 66
     },
     {
       "id": 3906363909,
@@ -2438,7 +2681,7 @@
         "代码审查",
         "Copilot"
       ],
-      "rank": 61
+      "rank": 67
     },
     {
       "id": 3906363872,
@@ -2477,7 +2720,7 @@
         "推理",
         "语言模型"
       ],
-      "rank": 62
+      "rank": 68
     },
     {
       "id": 3906363906,
@@ -2516,7 +2759,7 @@
         "SDK",
         "费用"
       ],
-      "rank": 63
+      "rank": 69
     },
     {
       "id": 3906363911,
@@ -2555,7 +2798,7 @@
         "语音",
         "搜索"
       ],
-      "rank": 64
+      "rank": 70
     },
     {
       "id": 3906363923,
@@ -2594,7 +2837,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 65
+      "rank": 71
     },
     {
       "id": 3906363896,
@@ -2639,7 +2882,7 @@
         "脑科学",
         "研究"
       ],
-      "rank": 66
+      "rank": 72
     },
     {
       "id": 3906363897,
@@ -2678,7 +2921,7 @@
         "企业AI",
         "组织调整"
       ],
-      "rank": 67
+      "rank": 73
     },
     {
       "id": 3906363873,
@@ -2717,7 +2960,83 @@
         "Agent",
         "审计"
       ],
-      "rank": 68
+      "rank": 74
+    },
+    {
+      "id": 3906363937,
+      "title": "商汤公开 SenseNova-Realita 数字人推理代码",
+      "titleEn": "SenseTime publishes SenseNova-Realita inference code",
+      "summary": "商汤项目于12月10日公开 SenseNova-Realita V1.0 推理代码，模型可根据参考图像生成连续音视频。",
+      "summaryEn": "On December 10, SenseTime's project published SenseNova-Realita V1.0 inference code for generating continuous audio and video from a reference image.",
+      "change": "推理代码采用 Apache 2.0；模型权重涉及 MiniMax H3 社区许可，项目也提供量化权重。",
+      "changeEn": "Inference code uses Apache 2.0; model weights involve the MiniMax H3 community license, and quantized weights are available.",
+      "why": "开发者可评估流式数字人部署，但代码和权重的许可、硬件要求需要分别核对。",
+      "whyEn": "Developers can assess streaming avatar deployment while checking code and weight licenses and hardware needs separately.",
+      "watch": "检查不同硬件上的实时帧率、长时一致性及权重使用条件。",
+      "watchEn": "Check real-time frame rates, long-run consistency and weight terms on target hardware.",
+      "category": "本地AI",
+      "region": "中国",
+      "score": 79,
+      "impact": "关注",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "OpenSenseNova",
+      "sources": [
+        "OpenSenseNova"
+      ],
+      "sourceLinks": [
+        {
+          "name": "OpenSenseNova",
+          "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita",
+      "tags": [
+        "商汤",
+        "多模态"
+      ],
+      "rank": 75
+    },
+    {
+      "id": 3906363939,
+      "title": "微软展示 Freehand 思路的 Agent Framework 示例",
+      "titleEn": "Microsoft demonstrates a Freehand-style Agent Framework sample",
+      "summary": "微软12月10日介绍 Python 示例，使用现有 Agent Framework 组件实现 Freehand 风格的编码智能体。",
+      "summaryEn": "On December 10, Microsoft described a Python sample using existing Agent Framework components to implement a Freehand-style coding agent.",
+      "change": "示例结合 Docker 内 bash、可编辑会话历史和成本计量；宿主仍负责权限及预算。",
+      "changeEn": "The sample combines Docker-backed bash, editable conversation history and metering, while the host retains permission and budget controls.",
+      "why": "开发者可研究模型管理上下文的效果，但方案收益依赖模型和任务。",
+      "whyEn": "Developers can study model-managed context, though benefits depend on the model and task.",
+      "watch": "比较任务完成率、成本和权限隔离，而非直接套用研究基准。",
+      "watchEn": "Compare task completion, cost and permission isolation rather than assuming research benchmarks transfer.",
+      "category": "AI Coding",
+      "region": "全球",
+      "score": 77,
+      "impact": "关注",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "Microsoft",
+      "sources": [
+        "Microsoft"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Microsoft",
+          "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf/?wt.mc_id=developermscom",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf/?wt.mc_id=developermscom",
+      "tags": [
+        "Microsoft",
+        "Agent"
+      ],
+      "rank": 76
     },
     {
       "id": 3906363930,
@@ -2761,7 +3080,51 @@
         "上海人工智能实验室",
         "开源模型"
       ],
-      "rank": 69
+      "rank": 77
+    },
+    {
+      "id": 3906363938,
+      "title": "ACE Music 发布可本地运行的歌曲生成模型",
+      "titleEn": "ACE Music releases a locally runnable song-generation model",
+      "summary": "ACE Music 于12月11日发布 V1 Flash，提供文本生成歌曲的模型权重及跨平台工具。",
+      "summaryEn": "On December 11, ACE Music released V1 Flash with song-generation weights and cross-platform tools.",
+      "change": "模型卡称支持文字与歌词输入；代码为 Apache 2.0，权重采用单独的社区许可。",
+      "changeEn": "The model card describes text and lyric inputs; code uses Apache 2.0 while weights have a separate community license.",
+      "why": "本地生成给创作者更多部署选项，输出质量和硬件性能需要自行验证。",
+      "whyEn": "Local generation offers creators another deployment option, with output quality and hardware performance requiring independent checks.",
+      "watch": "测试目标设备上的延迟与质量，并核对模型权重许可。",
+      "watchEn": "Test latency and quality on target devices and review the weight license.",
+      "category": "模型",
+      "region": "全球",
+      "score": 76,
+      "impact": "关注",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-13T23:44:53Z",
+      "source": "ACE Music",
+      "sources": [
+        "ACE Music",
+        "ACE Music Model Card"
+      ],
+      "sourceLinks": [
+        {
+          "name": "ACE Music",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.1.0",
+          "tier": 1
+        },
+        {
+          "name": "ACE Music Model Card",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.1.0",
+      "tags": [
+        "音乐",
+        "模型"
+      ],
+      "rank": 78
     },
     {
       "id": 3906363929,
@@ -2805,7 +3168,7 @@
         "Qwen",
         "多模态"
       ],
-      "rank": 70
+      "rank": 79
     },
     {
       "id": 3906363928,
@@ -2843,7 +3206,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 71
+      "rank": 80
     }
   ]
 }
