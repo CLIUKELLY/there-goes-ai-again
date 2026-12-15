@@ -1,34 +1,32 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T23:44:41Z",
-  "contentUpdatedAt": "2026-12-14T23:44:41Z",
+  "generatedAt": "2026-12-15T23:48:18Z",
+  "contentUpdatedAt": "2026-12-15T23:48:18Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-14T23:44:41Z"
+    "lastSuccessfulAt": "2026-12-15T23:48:18Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 14,
-    "events": 77,
-    "chinaRatio": 32,
+    "rawSignals": 11,
+    "events": 84,
+    "chinaRatio": 31,
     "highImpact": 4
   },
   "sourceHealth": {
-    "attempted": 28,
-    "healthy": 25,
-    "officialHealthy": 13,
+    "attempted": 15,
+    "healthy": 14,
+    "officialHealthy": 10,
     "failed": [
-      "新京报豆包手机报道访问失败",
-      "第一财经百炼计费报道访问失败",
-      "Shazeus MiniMax 报道访问失败"
+      "IHA Cloud 新闻汇总页无法通过研究工具访问"
     ]
   },
   "brief": {
-    "title": "智能体扩展与模型服务更新",
+    "title": "桌面智能体与决策模型更新",
     "bullets": [
-      "DeepSeek 发布 V4.1 Flash 1214，并开放模型权重。",
-      "Google 推出个人 Gemini 智能体，字节发布 Seed3D 3.0。",
-      "豆包手机调整系统级智能体服务，n8n 和 UiPath 更新企业工具。"
+      "OpenAI 推出面向 Mac 的实时桌面操作工具 Skydive。",
+      "Sakana 开源编程助手，MiniMax 增加微虚拟机沙箱。",
+      "NVIDIA 开放决策模型权重，Claude 更新插件 API。"
     ]
   },
   "items": [
@@ -248,6 +246,44 @@
       "rank": 5
     },
     {
+      "id": 3906363952,
+      "title": "OpenAI 推出可实时操作 Mac 的 Skydive",
+      "titleEn": "OpenAI launches Skydive for real-time Mac control",
+      "summary": "OpenAI 于12月14日推出 Skydive，符合条件的 ChatGPT macOS 用户可通过语音或文字指导电脑操作。",
+      "summaryEn": "On December 14, OpenAI introduced Skydive for eligible ChatGPT macOS users to direct computer actions by voice or text.",
+      "change": "Skydive 在屏幕操作期间持续接收画面；Pro 的部分地区暂不开放，Business Premium 面向全球推出。",
+      "changeEn": "Skydive uses a continuous screen feed; Pro access excludes some regions, while Business Premium is rolling out globally.",
+      "why": "实时介入可能让桌面任务纠错更直接，实际速度和安全性仍需独立测试。",
+      "whyEn": "Real-time intervention may make desktop tasks easier to correct, but speed and safety require independent testing.",
+      "watch": "比较真实工作流中的完成率、误操作和需要人工确认的步骤。",
+      "watchEn": "Measure task completion, errors and confirmation steps in real workflows.",
+      "category": "产品",
+      "region": "全球",
+      "score": 91,
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-15T23:48:18Z",
+      "source": "OpenAI",
+      "sources": [
+        "OpenAI"
+      ],
+      "sourceLinks": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "impact": "关注",
+      "url": "https://openai.com/index/meet-skydive/",
+      "tags": [
+        "OpenAI",
+        "电脑操作"
+      ],
+      "rank": 6
+    },
+    {
       "id": 3906363898,
       "title": "Copilot 开始预览程序化工具调用",
       "titleEn": "Copilot previews programmatic tool calling",
@@ -284,7 +320,7 @@
         "Copilot",
         "Agent"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": 3906363886,
@@ -323,7 +359,7 @@
         "Gemini",
         "Agent"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "id": 3906363913,
@@ -362,7 +398,7 @@
         "Gemini",
         "语音"
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": 3906363942,
@@ -406,7 +442,7 @@
         "Seed3D",
         "3D"
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": 3906363899,
@@ -445,7 +481,7 @@
         "百炼",
         "多模态"
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": 3906363887,
@@ -484,7 +520,7 @@
         "VS Code",
         "Agent"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": 3906363875,
@@ -522,7 +558,7 @@
         "Meta",
         "Muse Ember"
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": 3906363879,
@@ -567,7 +603,7 @@
         "HappyWan",
         "视频"
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": 3906363882,
@@ -612,7 +648,7 @@
         "推理",
         "KV缓存"
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": 3906363931,
@@ -650,7 +686,45 @@
         "DeepSeek",
         "Agent"
       ],
-      "rank": 15
+      "rank": 16
+    },
+    {
+      "id": 3906363956,
+      "title": "NVIDIA 开放 Nemotron 3.5 Decision 权重",
+      "titleEn": "NVIDIA releases Nemotron 3.5 Decision weights",
+      "summary": "NVIDIA 于12月15日发布开放权重的 8B 决策模型 Nemotron 3.5 Decision，用于智能体中的有限选项判断。",
+      "summaryEn": "On December 15, NVIDIA released Nemotron 3.5 Decision, an open-weight 8B model for bounded decisions in agent workflows.",
+      "change": "模型提供快速与准确两种处理模式，开发者可按自己的任务数据进行后训练。",
+      "changeEn": "The model offers fast and accurate processing modes and can be post-trained on task-specific data.",
+      "why": "小模型可作为路由或审核环节的候选，但效果和成本取决于实际硬件及任务。",
+      "whyEn": "A smaller model could support routing or review, but quality and cost depend on the hardware and workload.",
+      "watch": "比较实际任务中的误判率、端到端延迟和适用许可证条件。",
+      "watchEn": "Compare error rates, end-to-end latency and license conditions on real tasks.",
+      "category": "模型",
+      "region": "全球",
+      "score": 88,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-15T23:48:18Z",
+      "source": "NVIDIA",
+      "sources": [
+        "NVIDIA"
+      ],
+      "sourceLinks": [
+        {
+          "name": "NVIDIA",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "impact": "关注",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "tags": [
+        "NVIDIA",
+        "决策模型"
+      ],
+      "rank": 17
     },
     {
       "id": 3906363876,
@@ -689,7 +763,7 @@
         "Agent",
         "授权"
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": 3906363881,
@@ -728,7 +802,7 @@
         "Copilot",
         "Agent"
       ],
-      "rank": 17
+      "rank": 19
     },
     {
       "id": 3906363943,
@@ -772,7 +846,7 @@
         "豆包",
         "Agent"
       ],
-      "rank": 18
+      "rank": 20
     },
     {
       "id": 3906363900,
@@ -811,7 +885,7 @@
         "Copilot",
         "图像"
       ],
-      "rank": 19
+      "rank": 21
     },
     {
       "id": 3906363888,
@@ -850,7 +924,7 @@
         "Codex",
         "CLI"
       ],
-      "rank": 20
+      "rank": 22
     },
     {
       "id": 3906363901,
@@ -889,7 +963,7 @@
         "Gemini",
         "AI Coding"
       ],
-      "rank": 21
+      "rank": 23
     },
     {
       "id": 3906363932,
@@ -927,7 +1001,45 @@
         "GitHub",
         "Agent"
       ],
-      "rank": 22
+      "rank": 24
+    },
+    {
+      "id": 3906363953,
+      "title": "Sakana 开源编程助手并推出 Fugu Max v2",
+      "titleEn": "Sakana releases an open coding agent and Fugu Max v2",
+      "summary": "Sakana AI 于12月15日发布 Sakana Code 与 Fugu Max v2，核心引擎和命令行工具以 Apache 2.0 开源。",
+      "summaryEn": "On December 15, Sakana AI introduced Sakana Code and Fugu Max v2, releasing its core engine and CLI under Apache 2.0.",
+      "change": "新工具提供 macOS 桌面端和 macOS、Linux 命令行，并结合面向任务编排的模型。",
+      "changeEn": "The new tool offers a macOS desktop app and a CLI for macOS and Linux alongside its orchestration model.",
+      "why": "开发团队可以检查和扩展智能体执行方式，并评估与现有编程流程的集成成本。",
+      "whyEn": "Teams can inspect and extend agent execution while evaluating integration with existing coding workflows.",
+      "watch": "核验不同代码库中的任务完成率、权限设置与 API 使用费用。",
+      "watchEn": "Check completion rates, permission settings and API costs across real repositories.",
+      "category": "AI Coding",
+      "region": "全球",
+      "score": 86,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-15T23:48:18Z",
+      "source": "Sakana AI",
+      "sources": [
+        "Sakana AI"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Sakana AI",
+          "url": "https://sakana.ai/sakana-code-release/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "impact": "关注",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "tags": [
+        "Sakana AI",
+        "Agent"
+      ],
+      "rank": 25
     },
     {
       "id": 3906363914,
@@ -966,7 +1078,7 @@
         "扩散模型",
         "开源"
       ],
-      "rank": 23
+      "rank": 26
     },
     {
       "id": 3906363915,
@@ -1005,7 +1117,7 @@
         "AI Coding",
         "CLI"
       ],
-      "rank": 24
+      "rank": 27
     },
     {
       "id": 3906363891,
@@ -1044,7 +1156,7 @@
         "Claude",
         "数据驻留"
       ],
-      "rank": 25
+      "rank": 28
     },
     {
       "id": 3906363878,
@@ -1083,7 +1195,7 @@
         "Intuit",
         "企业"
       ],
-      "rank": 26
+      "rank": 29
     },
     {
       "id": 3906363902,
@@ -1122,7 +1234,7 @@
         "多模态",
         "开源"
       ],
-      "rank": 27
+      "rank": 30
     },
     {
       "id": 3906363925,
@@ -1166,7 +1278,7 @@
         "Cloudflare",
         "推理"
       ],
-      "rank": 28
+      "rank": 31
     },
     {
       "id": 3906363919,
@@ -1205,7 +1317,7 @@
         "Codex",
         "开发工具"
       ],
-      "rank": 29
+      "rank": 32
     },
     {
       "id": 3906363904,
@@ -1244,7 +1356,7 @@
         "SynthID",
         "内容溯源"
       ],
-      "rank": 30
+      "rank": 33
     },
     {
       "id": 3906363905,
@@ -1283,7 +1395,7 @@
         "Agent",
         "安全"
       ],
-      "rank": 31
+      "rank": 34
     },
     {
       "id": 3906363889,
@@ -1322,7 +1434,7 @@
         "Agent SDK",
         "开发者"
       ],
-      "rank": 32
+      "rank": 35
     },
     {
       "id": 3906363877,
@@ -1361,7 +1473,7 @@
         "Slack",
         "Agent"
       ],
-      "rank": 33
+      "rank": 36
     },
     {
       "id": 3906363892,
@@ -1400,7 +1512,7 @@
         "检索",
         "开源"
       ],
-      "rank": 34
+      "rank": 37
     },
     {
       "id": 3906363935,
@@ -1439,7 +1551,45 @@
         "API",
         "价格"
       ],
-      "rank": 35
+      "rank": 38
+    },
+    {
+      "id": 3906363954,
+      "title": "MiniMax OpenAgentCore 增加微虚拟机沙箱",
+      "titleEn": "MiniMax OpenAgentCore adds a microVM sandbox",
+      "summary": "MiniMax 于12月15日发布 OpenAgentCore 0.2.0，新增可由安装器配置的 MicroSandbox 执行环境。",
+      "summaryEn": "On December 15, MiniMax released OpenAgentCore 0.2.0 with an installer-configurable MicroSandbox environment.",
+      "change": "新版本可为会话启动独立内核的 microVM，并让会话优先回到保存文件的主机。",
+      "changeEn": "The release can run sessions in microVMs with separate kernels and return them to the host holding their files.",
+      "why": "这为部署智能体的团队提供另一种隔离方式，但需要评估硬件与运维条件。",
+      "whyEn": "This gives agent operators another isolation option, subject to hardware and operational requirements.",
+      "watch": "验证 amd64 和 KVM 环境下的隔离效果、故障恢复和会话文件保留。",
+      "watchEn": "Test isolation, failure recovery and session-file retention on amd64 hosts with KVM.",
+      "category": "本地AI",
+      "region": "中国",
+      "score": 84,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-15T23:48:18Z",
+      "source": "MiniMax",
+      "sources": [
+        "MiniMax"
+      ],
+      "sourceLinks": [
+        {
+          "name": "MiniMax",
+          "url": "https://github.com/MiniMax-AI/OpenAgentCore/releases/tag/v0.2.0",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "impact": "关注",
+      "url": "https://github.com/MiniMax-AI/OpenAgentCore/releases/tag/v0.2.0",
+      "tags": [
+        "MiniMax",
+        "沙箱"
+      ],
+      "rank": 39
     },
     {
       "id": 3906363903,
@@ -1478,7 +1628,7 @@
         "AI Gateway",
         "预算"
       ],
-      "rank": 36
+      "rank": 40
     },
     {
       "id": 3906363910,
@@ -1517,7 +1667,7 @@
         "企业Agent",
         "数据"
       ],
-      "rank": 37
+      "rank": 41
     },
     {
       "id": 3906363916,
@@ -1556,7 +1706,7 @@
         "Qwen",
         "可观测性"
       ],
-      "rank": 38
+      "rank": 42
     },
     {
       "id": 3906363895,
@@ -1601,7 +1751,7 @@
         "LingDT",
         "Agent"
       ],
-      "rank": 39
+      "rank": 43
     },
     {
       "id": 3906363933,
@@ -1639,7 +1789,7 @@
         "Kimi",
         "昇腾"
       ],
-      "rank": 40
+      "rank": 44
     },
     {
       "id": 3906363944,
@@ -1677,7 +1827,7 @@
         "阿里云",
         "定价"
       ],
-      "rank": 41
+      "rank": 45
     },
     {
       "id": 3906363917,
@@ -1716,7 +1866,7 @@
         "Agent",
         "评测"
       ],
-      "rank": 42
+      "rank": 46
     },
     {
       "id": 3906363893,
@@ -1755,7 +1905,7 @@
         "SkyAudio",
         "音频"
       ],
-      "rank": 43
+      "rank": 47
     },
     {
       "id": 3906363880,
@@ -1793,7 +1943,7 @@
         "Qwen",
         "音频理解"
       ],
-      "rank": 44
+      "rank": 48
     },
     {
       "id": 3906363884,
@@ -1832,7 +1982,7 @@
         "Microsoft",
         "互通"
       ],
-      "rank": 45
+      "rank": 49
     },
     {
       "id": 3906363926,
@@ -1870,7 +2020,7 @@
         "Cloudflare",
         "API"
       ],
-      "rank": 46
+      "rank": 50
     },
     {
       "id": 3906363934,
@@ -1914,7 +2064,7 @@
         "BAAI",
         "多模态"
       ],
-      "rank": 47
+      "rank": 51
     },
     {
       "id": 3906363945,
@@ -1952,7 +2102,45 @@
         "n8n",
         "Agent"
       ],
-      "rank": 48
+      "rank": 52
+    },
+    {
+      "id": 3906363958,
+      "title": "Claude Plugins API 正式可用并调整响应格式",
+      "titleEn": "Claude Plugins API reaches general availability",
+      "summary": "Anthropic 12月14日宣布 Claude Enterprise 的 Plugins API 结束测试，企业可用它管理插件和发布版本。",
+      "summaryEn": "On December 14, Anthropic said the Plugins API exited beta, enabling Claude Enterprise organizations to manage plugins and publish versions.",
+      "change": "无需测试版请求头时须提供有效版本头，内容扫描原因值由连字符改为下划线。",
+      "changeEn": "Requests without the beta header require a valid version header, and content-scan reason values use underscores instead of hyphens.",
+      "why": "企业集成可以将插件管理接入发布流水线，但已有响应解析逻辑可能需要调整。",
+      "whyEn": "Organizations can integrate plugin management into release pipelines, while existing response parsers may need changes.",
+      "watch": "检查升级后的响应解析、权限设置与自动化发布流程。",
+      "watchEn": "Test response parsing, permissions and automated publishing after upgrading.",
+      "category": "AI Coding",
+      "region": "全球",
+      "score": 82,
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-15T23:48:18Z",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "impact": "关注",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "tags": [
+        "Anthropic",
+        "API"
+      ],
+      "rank": 53
     },
     {
       "id": 3906363921,
@@ -1991,7 +2179,7 @@
         "Agent",
         "视频"
       ],
-      "rank": 49
+      "rank": 54
     },
     {
       "id": 3906363890,
@@ -2030,7 +2218,7 @@
         "Droid",
         "MCP"
       ],
-      "rank": 50
+      "rank": 55
     },
     {
       "id": 3906363894,
@@ -2069,7 +2257,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 51
+      "rank": 56
     },
     {
       "id": 3906363908,
@@ -2108,7 +2296,7 @@
         "Copilot",
         "Office"
       ],
-      "rank": 52
+      "rank": 57
     },
     {
       "id": 3906363920,
@@ -2147,7 +2335,7 @@
         "Agent",
         "AI Coding"
       ],
-      "rank": 53
+      "rank": 58
     },
     {
       "id": 3906363885,
@@ -2186,7 +2374,7 @@
         "Agent",
         "测试"
       ],
-      "rank": 54
+      "rank": 59
     },
     {
       "id": 3906363883,
@@ -2224,7 +2412,7 @@
         "中国电信",
         "Xing4.1"
       ],
-      "rank": 55
+      "rank": 60
     },
     {
       "id": 3906363927,
@@ -2262,7 +2450,7 @@
         "Thinking Machines",
         "模型"
       ],
-      "rank": 56
+      "rank": 61
     },
     {
       "id": 3906363936,
@@ -2300,7 +2488,7 @@
         "Proton",
         "开发工具"
       ],
-      "rank": 57
+      "rank": 62
     },
     {
       "id": 3906363922,
@@ -2339,7 +2527,7 @@
         "科研",
         "蛋白质"
       ],
-      "rank": 58
+      "rank": 63
     },
     {
       "id": 3906363907,
@@ -2378,7 +2566,7 @@
         "SDK",
         "缓存"
       ],
-      "rank": 59
+      "rank": 64
     },
     {
       "id": 3906363909,
@@ -2417,7 +2605,7 @@
         "代码审查",
         "Copilot"
       ],
-      "rank": 60
+      "rank": 65
     },
     {
       "id": 3906363946,
@@ -2455,7 +2643,7 @@
         "UiPath",
         "安全"
       ],
-      "rank": 61
+      "rank": 66
     },
     {
       "id": 3906363949,
@@ -2493,7 +2681,45 @@
         "Anthropic",
         "安全"
       ],
-      "rank": 62
+      "rank": 67
+    },
+    {
+      "id": 3906363955,
+      "title": "Claude 支持生成手机桌面小组件",
+      "titleEn": "Claude adds custom mobile widget creation",
+      "summary": "据 TechCrunch 12月15日报道，Claude 的 Pro、Max 和 Ultra 用户可为兼容的 iOS 或 Android 设备生成小组件。",
+      "summaryEn": "TechCrunch reported on December 15 that Claude Pro, Max and Ultra users can create widgets on compatible iOS and Android devices.",
+      "change": "用户可通过描述创建小组件，并可使用连接至 Claude 的应用或网站作为知识来源。",
+      "changeEn": "Users can describe a widget and use an app or website connected to Claude as a knowledge source.",
+      "why": "这为个人化信息展示增加无需单独开发应用的途径，功能边界仍需实际测试。",
+      "whyEn": "This offers personalized displays without building a separate app, subject to practical limits.",
+      "watch": "检查连接数据的刷新频率、权限控制和不同系统版本上的可用性。",
+      "watchEn": "Check data refresh rates, permissions and availability across operating-system versions.",
+      "category": "产品",
+      "region": "全球",
+      "score": 80,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-15T23:48:18Z",
+      "source": "TechCrunch",
+      "sources": [
+        "TechCrunch"
+      ],
+      "sourceLinks": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "impact": "关注",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "tags": [
+        "Anthropic",
+        "移动端"
+      ],
+      "rank": 68
     },
     {
       "id": 3906363906,
@@ -2532,7 +2758,7 @@
         "SDK",
         "费用"
       ],
-      "rank": 63
+      "rank": 69
     },
     {
       "id": 3906363911,
@@ -2571,7 +2797,7 @@
         "语音",
         "搜索"
       ],
-      "rank": 64
+      "rank": 70
     },
     {
       "id": 3906363923,
@@ -2610,7 +2836,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 65
+      "rank": 71
     },
     {
       "id": 3906363896,
@@ -2655,7 +2881,7 @@
         "脑科学",
         "研究"
       ],
-      "rank": 66
+      "rank": 72
     },
     {
       "id": 3906363897,
@@ -2694,7 +2920,7 @@
         "企业AI",
         "组织调整"
       ],
-      "rank": 67
+      "rank": 73
     },
     {
       "id": 3906363951,
@@ -2732,7 +2958,7 @@
         "MiniMax",
         "DeepSeek"
       ],
-      "rank": 68
+      "rank": 74
     },
     {
       "id": 3906363937,
@@ -2770,7 +2996,7 @@
         "商汤",
         "多模态"
       ],
-      "rank": 69
+      "rank": 75
     },
     {
       "id": 3906363950,
@@ -2808,7 +3034,7 @@
         "Google Cloud",
         "安全"
       ],
-      "rank": 70
+      "rank": 76
     },
     {
       "id": 3906363947,
@@ -2846,7 +3072,7 @@
         "Google Cloud",
         "Agent"
       ],
-      "rank": 71
+      "rank": 77
     },
     {
       "id": 3906363948,
@@ -2890,7 +3116,45 @@
         "韩国",
         "Agent"
       ],
-      "rank": 72
+      "rank": 78
+    },
+    {
+      "id": 3906363957,
+      "title": "Crusoe 上线两款模型的托管推理",
+      "titleEn": "Crusoe adds hosted inference for two models",
+      "summary": "Crusoe 12月15日公告，其 Intelligence Foundry 已支持 DeepSeek V4.1 Flash 1214 和 NVIDIA Nemotron 3.5 Decision。",
+      "summaryEn": "On December 15, Crusoe announced Intelligence Foundry support for DeepSeek V4.1 Flash 1214 and NVIDIA Nemotron 3.5 Decision.",
+      "change": "DeepSeek 新版本也可在该平台的 Fast tier 使用；公告同时列出两款模型的托管服务。",
+      "changeEn": "The DeepSeek version is also available on the platform's Fast tier alongside hosted access to both models.",
+      "why": "开发者多了一种不自行部署的接入方式，可据具体工作负载比较延迟与费用。",
+      "whyEn": "Developers gain a hosted alternative to self-deployment and can compare latency and costs for their workloads.",
+      "watch": "核对地区、服务价格和 Fast tier 在实际请求中的延迟。",
+      "watchEn": "Verify regional availability, service pricing and Fast-tier latency on real requests.",
+      "category": "算力",
+      "region": "全球",
+      "score": 77,
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-15T23:48:18Z",
+      "source": "Crusoe",
+      "sources": [
+        "Crusoe"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Crusoe",
+          "url": "https://docs.crusoe.ai/updates/2026/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "impact": "关注",
+      "url": "https://docs.crusoe.ai/updates/2026/",
+      "tags": [
+        "Crusoe",
+        "推理"
+      ],
+      "rank": 79
     },
     {
       "id": 3906363939,
@@ -2928,7 +3192,7 @@
         "Microsoft",
         "Agent"
       ],
-      "rank": 73
+      "rank": 80
     },
     {
       "id": 3906363930,
@@ -2972,7 +3236,7 @@
         "上海人工智能实验室",
         "开源模型"
       ],
-      "rank": 74
+      "rank": 81
     },
     {
       "id": 3906363938,
@@ -3016,7 +3280,7 @@
         "音乐",
         "模型"
       ],
-      "rank": 75
+      "rank": 82
     },
     {
       "id": 3906363929,
@@ -3060,7 +3324,7 @@
         "Qwen",
         "多模态"
       ],
-      "rank": 76
+      "rank": 83
     },
     {
       "id": 3906363928,
@@ -3098,7 +3362,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 77
+      "rank": 84
     }
   ]
 }
