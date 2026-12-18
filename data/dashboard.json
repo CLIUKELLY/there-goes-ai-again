@@ -1,33 +1,32 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T23:47:59Z",
-  "contentUpdatedAt": "2026-12-17T23:47:59Z",
+  "generatedAt": "2026-12-18T23:47:49Z",
+  "contentUpdatedAt": "2026-12-18T23:47:49Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-17T23:47:59Z"
+    "lastSuccessfulAt": "2026-12-18T23:47:49Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 14,
-    "events": 86,
-    "chinaRatio": 29,
+    "rawSignals": 7,
+    "events": 78,
+    "chinaRatio": 31,
     "highImpact": 4
   },
   "sourceHealth": {
-    "attempted": 18,
-    "healthy": 16,
-    "officialHealthy": 10,
+    "attempted": 7,
+    "healthy": 6,
+    "officialHealthy": 3,
     "failed": [
-      "腾讯云开发者社区 Hy Image 3.5 文章无法访问",
-      "Anthropic MHS 带参数页面无法访问"
+      "Investing.com 理格万物融资报道无法访问"
     ]
   },
   "brief": {
-    "title": "开放模型与企业智能体更新",
+    "title": "模型、芯片与科研工具更新",
     "bullets": [
-      "Mistral 推出 Nano 和 Flash 预览，腾讯发布 Hy Image 3.5。",
-      "Replit 收购 Cline，Cohere 推出企业编码平台。",
-      "Arm 与 Anthropic 推进智能体连接物理设备的标准。"
+      "Google 推出 Gemini Helium 并更新 ADK Python。",
+      "Anthropic 发布生物学猜想目录供科学家进一步验证。",
+      "路透报道华为 AI 芯片供应约束及美光封装投资计划。"
     ]
   },
   "items": [
@@ -279,41 +278,40 @@
       "rank": 6
     },
     {
-      "id": 3906363898,
-      "title": "Copilot 开始预览程序化工具调用",
-      "titleEn": "Copilot previews programmatic tool calling",
-      "summary": "GitHub 12月10日为 Copilot CLI、应用和 SDK 推出程序化工具调用公开预览，默认关闭。",
-      "summaryEn": "On December 10 GitHub introduced opt-in programmatic tool calling in public preview for Copilot CLI, app and SDK.",
-      "change": "模型可编写 JavaScript 串联工具调用，程序仍受既有权限提示和沙箱限制。",
-      "changeEn": "The model can write JavaScript to chain tool calls while existing permission prompts and sandbox rules apply.",
-      "why": "多步工作流可能减少模型往返和上下文开销，实际效果取决于任务与工具。",
-      "whyEn": "Multi-step workflows may reduce model round trips and context overhead depending on the task and tools.",
-      "watch": "观察工具授权行为、错误恢复和复杂任务的实际调用成本。",
-      "watchEn": "Watch tool permissions, error recovery and actual costs for complex tasks.",
-      "verification": "官方一手",
-      "source": "GitHub",
+      "id": 3906363985,
+      "title": "Google 推出面向高频任务的 Gemini Helium",
+      "titleEn": "Google introduces Gemini Helium for high-volume work",
+      "summary": "Google 于12月18日推出 Gemini Helium，开始在 Gemini API、AI Studio 和 Gemini 应用等渠道开放。",
+      "summaryEn": "On December 18, Google introduced Gemini Helium across the Gemini API, AI Studio and Gemini app.",
+      "change": "该模型标价每百万输入 token 1.50 美元、输出 7.50 美元，支持100万 token 上下文。",
+      "changeEn": "The model is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a one-million-token context.",
+      "why": "开发者可比较其在高频编码和智能体工作负载中的成本与速度，厂商性能数据仍需独立核验。",
+      "whyEn": "Developers can compare costs and speed for coding and agent workloads; vendor performance claims need independent testing.",
+      "watch": "验证实际延迟、任务完成率和不同套餐的可用范围。",
+      "watchEn": "Verify real-world latency, task completion and access across plans.",
+      "category": "模型",
+      "region": "全球",
+      "score": 90,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-18T23:47:49Z",
+      "source": "Google",
       "sources": [
-        "GitHub"
+        "Google"
       ],
       "sourceLinks": [
         {
-          "name": "GitHub",
-          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
           "tier": 1
         }
       ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "AI Coding",
-      "region": "全球",
+      "verification": "官方一手",
       "impact": "关注",
-      "score": 91,
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "tags": [
-        "GitHub",
-        "Copilot",
-        "Agent"
+        "Google",
+        "API"
       ],
       "rank": 7
     },
@@ -565,45 +563,6 @@
       "rank": 13
     },
     {
-      "id": 3906363899,
-      "title": "蚂蚁 Ling-3.2-air 上架阿里云百炼北京地域",
-      "titleEn": "Ant Digital's Ling-3.2-air reaches Alibaba Cloud Model Studio",
-      "summary": "阿里云百炼发布记录显示，12月10日北京地域上架蚂蚁数科 Ling-3.2-air，支持文本和图片输入。",
-      "summaryEn": "Alibaba Cloud Model Studio lists Ant Digital's Ling-3.2-air in its Beijing region from December 10, supporting text and image input.",
-      "change": "官方列出1240亿总参数、55亿激活参数及100万 token 上下文，默认开启思考模式。",
-      "changeEn": "The listing states 124 billion total and 5.5 billion active parameters, a one-million-token context and thinking enabled by default.",
-      "why": "开发者可在百炼评估另一种多模态接口，但推理延迟和实际成本需单独测试。",
-      "whyEn": "Developers gain another multimodal option on Model Studio, while latency and actual costs require testing.",
-      "watch": "观察接口价格、配额、区域范围和关闭思考的配置选项。",
-      "watchEn": "Watch API pricing, quotas, regional coverage and options for controlling thinking.",
-      "verification": "官方一手",
-      "source": "阿里云",
-      "sources": [
-        "阿里云"
-      ],
-      "sourceLinks": [
-        {
-          "name": "阿里云",
-          "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 89,
-      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
-      "tags": [
-        "蚂蚁数科",
-        "百炼",
-        "多模态"
-      ],
-      "rank": 14
-    },
-    {
       "id": 3906363931,
       "title": "DeepSeek Harness 候选版加入代码审阅和连接器",
       "titleEn": "DeepSeek Harness candidate adds code review and connectors",
@@ -639,7 +598,7 @@
         "DeepSeek",
         "Agent"
       ],
-      "rank": 15
+      "rank": 14
     },
     {
       "id": 3906363981,
@@ -677,7 +636,7 @@
         "Arm",
         "工业智能体"
       ],
-      "rank": 16
+      "rank": 15
     },
     {
       "id": 3906363967,
@@ -715,7 +674,7 @@
         "Kimi",
         "Copilot"
       ],
-      "rank": 17
+      "rank": 16
     },
     {
       "id": 3906363972,
@@ -753,7 +712,7 @@
         "Databricks",
         "MCP"
       ],
-      "rank": 18
+      "rank": 17
     },
     {
       "id": 3906363956,
@@ -791,7 +750,7 @@
         "NVIDIA",
         "决策模型"
       ],
-      "rank": 19
+      "rank": 18
     },
     {
       "id": 3906363943,
@@ -835,7 +794,7 @@
         "豆包",
         "Agent"
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "id": 3906363983,
@@ -873,7 +832,7 @@
         "百度",
         "智能体"
       ],
-      "rank": 21
+      "rank": 20
     },
     {
       "id": 3906363959,
@@ -911,7 +870,7 @@
         "Google",
         "音乐"
       ],
-      "rank": 22
+      "rank": 21
     },
     {
       "id": 3906363965,
@@ -949,85 +908,7 @@
         "机器人",
         "融资"
       ],
-      "rank": 23
-    },
-    {
-      "id": 3906363900,
-      "title": "GitHub Copilot 图像生成正式可用",
-      "titleEn": "GitHub Copilot image generation becomes generally available",
-      "summary": "GitHub 12月10日宣布 Copilot 图像生成正式可用，可在聊天中生成、编辑并保存图片到项目。",
-      "summaryEn": "GitHub announced general availability of Copilot image generation on December 10, allowing users to create, edit and save images to a project.",
-      "change": "功能面向指定付费计划，使用 GPT Image 2.5 Flare，并单独消耗 AI credits。",
-      "changeEn": "The feature uses GPT Image 2.5 Flare on specified paid plans and consumes AI credits separately.",
-      "why": "开发者制作原型或 README 插图时可以留在工作流中，但应核对组织策略和费用。",
-      "whyEn": "Developers can create prototype or README illustrations in the workflow, subject to organization policy and charges.",
-      "watch": "观察不同计划的信用额度计费及组织管理员的访问配置。",
-      "watchEn": "Watch credit charges across plans and organization administrator access settings.",
-      "verification": "官方一手",
-      "source": "GitHub",
-      "sources": [
-        "GitHub"
-      ],
-      "sourceLinks": [
-        {
-          "name": "GitHub",
-          "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 87,
-      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
-      "tags": [
-        "GitHub",
-        "Copilot",
-        "图像"
-      ],
-      "rank": 24
-    },
-    {
-      "id": 3906363901,
-      "title": "Google 开放 AI Ultra 第三方编程工具试点",
-      "titleEn": "Google pilots AI Ultra access in third-party coding agents",
-      "summary": "Google 12月9日宣布个人 AI Ultra 订阅者可在七款指定第三方编程工具中试用 Gemini 模型，试点至2027年1月9日。",
-      "summaryEn": "On December 9 Google announced a pilot through January 9, 2027 allowing personal AI Ultra subscribers to use Gemini models in seven eligible coding tools.",
-      "change": "试点提供独立月额度，适用 Amp、OpenCode、Pi 等工具；企业和 Workspace 账户不符合条件。",
-      "changeEn": "The pilot provides a separate monthly allowance in tools including Amp, OpenCode and Pi; enterprise and Workspace accounts are ineligible.",
-      "why": "符合条件的个人开发者可比较工具体验，实际使用限制和第三方费用仍需核对。",
-      "whyEn": "Eligible individual developers can compare tools while checking usage limits and any third-party charges.",
-      "watch": "观察试点到期后的额度、地区支持及工具名单是否变化。",
-      "watchEn": "Watch allowances, regional support and the list of tools after the pilot ends.",
-      "verification": "官方一手",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 87,
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "tags": [
-        "Google",
-        "Gemini",
-        "AI Coding"
-      ],
-      "rank": 25
+      "rank": 22
     },
     {
       "id": 3906363932,
@@ -1065,7 +946,7 @@
         "GitHub",
         "Agent"
       ],
-      "rank": 26
+      "rank": 23
     },
     {
       "id": 3906363960,
@@ -1103,7 +984,7 @@
         "Google",
         "决策模型"
       ],
-      "rank": 27
+      "rank": 24
     },
     {
       "id": 3906363953,
@@ -1141,7 +1022,7 @@
         "Sakana AI",
         "Agent"
       ],
-      "rank": 28
+      "rank": 25
     },
     {
       "id": 3906363914,
@@ -1180,7 +1061,7 @@
         "扩散模型",
         "开源"
       ],
-      "rank": 29
+      "rank": 26
     },
     {
       "id": 3906363915,
@@ -1219,46 +1100,7 @@
         "AI Coding",
         "CLI"
       ],
-      "rank": 30
-    },
-    {
-      "id": 3906363902,
-      "title": "腾讯开放 WeMM 多模态检索嵌入模型",
-      "titleEn": "Tencent releases WeMM multimodal embedding models",
-      "summary": "腾讯微信视觉团队发布 WeMM-Embedding-Omni，官方仓库标注发布时间为12月8日。",
-      "summaryEn": "Tencent's WeChat Vision team released WeMM-Embedding-Omni, dated December 8 in its official repository.",
-      "change": "五种规格将文字、图像、文档、音频和视频编码到共享向量空间，新增音频模态。",
-      "changeEn": "Five model sizes encode text, images, documents, audio and video in a shared vector space, adding audio support.",
-      "why": "多模态检索系统可测试统一索引，但需比较显存、索引成本和任务召回率。",
-      "whyEn": "Multimodal search systems can test a unified index while comparing memory, indexing cost and retrieval quality.",
-      "watch": "观察各规格的许可、推理环境要求和独立音视频检索评测。",
-      "watchEn": "Watch license terms, inference requirements and independent audio-video retrieval evaluations.",
-      "verification": "官方一手",
-      "source": "Tencent",
-      "sources": [
-        "Tencent"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Tencent",
-          "url": "https://github.com/Tencent/WeMM-Embedding",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 86,
-      "url": "https://github.com/Tencent/WeMM-Embedding",
-      "tags": [
-        "腾讯",
-        "多模态",
-        "开源"
-      ],
-      "rank": 31
+      "rank": 27
     },
     {
       "id": 3906363925,
@@ -1302,7 +1144,83 @@
         "Cloudflare",
         "推理"
       ],
-      "rank": 32
+      "rank": 28
+    },
+    {
+      "id": 3906363986,
+      "title": "Anthropic 公布生物学猜想目录与验证资助",
+      "titleEn": "Anthropic opens biology conjecture catalog and grants",
+      "summary": "Anthropic 于12月17日公布 Claude Conjectures 目录，并设立最高1亿美元的研究资助计划。",
+      "summaryEn": "On December 17, Anthropic published Claude Conjectures and announced up to $100 million in research grants.",
+      "change": "目录汇集数百个由研究人员和 Claude 智能体整理的候选猜想，尚需实验验证。",
+      "changeEn": "The catalog contains hundreds of candidate conjectures developed by researchers and Claude agents that still require experimental validation.",
+      "why": "公开候选与证据可供研究团队筛选实验方向，不能把猜想等同于已确认发现。",
+      "whyEn": "Public candidates and evidence may help labs select experiments, but conjectures are not established discoveries.",
+      "watch": "关注独立实验结果、失败案例以及资助项目的公开进展。",
+      "watchEn": "Watch independent experiments, negative results and reporting by funded projects.",
+      "category": "研究",
+      "region": "全球",
+      "score": 85,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-18T23:47:49Z",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "impact": "关注",
+      "url": "https://www.anthropic.com/conjectures",
+      "tags": [
+        "Anthropic",
+        "研究"
+      ],
+      "rank": 29
+    },
+    {
+      "id": 3906363987,
+      "title": "路透称华为拟扩大 AI 芯片产量但受内存约束",
+      "titleEn": "Reuters reports Huawei AI chip target faces memory constraints",
+      "summary": "路透社12月18日援引知情人士报道，华为设定2027年超过200万颗 AI 芯片目标，但面临高带宽内存短缺。",
+      "summaryEn": "Reuters reported on December 18, citing sources, that Huawei targets over two million AI chips in 2027 but faces high-bandwidth memory shortages.",
+      "change": "报道称产量目标依赖制造进展与内存供应，华为未回应路透社的置评请求。",
+      "changeEn": "The report says the target depends on manufacturing and memory supplies; Huawei did not respond to Reuters' request for comment.",
+      "why": "供应链约束可能影响国产算力采购与部署节奏，报道中的目标并非已完成产量。",
+      "whyEn": "Supply constraints could affect domestic AI deployment and procurement; the reported target is not completed output.",
+      "watch": "跟踪华为正式披露的交付数量、内存供应和制造进度。",
+      "watchEn": "Track Huawei's disclosed deliveries, memory supplies and manufacturing progress.",
+      "category": "算力",
+      "region": "中国",
+      "score": 85,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-18T23:47:49Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "impact": "关注",
+      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+      "tags": [
+        "华为",
+        "芯片"
+      ],
+      "rank": 30
     },
     {
       "id": 3906363976,
@@ -1340,7 +1258,7 @@
         "Cohere",
         "企业"
       ],
-      "rank": 33
+      "rank": 31
     },
     {
       "id": 3906363982,
@@ -1378,7 +1296,7 @@
         "腾讯",
         "图像"
       ],
-      "rank": 34
+      "rank": 32
     },
     {
       "id": 3906363966,
@@ -1416,7 +1334,7 @@
         "字节",
         "视频"
       ],
-      "rank": 35
+      "rank": 33
     },
     {
       "id": 3906363968,
@@ -1460,7 +1378,7 @@
         "AWS",
         "芯片"
       ],
-      "rank": 36
+      "rank": 34
     },
     {
       "id": 3906363919,
@@ -1499,85 +1417,7 @@
         "Codex",
         "开发工具"
       ],
-      "rank": 37
-    },
-    {
-      "id": 3906363904,
-      "title": "Google 为合成内容检测增加 C2PA 凭证检查",
-      "titleEn": "Google adds C2PA checks to SynthID Detector",
-      "summary": "Google 12月10日宣布 SynthID Detector 可同时检查图片、音视频中的 C2PA 内容凭证和 SynthID 水印。",
-      "summaryEn": "Google announced on December 10 that SynthID Detector can check C2PA content credentials alongside SynthID watermarks in images, video and audio.",
-      "change": "Google Cloud 同时宣布 Verify AI API 对图片正式可用，将凭证和更广泛的图像检测结合。",
-      "changeEn": "Google Cloud also made its Verify AI API generally available for images, combining credentials with broader image detection.",
-      "why": "内容审核系统获得更多来源线索，但未检测到凭证或水印不能证明内容真实。",
-      "whyEn": "Content reviewers gain more provenance signals, but missing credentials or watermarks do not prove authenticity.",
-      "watch": "观察检测覆盖范围、误判率和媒体经过编辑后的识别能力。",
-      "watchEn": "Watch detection coverage, false positives and performance after media edits.",
-      "verification": "官方一手",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "安全",
-      "region": "全球",
-      "impact": "关注",
-      "score": 85,
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "tags": [
-        "Google",
-        "SynthID",
-        "内容溯源"
-      ],
-      "rank": 38
-    },
-    {
-      "id": 3906363905,
-      "title": "VirusTotal 推出 Agent Skills 安全扫描",
-      "titleEn": "VirusTotal introduces agent skills security scanning",
-      "summary": "Google Cloud 12月10日介绍 VirusTotal Skills Scan，供 Google Threat Intelligence 和 Wiz 客户检测智能体技能风险。",
-      "summaryEn": "Google Cloud introduced VirusTotal Skills Scan on December 10 for Google Threat Intelligence and Wiz customers to assess agent skills.",
-      "change": "用户可上传技能文件或包并通过界面和 API 查看结果；相关发现可进入 Wiz 安全图谱。",
-      "changeEn": "Users can submit skill files or packages and view results through the interface or API; findings can also enrich the Wiz security graph.",
-      "why": "企业可在引入第三方技能前增加一层检查，但不能以扫描代替权限控制。",
-      "whyEn": "Organizations can add a check before adopting third-party skills, but scanning does not replace permission controls.",
-      "watch": "观察独立测试中的提示注入检出率、误报和可扫描格式。",
-      "watchEn": "Watch independent prompt-injection detection results, false positives and supported formats.",
-      "verification": "官方一手",
-      "source": "Google Cloud",
-      "sources": [
-        "Google Cloud"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google Cloud",
-          "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "安全",
-      "region": "全球",
-      "impact": "关注",
-      "score": 85,
-      "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz",
-      "tags": [
-        "VirusTotal",
-        "Agent",
-        "安全"
-      ],
-      "rank": 39
+      "rank": 35
     },
     {
       "id": 3906363935,
@@ -1616,7 +1456,7 @@
         "API",
         "价格"
       ],
-      "rank": 40
+      "rank": 36
     },
     {
       "id": 3906363979,
@@ -1654,7 +1494,7 @@
         "Meta",
         "多模态"
       ],
-      "rank": 41
+      "rank": 37
     },
     {
       "id": 3906363954,
@@ -1692,85 +1532,7 @@
         "MiniMax",
         "沙箱"
       ],
-      "rank": 42
-    },
-    {
-      "id": 3906363903,
-      "title": "Cloudflare AI Gateway 新增预算阈值提醒",
-      "titleEn": "Cloudflare AI Gateway adds spend threshold alerts",
-      "summary": "Cloudflare 12月10日为 AI Gateway 策略新增邮件或 webhook 支出提醒。",
-      "summaryEn": "On December 10 Cloudflare added email and webhook spend alerts for AI Gateway policies.",
-      "change": "每个允许使用至封顶的策略可通过控制台或 API 设置最多五个百分比阈值。",
-      "changeEn": "Each allow-until-capped policy supports up to five percentage thresholds through the dashboard or API.",
-      "why": "团队可提前获知接近预算上限的情况，提醒本身仍需配合限额策略。",
-      "whyEn": "Teams can receive early budget warnings, while alerts still need to be paired with appropriate caps.",
-      "watch": "观察提醒延迟、通知送达率及跨团队预算策略配置。",
-      "watchEn": "Watch alert latency, delivery reliability and policy configuration across teams.",
-      "verification": "官方一手",
-      "source": "Cloudflare",
-      "sources": [
-        "Cloudflare"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Cloudflare",
-          "url": "https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "算力",
-      "region": "全球",
-      "impact": "关注",
-      "score": 84,
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/",
-      "tags": [
-        "Cloudflare",
-        "AI Gateway",
-        "预算"
-      ],
-      "rank": 43
-    },
-    {
-      "id": 3906363910,
-      "title": "Google Cloud 更新 Cortex 企业数据智能体框架",
-      "titleEn": "Google Cloud updates Cortex for enterprise data agents",
-      "summary": "Google Cloud 12月10日发布 Cortex Framework 7.1，并开放 Operational Data Engine 预览项目申请。",
-      "summaryEn": "Google Cloud announced Cortex Framework 7.1 and opened applications for its Operational Data Engine preview on December 10.",
-      "change": "新版提供 BigQuery 对话数据智能体模板；新数据引擎面向制造和供应链等运营数据。",
-      "changeEn": "The release adds BigQuery conversational data-agent templates; the new data engine targets operational data including manufacturing and supply chains.",
-      "why": "企业可评估将业务数据与智能体结合的模板，实际落地依赖数据治理与访问控制。",
-      "whyEn": "Enterprises can evaluate templates connecting business data to agents, subject to data governance and access controls.",
-      "watch": "观察预览入选条件、SAP 接入范围和数据映射实施成本。",
-      "watchEn": "Watch preview eligibility, SAP connectivity and data mapping effort.",
-      "verification": "官方一手",
-      "source": "Google Cloud",
-      "sources": [
-        "Google Cloud"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google Cloud",
-          "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "产品",
-      "region": "全球",
-      "impact": "关注",
-      "score": 84,
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster",
-      "tags": [
-        "Google Cloud",
-        "企业Agent",
-        "数据"
-      ],
-      "rank": 44
+      "rank": 38
     },
     {
       "id": 3906363916,
@@ -1809,7 +1571,7 @@
         "Qwen",
         "可观测性"
       ],
-      "rank": 45
+      "rank": 39
     },
     {
       "id": 3906363933,
@@ -1847,7 +1609,7 @@
         "Kimi",
         "昇腾"
       ],
-      "rank": 46
+      "rank": 40
     },
     {
       "id": 3906363944,
@@ -1885,7 +1647,7 @@
         "阿里云",
         "定价"
       ],
-      "rank": 47
+      "rank": 41
     },
     {
       "id": 3906363977,
@@ -1923,7 +1685,7 @@
         "GitHub",
         "Xcode"
       ],
-      "rank": 48
+      "rank": 42
     },
     {
       "id": 3906363980,
@@ -1961,7 +1723,7 @@
         "LangChain",
         "评测"
       ],
-      "rank": 49
+      "rank": 43
     },
     {
       "id": 3906363963,
@@ -1999,7 +1761,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 50
+      "rank": 44
     },
     {
       "id": 3906363917,
@@ -2038,7 +1800,7 @@
         "Agent",
         "评测"
       ],
-      "rank": 51
+      "rank": 45
     },
     {
       "id": 3906363926,
@@ -2076,7 +1838,7 @@
         "Cloudflare",
         "API"
       ],
-      "rank": 52
+      "rank": 46
     },
     {
       "id": 3906363934,
@@ -2120,7 +1882,7 @@
         "BAAI",
         "多模态"
       ],
-      "rank": 53
+      "rank": 47
     },
     {
       "id": 3906363945,
@@ -2158,7 +1920,83 @@
         "n8n",
         "Agent"
       ],
-      "rank": 54
+      "rank": 48
+    },
+    {
+      "id": 3906363988,
+      "title": "美光计划在纽约建设高带宽内存封装设施",
+      "titleEn": "Micron plans high-bandwidth memory packaging in New York",
+      "summary": "路透社12月17日报道，美光计划投资250亿美元在纽约建设高带宽内存先进封装设施。",
+      "summaryEn": "Reuters reported on December 17 that Micron plans a $25 billion advanced packaging facility for high-bandwidth memory in New York.",
+      "change": "公司表示新设施预计2031年开始生产，并计划先建立试点产线。",
+      "changeEn": "Micron says the new facility is expected to begin production in 2031, with a pilot line planned earlier.",
+      "why": "新封装产能可能改善长期 AI 内存供应，但短期供给不会立即增加。",
+      "whyEn": "The packaging capacity could improve long-term AI memory supply, but will not immediately increase near-term output.",
+      "watch": "跟踪试点产线、建设审批及2031年量产计划。",
+      "watchEn": "Track pilot-line progress, construction approvals and the 2031 production plan.",
+      "category": "算力",
+      "region": "全球",
+      "score": 82,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-18T23:47:49Z",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "impact": "关注",
+      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+      "tags": [
+        "美光",
+        "HBM"
+      ],
+      "rank": 49
+    },
+    {
+      "id": 3906363989,
+      "title": "Google ADK Python 更新智能体路由和 MCP 导出",
+      "titleEn": "Google ADK Python updates routing and MCP export",
+      "summary": "Google 的 ADK Python 于12月17日发布 2.17.0，增加智能体分类路由与 MCP 导出能力。",
+      "summaryEn": "Google released ADK Python 2.17.0 on December 17, adding agent classification routing and MCP export capabilities.",
+      "change": "该版本支持批量分类问题、将完整 App 导出为 MCP 服务，并更新实时会话上下文。",
+      "changeEn": "The release supports batched classification, exporting full Apps as MCP servers and updating live session context.",
+      "why": "开发者可减少自建接口工作，但升级时需检查既有工具与实时会话的兼容性。",
+      "whyEn": "Developers may reduce integration work but should check existing tools and live-session compatibility when upgrading.",
+      "watch": "测试 MCP 输出、路由准确性和无需重连更新上下文的行为。",
+      "watchEn": "Test MCP outputs, routing accuracy and context updates without reconnecting.",
+      "category": "AI Coding",
+      "region": "全球",
+      "score": 82,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-18T23:47:49Z",
+      "source": "Google",
+      "sources": [
+        "Google"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Google",
+          "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "impact": "关注",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+      "tags": [
+        "Google",
+        "Agent"
+      ],
+      "rank": 50
     },
     {
       "id": 3906363978,
@@ -2196,7 +2034,7 @@
         "GitHub",
         "MCP"
       ],
-      "rank": 55
+      "rank": 51
     },
     {
       "id": 3906363958,
@@ -2234,7 +2072,7 @@
         "Anthropic",
         "API"
       ],
-      "rank": 56
+      "rank": 52
     },
     {
       "id": 3906363921,
@@ -2273,46 +2111,7 @@
         "Agent",
         "视频"
       ],
-      "rank": 57
-    },
-    {
-      "id": 3906363908,
-      "title": "Copilot 应用开始预览 Office 文件协作",
-      "titleEn": "Copilot app previews Office file collaboration",
-      "summary": "GitHub 12月9日宣布 Copilot 应用公开预览 Word、Excel 和 PowerPoint 文件协作。",
-      "summaryEn": "GitHub announced a public preview for working with Word, Excel and PowerPoint in the Copilot app on December 9.",
-      "change": "用户可连接 OneDrive 或 SharePoint 文件；创建或直接修改文件需要 Microsoft 365 Copilot 许可。",
-      "changeEn": "Users can connect files from OneDrive or SharePoint; creating or directly editing files requires a Microsoft 365 Copilot license.",
-      "why": "开发团队可在同一应用处理部分项目文档，但组织管理员应先检查默认策略。",
-      "whyEn": "Development teams can work with some project documents in the same app, subject to organization policy.",
-      "watch": "观察企业计划的管理员启用方式、权限继承及跨端协作表现。",
-      "watchEn": "Watch enterprise administrator controls, permission inheritance and cross-device collaboration.",
-      "verification": "官方一手",
-      "source": "GitHub",
-      "sources": [
-        "GitHub"
-      ],
-      "sourceLinks": [
-        {
-          "name": "GitHub",
-          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "产品",
-      "region": "全球",
-      "impact": "关注",
-      "score": 82,
-      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-      "tags": [
-        "GitHub",
-        "Copilot",
-        "Office"
-      ],
-      "rank": 58
+      "rank": 53
     },
     {
       "id": 3906363920,
@@ -2351,7 +2150,7 @@
         "Agent",
         "AI Coding"
       ],
-      "rank": 59
+      "rank": 54
     },
     {
       "id": 3906363927,
@@ -2389,7 +2188,7 @@
         "Thinking Machines",
         "模型"
       ],
-      "rank": 60
+      "rank": 55
     },
     {
       "id": 3906363936,
@@ -2427,7 +2226,7 @@
         "Proton",
         "开发工具"
       ],
-      "rank": 61
+      "rank": 56
     },
     {
       "id": 3906363970,
@@ -2465,7 +2264,7 @@
         "Qwen",
         "编程"
       ],
-      "rank": 62
+      "rank": 57
     },
     {
       "id": 3906363922,
@@ -2504,85 +2303,7 @@
         "科研",
         "蛋白质"
       ],
-      "rank": 63
-    },
-    {
-      "id": 3906363907,
-      "title": "Google Gen AI Python SDK 暴露缓存控制配置",
-      "titleEn": "Google Gen AI Python SDK exposes cache controls",
-      "summary": "Google Gen AI Python SDK 3.9.0 的12月9日发布说明新增生成配置与交互请求级缓存控制。",
-      "summaryEn": "Google Gen AI Python SDK 3.9.0 release notes on December 9 add cache controls for generation configuration and interaction requests.",
-      "change": "该版本还暴露 Agent 环境字段并为音频转写结果添加语言代码字段。",
-      "changeEn": "The release also exposes agent environment fields and adds language codes to audio transcription results.",
-      "why": "开发者可更明确地配置缓存和处理转写元数据，实际计费效果取决于服务端行为。",
-      "whyEn": "Developers can configure caching and handle transcription metadata more explicitly, with billing effects depending on service behavior.",
-      "watch": "观察缓存命中情况、不同 API 的配置兼容性及转写语言标记准确率。",
-      "watchEn": "Watch cache hits, configuration compatibility across APIs and language-tag accuracy.",
-      "verification": "官方一手",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 81,
-      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.9.0",
-      "tags": [
-        "Google",
-        "SDK",
-        "缓存"
-      ],
-      "rank": 64
-    },
-    {
-      "id": 3906363909,
-      "title": "Copilot 代码审查支持按严重程度筛选",
-      "titleEn": "Copilot code review adds severity filters",
-      "summary": "GitHub 12月9日宣布仓库管理员可选择 Copilot 代码审查在拉取请求中发布的评论严重程度。",
-      "summaryEn": "GitHub announced on December 9 that repository administrators can filter the severity of Copilot code review comments on pull requests.",
-      "change": "可选择显示全部、中高或仅高严重程度；默认继续显示全部评论。",
-      "changeEn": "Repositories can show all comments, medium and high, or high only; all comments remain the default.",
-      "why": "团队可减少低优先级评论噪声，但过滤也可能隐藏值得检查的问题。",
-      "whyEn": "Teams can reduce low-priority comment noise, though filters may hide issues worth reviewing.",
-      "watch": "观察不同阈值下的漏检、误报及人工审查工作量。",
-      "watchEn": "Watch missed findings, false positives and human review effort at different thresholds.",
-      "verification": "官方一手",
-      "source": "GitHub",
-      "sources": [
-        "GitHub"
-      ],
-      "sourceLinks": [
-        {
-          "name": "GitHub",
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 81,
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "tags": [
-        "GitHub",
-        "代码审查",
-        "Copilot"
-      ],
-      "rank": 65
+      "rank": 58
     },
     {
       "id": 3906363946,
@@ -2620,7 +2341,7 @@
         "UiPath",
         "安全"
       ],
-      "rank": 66
+      "rank": 59
     },
     {
       "id": 3906363949,
@@ -2658,7 +2379,7 @@
         "Anthropic",
         "安全"
       ],
-      "rank": 67
+      "rank": 60
     },
     {
       "id": 3906363984,
@@ -2696,7 +2417,7 @@
         "可灵",
         "视频"
       ],
-      "rank": 68
+      "rank": 61
     },
     {
       "id": 3906363964,
@@ -2734,7 +2455,7 @@
         "Meta",
         "印度"
       ],
-      "rank": 69
+      "rank": 62
     },
     {
       "id": 3906363955,
@@ -2772,85 +2493,7 @@
         "Anthropic",
         "移动端"
       ],
-      "rank": 70
-    },
-    {
-      "id": 3906363906,
-      "title": "Anthropic Python SDK 增加项目维度费用筛选",
-      "titleEn": "Anthropic Python SDK adds project-level cost filters",
-      "summary": "Anthropic Python SDK 2.20.0 的12月10日发布说明加入按项目及项目标签筛选和分组用量与费用报告。",
-      "summaryEn": "Anthropic Python SDK 2.20.0 release notes on December 10 add project and project-tag filtering and grouping for usage and cost reports.",
-      "change": "新版同时在 Admin API 中增加项目标签支持，具体权限和数据覆盖以接口文档为准。",
-      "changeEn": "The release also adds project-tag support to the Admin API; permissions and coverage depend on the API documentation.",
-      "why": "使用 Claude API 的组织可以更细地归集费用，仍需验证项目标签和实际账单的对应关系。",
-      "whyEn": "Organizations using the Claude API can allocate costs more granularly while verifying project tags against bills.",
-      "watch": "观察项目标签回填、费用归属及报告更新延迟。",
-      "watchEn": "Watch tag backfills, cost attribution and reporting delays.",
-      "verification": "官方一手",
-      "source": "Anthropic",
-      "sources": [
-        "Anthropic"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Anthropic",
-          "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "产品",
-      "region": "全球",
-      "impact": "关注",
-      "score": 80,
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0",
-      "tags": [
-        "Anthropic",
-        "SDK",
-        "费用"
-      ],
-      "rank": 71
-    },
-    {
-      "id": 3906363911,
-      "title": "Google Search Live 在语音对话中显示视觉信息",
-      "titleEn": "Google Search Live adds visual responses to voice chats",
-      "summary": "Google 12月10日宣布 Search Live 可在语音对话期间显示文字、视觉信息与网页链接。",
-      "summaryEn": "Google announced on December 10 that Search Live can show text, visuals and web links during voice conversations.",
-      "change": "该功能由 Gemini 4 Live 支持，面向 Google 应用中受支持的地区和语言开放。",
-      "changeEn": "The feature uses Gemini 4 Live in the Google app across supported locations and languages.",
-      "why": "用户可以在语音交互中查看步骤或比较信息，答案准确性仍需逐项核实。",
-      "whyEn": "Users can inspect steps or comparisons during voice interactions, while verifying individual answers.",
-      "watch": "观察地区和语言覆盖、链接质量及多轮语音响应稳定性。",
-      "watchEn": "Watch geographic and language coverage, link quality and multi-turn voice reliability.",
-      "verification": "官方一手",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-10T23:49:31Z",
-      "category": "产品",
-      "region": "全球",
-      "impact": "关注",
-      "score": 80,
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "tags": [
-        "Google",
-        "语音",
-        "搜索"
-      ],
-      "rank": 72
+      "rank": 63
     },
     {
       "id": 3906363923,
@@ -2889,7 +2532,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 73
+      "rank": 64
     },
     {
       "id": 3906363951,
@@ -2927,7 +2570,7 @@
         "MiniMax",
         "DeepSeek"
       ],
-      "rank": 74
+      "rank": 65
     },
     {
       "id": 3906363969,
@@ -2965,7 +2608,7 @@
         "Anthropic",
         "Salesforce"
       ],
-      "rank": 75
+      "rank": 66
     },
     {
       "id": 3906363937,
@@ -3003,7 +2646,7 @@
         "商汤",
         "多模态"
       ],
-      "rank": 76
+      "rank": 67
     },
     {
       "id": 3906363950,
@@ -3041,7 +2684,45 @@
         "Google Cloud",
         "安全"
       ],
-      "rank": 77
+      "rank": 68
+    },
+    {
+      "id": 3906363990,
+      "title": "Claude 桌面端增加语音输入和翻译功能",
+      "titleEn": "Claude expands desktop dictation and voice translation",
+      "summary": "据 Indian Express 12月18日报道，Anthropic 宣布 Claude 新增桌面语音输入与移动端实时翻译。",
+      "summaryEn": "The Indian Express reported on December 18 that Anthropic added desktop dictation and mobile live translation to Claude.",
+      "change": "Quick Write 可在桌面应用中通过语音输入文字，语音模式也扩展语言支持。",
+      "changeEn": "Quick Write lets users dictate text in desktop applications, and voice mode adds broader language support.",
+      "why": "跨应用听写为写作提供新入口，识别效果与权限管理仍需实际测试。",
+      "whyEn": "Cross-app dictation offers another writing workflow, subject to recognition and permission testing.",
+      "watch": "核对支持的操作系统、语言、套餐和语音数据设置。",
+      "watchEn": "Check supported operating systems, languages, plans and voice-data settings.",
+      "category": "产品",
+      "region": "全球",
+      "score": 78,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-18T23:47:49Z",
+      "source": "The Indian Express",
+      "sources": [
+        "The Indian Express"
+      ],
+      "sourceLinks": [
+        {
+          "name": "The Indian Express",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-makes-claude-more-useful-with-voice-commands-and-multilingual-support-11010771/",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "impact": "关注",
+      "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-makes-claude-more-useful-with-voice-commands-and-multilingual-support-11010771/",
+      "tags": [
+        "Anthropic",
+        "语音"
+      ],
+      "rank": 69
     },
     {
       "id": 3906363971,
@@ -3079,7 +2760,7 @@
         "Google",
         "SDK"
       ],
-      "rank": 78
+      "rank": 70
     },
     {
       "id": 3906363947,
@@ -3117,7 +2798,7 @@
         "Google Cloud",
         "Agent"
       ],
-      "rank": 79
+      "rank": 71
     },
     {
       "id": 3906363948,
@@ -3161,7 +2842,7 @@
         "韩国",
         "Agent"
       ],
-      "rank": 80
+      "rank": 72
     },
     {
       "id": 3906363957,
@@ -3199,7 +2880,7 @@
         "Crusoe",
         "推理"
       ],
-      "rank": 81
+      "rank": 73
     },
     {
       "id": 3906363939,
@@ -3237,7 +2918,7 @@
         "Microsoft",
         "Agent"
       ],
-      "rank": 82
+      "rank": 74
     },
     {
       "id": 3906363930,
@@ -3281,7 +2962,7 @@
         "上海人工智能实验室",
         "开源模型"
       ],
-      "rank": 83
+      "rank": 75
     },
     {
       "id": 3906363938,
@@ -3325,7 +3006,7 @@
         "音乐",
         "模型"
       ],
-      "rank": 84
+      "rank": 76
     },
     {
       "id": 3906363929,
@@ -3369,7 +3050,7 @@
         "Qwen",
         "多模态"
       ],
-      "rank": 85
+      "rank": 77
     },
     {
       "id": 3906363928,
@@ -3407,7 +3088,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 86
+      "rank": 78
     }
   ]
 }
