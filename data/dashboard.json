@@ -1,32 +1,33 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T23:47:49Z",
-  "contentUpdatedAt": "2026-12-18T23:47:49Z",
+  "generatedAt": "2026-12-18T23:52:41Z",
+  "contentUpdatedAt": "2026-12-18T23:52:41Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-18T23:47:49Z"
+    "lastSuccessfulAt": "2026-12-18T23:52:41Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 7,
-    "events": 78,
-    "chinaRatio": 31,
+    "rawSignals": 5,
+    "events": 70,
+    "chinaRatio": 30,
     "highImpact": 4
   },
   "sourceHealth": {
-    "attempted": 7,
-    "healthy": 6,
-    "officialHealthy": 3,
+    "attempted": 10,
+    "healthy": 8,
+    "officialHealthy": 7,
     "failed": [
-      "Investing.com 理格万物融资报道无法访问"
+      "https://www.youtube.com/watch?v=fzC8oLRmit4 — 页面访问失败",
+      "https://www.aliyun.com/notice/118997 — 页面未返回公告正文，无法核验"
     ]
   },
   "brief": {
-    "title": "模型、芯片与科研工具更新",
+    "title": "实时视频、编程智能体与安全更新",
     "bullets": [
-      "Google 推出 Gemini Helium 并更新 ADK Python。",
-      "Anthropic 发布生物学猜想目录供科学家进一步验证。",
-      "路透报道华为 AI 芯片供应约束及美光封装投资计划。"
+      "OpenAI 为 GPT-Live-1.2 增加实时视频输入。",
+      "Perplexity 推出支持跨设备任务的编程智能体。",
+      "MCP 参考服务器发布文件系统与 Git 服务安全修复。"
     ]
   },
   "items": [
@@ -163,45 +164,6 @@
       "rank": 3
     },
     {
-      "id": 3906363912,
-      "title": "Claude Duet 结束研究预览并扩大开放范围",
-      "titleEn": "Claude Duet exits research preview and expands access",
-      "summary": "Anthropic 12月10日宣布 Claude Duet 结束研究预览，面向150多个国家的 Pro、Max、Ultra 和 Team 用户开放。",
-      "summaryEn": "On December 10 Anthropic announced that Claude Duet left research preview for Pro, Max, Ultra and Team users in over 150 countries.",
-      "change": "该工作智能体取消候补名单；欧洲经济区、英国和瑞士暂未覆盖，企业版可申请私测。",
-      "changeEn": "The work agent removes its waitlist; the EEA, UK and Switzerland remain excluded, while Enterprise can request a private beta.",
-      "why": "持续运行的智能体可处理跨应用任务，部署前应检查连接权限和外部操作审批。",
-      "whyEn": "An always-on agent can handle cross-app tasks, subject to review of connected permissions and external-action approvals.",
-      "watch": "观察各地区上线进度、任务准确率和用户控制权限。",
-      "watchEn": "Watch regional availability, task accuracy and user permission controls.",
-      "verification": "官方一手",
-      "source": "Anthropic",
-      "sources": [
-        "Anthropic"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/fr/resources/articles/claude-duet-waitlist-lifted",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "产品",
-      "region": "全球",
-      "impact": "关注",
-      "score": 93,
-      "url": "https://claude.com/fr/resources/articles/claude-duet-waitlist-lifted",
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "Agent"
-      ],
-      "rank": 4
-    },
-    {
       "id": 3906363973,
       "title": "Mistral 开放 Mistral 5 Nano 与 Flash 预览",
       "titleEn": "Mistral previews Mistral 5 Nano and Flash",
@@ -237,7 +199,7 @@
         "Mistral",
         "开放权重"
       ],
-      "rank": 5
+      "rank": 4
     },
     {
       "id": 3906363952,
@@ -275,7 +237,7 @@
         "OpenAI",
         "电脑操作"
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "id": 3906363985,
@@ -313,7 +275,7 @@
         "Google",
         "API"
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "id": 3906363975,
@@ -357,7 +319,7 @@
         "Replit",
         "Cline"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "id": 3906363961,
@@ -401,46 +363,7 @@
         "字节",
         "世界模型"
       ],
-      "rank": 9
-    },
-    {
-      "id": 3906363913,
-      "title": "Google 推出 Gemini 长音频与实时转录模型",
-      "titleEn": "Google launches Gemini batch and live transcription models",
-      "summary": "Google 12月10日推出 Gemini Transcribe 1 和 Transcribe Live 1，分别面向长录音及实时语音转录。",
-      "summaryEn": "On December 10 Google launched Gemini Transcribe 1 and Transcribe Live 1 for long recordings and real-time speech transcription.",
-      "change": "批量模型支持最长8小时音频；实时模型针对语音智能体和电话音频。",
-      "changeEn": "The batch model supports audio up to eight hours; the live model targets voice agents and telephone audio.",
-      "why": "开发者可对比长会议与实时通话管线，但准确率和成本应按语言及噪声条件验证。",
-      "whyEn": "Developers can compare meeting and live-call pipelines while testing accuracy and cost across languages and noise conditions.",
-      "watch": "观察中文识别、电话音频延迟、价格和说话人分离效果。",
-      "watchEn": "Watch Chinese recognition, phone-call latency, pricing and speaker diarization.",
-      "verification": "官方一手",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "模型",
-      "region": "全球",
-      "impact": "关注",
-      "score": 90,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "tags": [
-        "Google",
-        "Gemini",
-        "语音"
-      ],
-      "rank": 10
+      "rank": 8
     },
     {
       "id": 3906363942,
@@ -484,7 +407,7 @@
         "Seed3D",
         "3D"
       ],
-      "rank": 11
+      "rank": 9
     },
     {
       "id": 3906363974,
@@ -522,7 +445,7 @@
         "Google",
         "安全"
       ],
-      "rank": 12
+      "rank": 10
     },
     {
       "id": 3906363962,
@@ -560,7 +483,7 @@
         "GitHub",
         "Agent"
       ],
-      "rank": 13
+      "rank": 11
     },
     {
       "id": 3906363931,
@@ -598,7 +521,52 @@
         "DeepSeek",
         "Agent"
       ],
-      "rank": 14
+      "rank": 12
+    },
+    {
+      "id": 3906363991,
+      "title": "OpenAI 发布支持实时视频的 GPT-Live-1.2",
+      "titleEn": "OpenAI adds live video to GPT-Live-1.2",
+      "summary": "OpenAI 于12月18日发布 GPT-Live-1.2，付费 ChatGPT 用户可在手机端使用实时视频及屏幕共享，开发者可通过 API 接入。",
+      "summaryEn": "On December 18, OpenAI launched GPT-Live-1.2, bringing mobile live video to paid ChatGPT users and developers via its API.",
+      "change": "该语音模型在同时听说的基础上新增实时视频输入；Free 和 Go 使用仅支持音频的 Quip。",
+      "changeEn": "The voice model adds live video to simultaneous listening and speaking; Free and Go use the audio-only Quip model.",
+      "why": "开发者可探索结合画面和语音的实时指导，但实际表现及使用成本仍需验证。",
+      "whyEn": "Developers can explore guidance that combines video and voice, although reliability and cost still need testing.",
+      "watch": "检查不同地区的使用限额、API 定价，以及快速动作和小字识别表现。",
+      "watchEn": "Check regional usage limits, API pricing, and accuracy on fast motion and small text.",
+      "category": "模型",
+      "score": 89,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceLinks": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
+          "tier": 1
+        },
+        {
+          "name": "OpenAI Safety",
+          "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+          "tier": 1
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "语音",
+        "视频"
+      ],
+      "firstSeenAt": "2026-12-18T23:52:41Z",
+      "region": "全球",
+      "impact": "关注",
+      "verification": "官方一手",
+      "source": "OpenAI",
+      "sources": [
+        "OpenAI",
+        "OpenAI Safety"
+      ],
+      "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
+      "publishedPrecision": "date",
+      "rank": 13
     },
     {
       "id": 3906363981,
@@ -636,7 +604,7 @@
         "Arm",
         "工业智能体"
       ],
-      "rank": 15
+      "rank": 14
     },
     {
       "id": 3906363967,
@@ -674,7 +642,7 @@
         "Kimi",
         "Copilot"
       ],
-      "rank": 16
+      "rank": 15
     },
     {
       "id": 3906363972,
@@ -712,7 +680,7 @@
         "Databricks",
         "MCP"
       ],
-      "rank": 17
+      "rank": 16
     },
     {
       "id": 3906363956,
@@ -750,7 +718,7 @@
         "NVIDIA",
         "决策模型"
       ],
-      "rank": 18
+      "rank": 17
     },
     {
       "id": 3906363943,
@@ -794,7 +762,7 @@
         "豆包",
         "Agent"
       ],
-      "rank": 19
+      "rank": 18
     },
     {
       "id": 3906363983,
@@ -832,7 +800,7 @@
         "百度",
         "智能体"
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "id": 3906363959,
@@ -870,7 +838,7 @@
         "Google",
         "音乐"
       ],
-      "rank": 21
+      "rank": 20
     },
     {
       "id": 3906363965,
@@ -908,7 +876,7 @@
         "机器人",
         "融资"
       ],
-      "rank": 22
+      "rank": 21
     },
     {
       "id": 3906363932,
@@ -946,7 +914,7 @@
         "GitHub",
         "Agent"
       ],
-      "rank": 23
+      "rank": 22
     },
     {
       "id": 3906363960,
@@ -984,7 +952,7 @@
         "Google",
         "决策模型"
       ],
-      "rank": 24
+      "rank": 23
     },
     {
       "id": 3906363953,
@@ -1022,85 +990,7 @@
         "Sakana AI",
         "Agent"
       ],
-      "rank": 25
-    },
-    {
-      "id": 3906363914,
-      "title": "Zyphra 开放 ZAYA1.5 扩散语言模型权重",
-      "titleEn": "Zyphra releases ZAYA1.5 diffusion model weights",
-      "summary": "Zyphra 12月10日发布 ZAYA1.5-8B-Diffusion，开放 Apache 2.0 权重并支持 vLLM 部署。",
-      "summaryEn": "On December 10 Zyphra released ZAYA1.5-8B-Diffusion with Apache 2.0 weights and vLLM support.",
-      "change": "模型采用自推测扩散解码，官方标注总参数88亿、激活参数13亿。",
-      "changeEn": "The model uses self-speculative diffusion decoding with 8.8 billion total and 1.3 billion active parameters, according to its authors.",
-      "why": "开发者可对比编码任务的吞吐和质量，厂商性能数据需要在目标硬件复测。",
-      "whyEn": "Developers can compare throughput and quality on coding tasks; vendor performance claims require testing on target hardware.",
-      "watch": "观察独立编码评测、显存需求和不同并发下的实际速度。",
-      "watchEn": "Watch independent coding evaluations, memory needs and throughput at different concurrency levels.",
-      "verification": "官方一手",
-      "source": "Zyphra",
-      "sources": [
-        "Zyphra"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Zyphra",
-          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "开源",
-      "region": "全球",
-      "impact": "关注",
-      "score": 86,
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "tags": [
-        "Zyphra",
-        "扩散模型",
-        "开源"
-      ],
-      "rank": 26
-    },
-    {
-      "id": 3906363915,
-      "title": "Qwen Code 0.29.9 加入工作区扩展声明",
-      "titleEn": "Qwen Code 0.29.9 adds workspace extension declarations",
-      "summary": "Qwen Code 0.29.9 发布说明介绍工作区扩展配置、条件 Hook 和会话性能更新。",
-      "summaryEn": "Qwen Code 0.29.9 release notes describe workspace extension configuration, conditional hooks and session performance updates.",
-      "change": "工作区可在配置文件中声明扩展选择及启用状态，Hook 可限定匹配的工具调用。",
-      "changeEn": "Workspaces can declare extension choices and enabled states, while hooks can be restricted to matching tool calls.",
-      "why": "团队可更一致地管理项目扩展，但需检查升级后的权限与 Hook 行为。",
-      "whyEn": "Teams can manage project extensions more consistently while checking permissions and hook behavior after upgrading.",
-      "watch": "观察多工作区同步可靠性、磁盘空间提醒和升级兼容性。",
-      "watchEn": "Watch synchronization across workspaces, disk-space alerts and upgrade compatibility.",
-      "verification": "官方一手",
-      "source": "Qwen",
-      "sources": [
-        "Qwen"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Qwen",
-          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 86,
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
-      "tags": [
-        "Qwen",
-        "AI Coding",
-        "CLI"
-      ],
-      "rank": 27
+      "rank": 24
     },
     {
       "id": 3906363925,
@@ -1144,7 +1034,7 @@
         "Cloudflare",
         "推理"
       ],
-      "rank": 28
+      "rank": 25
     },
     {
       "id": 3906363986,
@@ -1182,7 +1072,7 @@
         "Anthropic",
         "研究"
       ],
-      "rank": 29
+      "rank": 26
     },
     {
       "id": 3906363987,
@@ -1220,7 +1110,7 @@
         "华为",
         "芯片"
       ],
-      "rank": 30
+      "rank": 27
     },
     {
       "id": 3906363976,
@@ -1258,7 +1148,7 @@
         "Cohere",
         "企业"
       ],
-      "rank": 31
+      "rank": 28
     },
     {
       "id": 3906363982,
@@ -1296,7 +1186,7 @@
         "腾讯",
         "图像"
       ],
-      "rank": 32
+      "rank": 29
     },
     {
       "id": 3906363966,
@@ -1334,7 +1224,7 @@
         "字节",
         "视频"
       ],
-      "rank": 33
+      "rank": 30
     },
     {
       "id": 3906363968,
@@ -1378,46 +1268,7 @@
         "AWS",
         "芯片"
       ],
-      "rank": 34
-    },
-    {
-      "id": 3906363919,
-      "title": "Codex 0.177 支持云端插件搜索与状态保留",
-      "titleEn": "Codex 0.177 adds cloud plugin search and state preservation",
-      "summary": "OpenAI Codex 0.177.0 发布说明增加云端已安装插件搜索，以及会话切换时保留输出和编辑状态。",
-      "summaryEn": "OpenAI Codex 0.177.0 release notes add cloud search for installed plugins and preservation of output and editor state when switching sessions.",
-      "change": "版本还修复自动压缩期间发送的引导消息，并支持通过托管网关导出遥测。",
-      "changeEn": "The release also fixes steering messages sent during automatic compaction and supports telemetry export through managed gateways.",
-      "why": "频繁切换任务的开发者可减少状态丢失风险，托管环境仍需检查观测权限。",
-      "whyEn": "Developers switching tasks may face less state loss, while managed environments should review telemetry permissions.",
-      "watch": "观察插件可用范围、长会话压缩行为和网关遥测配置。",
-      "watchEn": "Watch plugin availability, long-session compaction and gateway telemetry configuration.",
-      "verification": "官方一手",
-      "source": "OpenAI",
-      "sources": [
-        "OpenAI"
-      ],
-      "sourceLinks": [
-        {
-          "name": "OpenAI",
-          "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 85,
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
-      "tags": [
-        "OpenAI",
-        "Codex",
-        "开发工具"
-      ],
-      "rank": 35
+      "rank": 31
     },
     {
       "id": 3906363935,
@@ -1456,7 +1307,7 @@
         "API",
         "价格"
       ],
-      "rank": 36
+      "rank": 32
     },
     {
       "id": 3906363979,
@@ -1494,7 +1345,7 @@
         "Meta",
         "多模态"
       ],
-      "rank": 37
+      "rank": 33
     },
     {
       "id": 3906363954,
@@ -1532,46 +1383,7 @@
         "MiniMax",
         "沙箱"
       ],
-      "rank": 38
-    },
-    {
-      "id": 3906363916,
-      "title": "Grafana 开放面向可观测性的 O11y-1 Flash",
-      "titleEn": "Grafana releases O11y-1 Flash for observability",
-      "summary": "Grafana Labs 12月10日推出基于 Qwen3.8-27B 微调的开放权重模型 O11y-1 Flash。",
-      "summaryEn": "On December 10 Grafana Labs released O11y-1 Flash, an open-weight model fine-tuned from Qwen3.8-27B.",
-      "change": "模型面向仪表盘、查询和故障调查任务，提供 BF16 与 FP8 权重并支持 Grafana MCP。",
-      "changeEn": "The model targets dashboards, queries and incident investigation, with BF16 and FP8 weights and Grafana MCP support.",
-      "why": "团队可在自己的基础设施评估遥测分析，同时需验证输出与访问权限。",
-      "whyEn": "Teams can evaluate telemetry analysis on their own infrastructure while validating outputs and access permissions.",
-      "watch": "观察非合成遥测上的准确度、部署资源和查询安全性。",
-      "watchEn": "Watch accuracy on real telemetry, deployment resources and query safety.",
-      "verification": "官方一手",
-      "source": "Grafana",
-      "sources": [
-        "Grafana"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Grafana",
-          "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "开源",
-      "region": "全球",
-      "impact": "关注",
-      "score": 84,
-      "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
-      "tags": [
-        "Grafana",
-        "Qwen",
-        "可观测性"
-      ],
-      "rank": 39
+      "rank": 34
     },
     {
       "id": 3906363933,
@@ -1609,7 +1421,7 @@
         "Kimi",
         "昇腾"
       ],
-      "rank": 40
+      "rank": 35
     },
     {
       "id": 3906363944,
@@ -1647,7 +1459,52 @@
         "阿里云",
         "定价"
       ],
-      "rank": 41
+      "rank": 36
+    },
+    {
+      "id": 3906363992,
+      "title": "Perplexity 推出跨设备编程智能体",
+      "titleEn": "Perplexity launches a cross-device coding agent",
+      "summary": "Perplexity 发布面向 Pro 和 Max 用户的编程智能体，可通过 Mac 应用及 macOS、Linux 命令行使用。",
+      "summaryEn": "Perplexity launched a coding agent for Pro and Max users through its Mac app and macOS and Linux CLI.",
+      "change": "用户可在同一任务中切换模型，并将工作分配给本地设备或远程 Linux 服务器。",
+      "changeEn": "Users can switch models within a task and assign work to local devices or remote Linux servers.",
+      "why": "跨模型与跨设备执行有望减少切换工具时的上下文迁移，但团队仍需评估凭据与权限管理。",
+      "whyEn": "Cross-model and cross-device execution may reduce context switching, but teams must assess credential and permission controls.",
+      "watch": "验证远程任务断线恢复、模型切换后的上下文保留和套餐用量限制。",
+      "watchEn": "Test remote-task recovery, context retention across models and plan usage limits.",
+      "category": "AI Coding",
+      "score": 84,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "sourceLinks": [
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
+          "tier": 1
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/",
+          "tier": 2
+        }
+      ],
+      "tags": [
+        "Perplexity",
+        "Agent",
+        "Coding"
+      ],
+      "firstSeenAt": "2026-12-18T23:52:41Z",
+      "region": "全球",
+      "impact": "关注",
+      "verification": "官方一手",
+      "source": "Perplexity",
+      "sources": [
+        "Perplexity",
+        "TestingCatalog"
+      ],
+      "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
+      "publishedPrecision": "date",
+      "rank": 37
     },
     {
       "id": 3906363977,
@@ -1685,7 +1542,7 @@
         "GitHub",
         "Xcode"
       ],
-      "rank": 42
+      "rank": 38
     },
     {
       "id": 3906363980,
@@ -1723,7 +1580,7 @@
         "LangChain",
         "评测"
       ],
-      "rank": 43
+      "rank": 39
     },
     {
       "id": 3906363963,
@@ -1761,46 +1618,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 44
-    },
-    {
-      "id": 3906363917,
-      "title": "Grafana 推出 Gavel-1 智能体结果评估模型",
-      "titleEn": "Grafana introduces Gavel-1 agent evaluation models",
-      "summary": "Grafana Labs 12月10日推出 Gavel-1 决策模型系列，用于判断智能体是否完成用户要求。",
-      "summaryEn": "On December 10 Grafana Labs introduced Gavel-1 decision models for judging whether agents completed user requests.",
-      "change": "Flash 和 Nano 版本开放权重，较大 Gavel-1 在 Grafana Cloud 中提供私有预览。",
-      "changeEn": "Flash and Nano weights are open, while the larger Gavel-1 is in private preview on Grafana Cloud.",
-      "why": "自动评估可辅助筛查任务轨迹，但不能代替针对业务后果的人工抽查。",
-      "whyEn": "Automated evaluation can help screen agent traces but does not replace human checks for consequential outcomes.",
-      "watch": "观察不同任务的误判率、评估成本和训练数据适配性。",
-      "watchEn": "Watch error rates across tasks, evaluation cost and suitability of training data.",
-      "verification": "官方一手",
-      "source": "Grafana",
-      "sources": [
-        "Grafana"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Grafana",
-          "url": "https://grafana.com/blog/introducing-gavel-1/?pg=blog",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "研究",
-      "region": "全球",
-      "impact": "关注",
-      "score": 83,
-      "url": "https://grafana.com/blog/introducing-gavel-1/?pg=blog",
-      "tags": [
-        "Grafana",
-        "Agent",
-        "评测"
-      ],
-      "rank": 45
+      "rank": 40
     },
     {
       "id": 3906363926,
@@ -1838,7 +1656,7 @@
         "Cloudflare",
         "API"
       ],
-      "rank": 46
+      "rank": 41
     },
     {
       "id": 3906363934,
@@ -1882,7 +1700,7 @@
         "BAAI",
         "多模态"
       ],
-      "rank": 47
+      "rank": 42
     },
     {
       "id": 3906363945,
@@ -1920,7 +1738,52 @@
         "n8n",
         "Agent"
       ],
-      "rank": 48
+      "rank": 43
+    },
+    {
+      "id": 3906363993,
+      "title": "MCP 参考服务器发布安全修复版本",
+      "titleEn": "MCP reference servers publish security fixes",
+      "summary": "MCP 参考服务器 v2.9.0 更新了文件系统和 Git 服务，修复长文本处理及远程配置相关问题。",
+      "summaryEn": "MCP reference servers v2.9.0 updated the filesystem and Git servers to address long-file processing and remote configuration issues.",
+      "change": "文件系统服务器修复长行造成的 CPU 占用，Git 服务器修复部分远程配置可能向模型暴露命令行的问题。",
+      "changeEn": "The filesystem server fixes excessive CPU use on long lines, while the Git server prevents some remote commands from being exposed to a model.",
+      "why": "使用这些参考服务器的团队可检查受影响版本并安排升级，以降低服务中断和凭据泄露风险。",
+      "whyEn": "Teams using these reference servers can review affected versions and upgrade to reduce disruption and credential exposure risks.",
+      "watch": "核对 npm 与 PyPI 的实际安装版本，并验证升级后的现有工作流。",
+      "watchEn": "Check installed npm and PyPI versions and verify existing workflows after upgrading.",
+      "category": "安全",
+      "score": 83,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceLinks": [
+        {
+          "name": "Model Context Protocol",
+          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+          "tier": 1
+        },
+        {
+          "name": "PyPI",
+          "url": "https://pypi.org/project/mcp-server-git/2026.12.18/",
+          "tier": 1
+        }
+      ],
+      "tags": [
+        "MCP",
+        "安全",
+        "开发工具"
+      ],
+      "firstSeenAt": "2026-12-18T23:52:41Z",
+      "region": "全球",
+      "impact": "关注",
+      "verification": "官方一手",
+      "source": "Model Context Protocol",
+      "sources": [
+        "Model Context Protocol",
+        "PyPI"
+      ],
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
+      "publishedPrecision": "date",
+      "rank": 44
     },
     {
       "id": 3906363988,
@@ -1958,7 +1821,7 @@
         "美光",
         "HBM"
       ],
-      "rank": 49
+      "rank": 45
     },
     {
       "id": 3906363989,
@@ -1996,7 +1859,7 @@
         "Google",
         "Agent"
       ],
-      "rank": 50
+      "rank": 46
     },
     {
       "id": 3906363978,
@@ -2034,7 +1897,7 @@
         "GitHub",
         "MCP"
       ],
-      "rank": 51
+      "rank": 47
     },
     {
       "id": 3906363958,
@@ -2072,85 +1935,7 @@
         "Anthropic",
         "API"
       ],
-      "rank": 52
-    },
-    {
-      "id": 3906363921,
-      "title": "火山引擎推出知识视频 Agent API",
-      "titleEn": "Volcengine introduces a knowledge-video agent API",
-      "summary": "数智化发展研究中心报道，火山引擎12月10日推出可通过 API 接入的知识视频 Agent。",
-      "summaryEn": "DTinsight reported that Volcengine introduced a knowledge-video agent accessible through an API on December 10.",
-      "change": "该服务结合代码生成视频与智能体编排，可嵌入课程或培训等工作流。",
-      "changeEn": "The service combines code-generated video with agent orchestration for integration into workflows such as training.",
-      "why": "企业可测试程序化制作讲解视频，但内容准确性、成本和版权边界仍需核验。",
-      "whyEn": "Organizations can test programmatic instructional videos while checking factual accuracy, cost and rights.",
-      "watch": "观察 API 文档、费用计算方式以及复杂图解生成质量。",
-      "watchEn": "Watch API documentation, pricing mechanics and the quality of complex explanatory visuals.",
-      "verification": "单一来源",
-      "source": "DTinsight",
-      "sources": [
-        "DTinsight"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DTinsight",
-          "url": "https://www.dtinsight.com.cn/sys-nd/4480.html",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 82,
-      "url": "https://www.dtinsight.com.cn/sys-nd/4480.html",
-      "tags": [
-        "火山引擎",
-        "Agent",
-        "视频"
-      ],
-      "rank": 53
-    },
-    {
-      "id": 3906363920,
-      "title": "MiniMax Code 发布智能体执行框架研究",
-      "titleEn": "MiniMax Code publishes agent harness research",
-      "summary": "数智化发展研究中心12月9日报道，MiniMax 发布 MiniMax Code 技术报告并开放核心代码。",
-      "summaryEn": "DTinsight reported on December 9 that MiniMax published research on its MiniMax Code agent harness and released core code.",
-      "change": "报告讨论按需加载工具说明、压缩历史和合并多步操作；成本比较来自厂商自测。",
-      "changeEn": "The report discusses on-demand tool descriptions, history compression and combined operations; cost comparisons are vendor-reported.",
-      "why": "开发者可评估执行框架对上下文与调用成本的影响，但跨框架结果需要独立复现。",
-      "whyEn": "Developers can assess how harness design affects context and calls, while independently reproducing cross-framework results.",
-      "watch": "观察不同模型、任务集和配置下的复现结果。",
-      "watchEn": "Watch replication across different models, task sets and configurations.",
-      "verification": "单一来源",
-      "source": "DTinsight",
-      "sources": [
-        "DTinsight"
-      ],
-      "sourceLinks": [
-        {
-          "name": "DTinsight",
-          "url": "https://www.dtinsight.com.cn/sys-nd/4465.html",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "本地AI",
-      "region": "中国",
-      "impact": "关注",
-      "score": 82,
-      "url": "https://www.dtinsight.com.cn/sys-nd/4465.html",
-      "tags": [
-        "MiniMax",
-        "Agent",
-        "AI Coding"
-      ],
-      "rank": 54
+      "rank": 48
     },
     {
       "id": 3906363927,
@@ -2188,7 +1973,7 @@
         "Thinking Machines",
         "模型"
       ],
-      "rank": 55
+      "rank": 49
     },
     {
       "id": 3906363936,
@@ -2226,7 +2011,7 @@
         "Proton",
         "开发工具"
       ],
-      "rank": 56
+      "rank": 50
     },
     {
       "id": 3906363970,
@@ -2264,46 +2049,7 @@
         "Qwen",
         "编程"
       ],
-      "rank": 57
-    },
-    {
-      "id": 3906363922,
-      "title": "DeepMind 公布 AlphaFold Kinome 激酶预测研究",
-      "titleEn": "DeepMind presents AlphaFold Kinome kinase prediction research",
-      "summary": "Google DeepMind 12月10日介绍 AlphaFold Kinome，用于预测激酶与蛋白质位点之间可能的关系。",
-      "summaryEn": "On December 10 Google DeepMind introduced AlphaFold Kinome to predict possible kinase relationships with protein sites.",
-      "change": "研究提供按候选激酶排序及置信度提示，供研究者选择后续实验。",
-      "changeEn": "The research provides candidate kinase rankings and confidence indicators to guide subsequent experiments.",
-      "why": "模型可以帮助筛选实验候选，但预测关系仍需实验验证。",
-      "whyEn": "The model can help prioritize experimental candidates, but predicted relationships still require laboratory validation.",
-      "watch": "观察独立实验验证、不同物种覆盖及低置信度预测表现。",
-      "watchEn": "Watch independent laboratory validation, species coverage and low-confidence predictions.",
-      "verification": "官方一手",
-      "source": "Google DeepMind",
-      "sources": [
-        "Google DeepMind"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "研究",
-      "region": "全球",
-      "impact": "关注",
-      "score": 81,
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "tags": [
-        "DeepMind",
-        "科研",
-        "蛋白质"
-      ],
-      "rank": 58
+      "rank": 51
     },
     {
       "id": 3906363946,
@@ -2341,7 +2087,7 @@
         "UiPath",
         "安全"
       ],
-      "rank": 59
+      "rank": 52
     },
     {
       "id": 3906363949,
@@ -2379,7 +2125,7 @@
         "Anthropic",
         "安全"
       ],
-      "rank": 60
+      "rank": 53
     },
     {
       "id": 3906363984,
@@ -2417,7 +2163,7 @@
         "可灵",
         "视频"
       ],
-      "rank": 61
+      "rank": 54
     },
     {
       "id": 3906363964,
@@ -2455,7 +2201,7 @@
         "Meta",
         "印度"
       ],
-      "rank": 62
+      "rank": 55
     },
     {
       "id": 3906363955,
@@ -2493,46 +2239,7 @@
         "Anthropic",
         "移动端"
       ],
-      "rank": 63
-    },
-    {
-      "id": 3906363923,
-      "title": "Hermes Agent 1.0.1 汇总稳定版更新",
-      "titleEn": "Hermes Agent 1.0.1 consolidates stable updates",
-      "summary": "Nous Research 的 Hermes Agent 1.0.1 发布说明列出 CLI、容器和云端稳定版的更新。",
-      "summaryEn": "Nous Research's Hermes Agent 1.0.1 release notes describe updates for stable CLI, container and cloud distributions.",
-      "change": "版本汇总自1.0.0以来的改动，说明中提到 MCP 管理、更新通道和插件安装授权审查。",
-      "changeEn": "The release consolidates changes since 1.0.0, including MCP management, update channels and plugin consent review.",
-      "why": "自托管团队可检查新管理能力，但不同桌面安装方式的更新节奏并不相同。",
-      "whyEn": "Self-hosting teams can review the management features, noting that desktop installation methods update on different schedules.",
-      "watch": "观察完整发布说明、插件权限流程及不同平台的升级路径。",
-      "watchEn": "Watch the full release notes, plugin consent flow and upgrade paths across platforms.",
-      "verification": "官方一手",
-      "source": "Nous Research",
-      "sources": [
-        "Nous Research"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Nous Research",
-          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-11T23:51:12Z",
-      "category": "AI Coding",
-      "region": "全球",
-      "impact": "关注",
-      "score": 80,
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
-      "tags": [
-        "Hermes",
-        "Agent",
-        "开源"
-      ],
-      "rank": 64
+      "rank": 56
     },
     {
       "id": 3906363951,
@@ -2570,7 +2277,7 @@
         "MiniMax",
         "DeepSeek"
       ],
-      "rank": 65
+      "rank": 57
     },
     {
       "id": 3906363969,
@@ -2608,7 +2315,7 @@
         "Anthropic",
         "Salesforce"
       ],
-      "rank": 66
+      "rank": 58
     },
     {
       "id": 3906363937,
@@ -2646,7 +2353,7 @@
         "商汤",
         "多模态"
       ],
-      "rank": 67
+      "rank": 59
     },
     {
       "id": 3906363950,
@@ -2684,7 +2391,7 @@
         "Google Cloud",
         "安全"
       ],
-      "rank": 68
+      "rank": 60
     },
     {
       "id": 3906363990,
@@ -2722,7 +2429,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 69
+      "rank": 61
     },
     {
       "id": 3906363971,
@@ -2760,7 +2467,7 @@
         "Google",
         "SDK"
       ],
-      "rank": 70
+      "rank": 62
     },
     {
       "id": 3906363947,
@@ -2798,7 +2505,7 @@
         "Google Cloud",
         "Agent"
       ],
-      "rank": 71
+      "rank": 63
     },
     {
       "id": 3906363948,
@@ -2842,7 +2549,7 @@
         "韩国",
         "Agent"
       ],
-      "rank": 72
+      "rank": 64
     },
     {
       "id": 3906363957,
@@ -2880,7 +2587,7 @@
         "Crusoe",
         "推理"
       ],
-      "rank": 73
+      "rank": 65
     },
     {
       "id": 3906363939,
@@ -2918,7 +2625,7 @@
         "Microsoft",
         "Agent"
       ],
-      "rank": 74
+      "rank": 66
     },
     {
       "id": 3906363930,
@@ -2962,7 +2669,7 @@
         "上海人工智能实验室",
         "开源模型"
       ],
-      "rank": 75
+      "rank": 67
     },
     {
       "id": 3906363938,
@@ -3006,7 +2713,7 @@
         "音乐",
         "模型"
       ],
-      "rank": 76
+      "rank": 68
     },
     {
       "id": 3906363929,
@@ -3050,7 +2757,7 @@
         "Qwen",
         "多模态"
       ],
-      "rank": 77
+      "rank": 69
     },
     {
       "id": 3906363928,
@@ -3088,7 +2795,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 78
+      "rank": 70
     }
   ]
 }
