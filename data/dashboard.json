@@ -1,33 +1,32 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T23:52:41Z",
-  "contentUpdatedAt": "2026-12-18T23:52:41Z",
+  "generatedAt": "2026-12-19T23:44:06Z",
+  "contentUpdatedAt": "2026-12-19T23:44:06Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-18T23:52:41Z"
+    "lastSuccessfulAt": "2026-12-19T23:44:06Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 5,
-    "events": 70,
-    "chinaRatio": 30,
+    "rawSignals": 3,
+    "events": 72,
+    "chinaRatio": 29,
     "highImpact": 4
   },
   "sourceHealth": {
-    "attempted": 10,
-    "healthy": 8,
-    "officialHealthy": 7,
+    "attempted": 4,
+    "healthy": 3,
+    "officialHealthy": 2,
     "failed": [
-      "https://www.youtube.com/watch?v=fzC8oLRmit4 — 页面访问失败",
-      "https://www.aliyun.com/notice/118997 — 页面未返回公告正文，无法核验"
+      "https://www.ninezenith.com/insights/daily-ai-20261219.html — 无法访问"
     ]
   },
   "brief": {
-    "title": "实时视频、编程智能体与安全更新",
+    "title": "模型安全与推理工程更新",
     "bullets": [
-      "OpenAI 为 GPT-Live-1.2 增加实时视频输入。",
-      "Perplexity 推出支持跨设备任务的编程智能体。",
-      "MCP 参考服务器发布文件系统与 Git 服务安全修复。"
+      "Anthropic 公布下一代 Claude 的研究限制计划。",
+      "OpenAI 介绍与 Etched 合作的推理内核实验。",
+      "相关安全措施和性能结果仍需实际应用与独立检验。"
     ]
   },
   "items": [
@@ -917,6 +916,50 @@
       "rank": 22
     },
     {
+      "id": 3906363994,
+      "title": "Anthropic 宣布扩大 Claude 对 AI 研究的限制",
+      "titleEn": "Anthropic expands safeguards on AI research",
+      "summary": "Anthropic 于12月18日表示，下一代 Opus 将限制大语言模型预训练研究，并对公开模型的相关能力增长采取训练措施。",
+      "summaryEn": "On December 18, Anthropic said its next Opus model will restrict LLM pretraining research and described training measures for public models.",
+      "change": "公司表示受限请求在其应用中将回退至较早模型，API 开发者可以选择启用回退。",
+      "changeEn": "The company says blocked requests will fall back to an earlier model in its apps, with API developers able to opt in.",
+      "why": "研究团队需要评估模型选择和研究工作流可能受到的限制；公司也承认可能出现误拦截。",
+      "whyEn": "Research teams may need to reassess model choices and workflows; the company acknowledges possible false positives.",
+      "watch": "观察下一代模型发布时的具体限制、误拦截率与 API 回退实现。",
+      "watchEn": "Check the scope of restrictions, false positives and API fallback when the next model launches.",
+      "category": "安全",
+      "score": 87,
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "tier": 1
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
+          "tier": 2
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "模型安全"
+      ],
+      "firstSeenAt": "2026-12-19T23:44:06Z",
+      "region": "全球",
+      "impact": "关注",
+      "verification": "官方一手",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic",
+        "Reuters"
+      ],
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedPrecision": "date",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "rank": 23
+    },
+    {
       "id": 3906363960,
       "title": "Google 发布多模态 Gemini Decision 2",
       "titleEn": "Google launches multimodal Gemini Decision 2",
@@ -952,7 +995,7 @@
         "Google",
         "决策模型"
       ],
-      "rank": 23
+      "rank": 24
     },
     {
       "id": 3906363953,
@@ -990,7 +1033,7 @@
         "Sakana AI",
         "Agent"
       ],
-      "rank": 24
+      "rank": 25
     },
     {
       "id": 3906363925,
@@ -1034,7 +1077,7 @@
         "Cloudflare",
         "推理"
       ],
-      "rank": 25
+      "rank": 26
     },
     {
       "id": 3906363986,
@@ -1072,7 +1115,7 @@
         "Anthropic",
         "研究"
       ],
-      "rank": 26
+      "rank": 27
     },
     {
       "id": 3906363987,
@@ -1110,7 +1153,7 @@
         "华为",
         "芯片"
       ],
-      "rank": 27
+      "rank": 28
     },
     {
       "id": 3906363976,
@@ -1148,7 +1191,7 @@
         "Cohere",
         "企业"
       ],
-      "rank": 28
+      "rank": 29
     },
     {
       "id": 3906363982,
@@ -1186,7 +1229,7 @@
         "腾讯",
         "图像"
       ],
-      "rank": 29
+      "rank": 30
     },
     {
       "id": 3906363966,
@@ -1224,7 +1267,7 @@
         "字节",
         "视频"
       ],
-      "rank": 30
+      "rank": 31
     },
     {
       "id": 3906363968,
@@ -1268,7 +1311,7 @@
         "AWS",
         "芯片"
       ],
-      "rank": 31
+      "rank": 32
     },
     {
       "id": 3906363935,
@@ -1307,7 +1350,7 @@
         "API",
         "价格"
       ],
-      "rank": 32
+      "rank": 33
     },
     {
       "id": 3906363979,
@@ -1345,7 +1388,7 @@
         "Meta",
         "多模态"
       ],
-      "rank": 33
+      "rank": 34
     },
     {
       "id": 3906363954,
@@ -1383,7 +1426,7 @@
         "MiniMax",
         "沙箱"
       ],
-      "rank": 34
+      "rank": 35
     },
     {
       "id": 3906363933,
@@ -1421,7 +1464,7 @@
         "Kimi",
         "昇腾"
       ],
-      "rank": 35
+      "rank": 36
     },
     {
       "id": 3906363944,
@@ -1459,7 +1502,7 @@
         "阿里云",
         "定价"
       ],
-      "rank": 36
+      "rank": 37
     },
     {
       "id": 3906363992,
@@ -1504,7 +1547,46 @@
       ],
       "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
       "publishedPrecision": "date",
-      "rank": 37
+      "rank": 38
+    },
+    {
+      "id": 3906363995,
+      "title": "OpenAI 展示与 Etched 合作的推理内核优化",
+      "titleEn": "OpenAI reports inference kernel work with Etched",
+      "summary": "OpenAI 于12月18日介绍与芯片公司 Etched 的合作，称其模型在该公司硬件上编写并优化了推理内核。",
+      "summaryEn": "On December 18, OpenAI described work with chip company Etched using its models to write and optimize inference kernels.",
+      "change": "OpenAI 称一次 Kimi K3 内核实验在28小时内达到估算性能上限的97%；该结果为公司提供的实验数据。",
+      "changeEn": "OpenAI says one Kimi K3 kernel reached 97% of its estimated performance ceiling in 28 hours; this is a company-reported result.",
+      "why": "如果结果能够复现，模型辅助内核开发可能缩短新硬件的软件适配时间。",
+      "whyEn": "If reproduced, model-assisted kernel development could shorten software adaptation for new hardware.",
+      "watch": "等待独立复现，并比较实际工作负载成本、正确性与硬件可用性。",
+      "watchEn": "Look for independent replication and compare workload cost, correctness and hardware availability.",
+      "category": "算力",
+      "score": 84,
+      "sourceLinks": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/faster-inference-with-etched/",
+          "tier": 1
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "推理",
+        "芯片"
+      ],
+      "firstSeenAt": "2026-12-19T23:44:06Z",
+      "region": "全球",
+      "impact": "关注",
+      "verification": "官方一手",
+      "source": "OpenAI",
+      "sources": [
+        "OpenAI"
+      ],
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "publishedPrecision": "date",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "rank": 39
     },
     {
       "id": 3906363977,
@@ -1542,7 +1624,7 @@
         "GitHub",
         "Xcode"
       ],
-      "rank": 38
+      "rank": 40
     },
     {
       "id": 3906363980,
@@ -1580,7 +1662,7 @@
         "LangChain",
         "评测"
       ],
-      "rank": 39
+      "rank": 41
     },
     {
       "id": 3906363963,
@@ -1618,7 +1700,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 40
+      "rank": 42
     },
     {
       "id": 3906363926,
@@ -1656,7 +1738,7 @@
         "Cloudflare",
         "API"
       ],
-      "rank": 41
+      "rank": 43
     },
     {
       "id": 3906363934,
@@ -1700,7 +1782,7 @@
         "BAAI",
         "多模态"
       ],
-      "rank": 42
+      "rank": 44
     },
     {
       "id": 3906363945,
@@ -1738,7 +1820,7 @@
         "n8n",
         "Agent"
       ],
-      "rank": 43
+      "rank": 45
     },
     {
       "id": 3906363993,
@@ -1783,7 +1865,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
       "publishedPrecision": "date",
-      "rank": 44
+      "rank": 46
     },
     {
       "id": 3906363988,
@@ -1821,7 +1903,7 @@
         "美光",
         "HBM"
       ],
-      "rank": 45
+      "rank": 47
     },
     {
       "id": 3906363989,
@@ -1859,7 +1941,7 @@
         "Google",
         "Agent"
       ],
-      "rank": 46
+      "rank": 48
     },
     {
       "id": 3906363978,
@@ -1897,7 +1979,7 @@
         "GitHub",
         "MCP"
       ],
-      "rank": 47
+      "rank": 49
     },
     {
       "id": 3906363958,
@@ -1935,7 +2017,7 @@
         "Anthropic",
         "API"
       ],
-      "rank": 48
+      "rank": 50
     },
     {
       "id": 3906363927,
@@ -1973,7 +2055,7 @@
         "Thinking Machines",
         "模型"
       ],
-      "rank": 49
+      "rank": 51
     },
     {
       "id": 3906363936,
@@ -2011,7 +2093,7 @@
         "Proton",
         "开发工具"
       ],
-      "rank": 50
+      "rank": 52
     },
     {
       "id": 3906363970,
@@ -2049,7 +2131,7 @@
         "Qwen",
         "编程"
       ],
-      "rank": 51
+      "rank": 53
     },
     {
       "id": 3906363946,
@@ -2087,7 +2169,7 @@
         "UiPath",
         "安全"
       ],
-      "rank": 52
+      "rank": 54
     },
     {
       "id": 3906363949,
@@ -2125,7 +2207,7 @@
         "Anthropic",
         "安全"
       ],
-      "rank": 53
+      "rank": 55
     },
     {
       "id": 3906363984,
@@ -2163,7 +2245,7 @@
         "可灵",
         "视频"
       ],
-      "rank": 54
+      "rank": 56
     },
     {
       "id": 3906363964,
@@ -2201,7 +2283,7 @@
         "Meta",
         "印度"
       ],
-      "rank": 55
+      "rank": 57
     },
     {
       "id": 3906363955,
@@ -2239,7 +2321,7 @@
         "Anthropic",
         "移动端"
       ],
-      "rank": 56
+      "rank": 58
     },
     {
       "id": 3906363951,
@@ -2277,7 +2359,7 @@
         "MiniMax",
         "DeepSeek"
       ],
-      "rank": 57
+      "rank": 59
     },
     {
       "id": 3906363969,
@@ -2315,7 +2397,7 @@
         "Anthropic",
         "Salesforce"
       ],
-      "rank": 58
+      "rank": 60
     },
     {
       "id": 3906363937,
@@ -2353,7 +2435,7 @@
         "商汤",
         "多模态"
       ],
-      "rank": 59
+      "rank": 61
     },
     {
       "id": 3906363950,
@@ -2391,7 +2473,7 @@
         "Google Cloud",
         "安全"
       ],
-      "rank": 60
+      "rank": 62
     },
     {
       "id": 3906363990,
@@ -2429,7 +2511,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 61
+      "rank": 63
     },
     {
       "id": 3906363971,
@@ -2467,7 +2549,7 @@
         "Google",
         "SDK"
       ],
-      "rank": 62
+      "rank": 64
     },
     {
       "id": 3906363947,
@@ -2505,7 +2587,7 @@
         "Google Cloud",
         "Agent"
       ],
-      "rank": 63
+      "rank": 65
     },
     {
       "id": 3906363948,
@@ -2549,7 +2631,7 @@
         "韩国",
         "Agent"
       ],
-      "rank": 64
+      "rank": 66
     },
     {
       "id": 3906363957,
@@ -2587,7 +2669,7 @@
         "Crusoe",
         "推理"
       ],
-      "rank": 65
+      "rank": 67
     },
     {
       "id": 3906363939,
@@ -2625,7 +2707,7 @@
         "Microsoft",
         "Agent"
       ],
-      "rank": 66
+      "rank": 68
     },
     {
       "id": 3906363930,
@@ -2669,7 +2751,7 @@
         "上海人工智能实验室",
         "开源模型"
       ],
-      "rank": 67
+      "rank": 69
     },
     {
       "id": 3906363938,
@@ -2713,7 +2795,7 @@
         "音乐",
         "模型"
       ],
-      "rank": 68
+      "rank": 70
     },
     {
       "id": 3906363929,
@@ -2757,7 +2839,7 @@
         "Qwen",
         "多模态"
       ],
-      "rank": 69
+      "rank": 71
     },
     {
       "id": 3906363928,
@@ -2795,7 +2877,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 70
+      "rank": 72
     }
   ]
 }
