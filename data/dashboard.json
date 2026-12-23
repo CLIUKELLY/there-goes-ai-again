@@ -1,33 +1,114 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T23:50:31Z",
-  "contentUpdatedAt": "2026-12-22T23:50:31Z",
+  "generatedAt": "2026-12-23T08:43:37.195Z",
+  "contentUpdatedAt": "2026-12-23T08:43:37.195Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-22T23:50:31Z"
+    "lastSuccessfulAt": "2026-12-23T08:43:37.195Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 4,
-    "events": 47,
-    "chinaRatio": 26,
+    "rawSignals": 8,
+    "events": 49,
+    "chinaRatio": 24,
     "highImpact": 0
   },
   "sourceHealth": {
-    "attempted": 4,
-    "healthy": 4,
-    "officialHealthy": 1,
-    "failed": []
+    "attempted": 11,
+    "healthy": 9,
+    "officialHealthy": 5,
+    "failed": [
+      "Financial Times：订阅限制",
+      "Associated Press：页面访问失败"
+    ]
   },
   "brief": {
-    "title": "本地模型与智能体开发更新",
+    "title": "AI 能力与采用差距补报",
     "bullets": [
-      "月之暗面发布 Kimi K3.2 Flash 并计划开放 API。",
-      "路透报道 Intel 获中国客户 AI 芯片购买意向。",
-      "OpenAI Agents Python SDK 新增可选 A2A 执行器。"
+      "补录 Elad Gil 关于 AI 理解与部署差距的文章。",
+      "补充 GPT-Ada 在受控 AI 研发评测中的结果及访问限制。",
+      "日本拟监管海外使用数据中心先进算力，规则仍待修订。"
     ]
   },
   "items": [
+    {
+      "id": 3906364006,
+      "title": "Elad Gil：AI 理解与部署差距正在扩大",
+      "titleEn": "Elad Gil outlines AI understanding and deployment gaps",
+      "summary": "投资人 Elad Gil 于12月17日发表《AI 10X in 2027》，提出 AI 能力发展与社会理解、实际部署之间存在差距，并以 99% 和 1% 描述不同采用者。",
+      "summaryEn": "In his December 17 essay AI 10X in 2027, investor Elad Gil describes gaps between AI capabilities, public understanding and deployment, using 99% and 1% as illustrative groups.",
+      "change": "文章将理解差距与部署差距区分，并预测积极重构工作流程的组织可能更快受益；百分比是作者框架，不是调查结果。",
+      "changeEn": "The essay distinguishes understanding from deployment and predicts faster gains for organizations that redesign workflows; the percentages are illustrative rather than survey findings.",
+      "why": "这一框架有助于团队检查是否仅增加聊天工具，还是重新设计任务、权限和评价方式；预测仍需验证。",
+      "whyEn": "The framework prompts teams to examine whether they merely add chat tools or redesign tasks, permissions and evaluation; its predictions remain unverified.",
+      "watch": "观察企业实际部署率、工作流程变化和生产率研究是否支持作者判断。",
+      "watchEn": "Track enterprise adoption, workflow changes and productivity research against the author's predictions.",
+      "verification": "官方一手",
+      "source": "Elad Blog",
+      "sources": [
+        "Elad Blog"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Elad Blog",
+          "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-23T08:43:37.195Z",
+      "category": "研究",
+      "region": "全球",
+      "impact": "关注",
+      "score": 86,
+      "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+      "tags": [
+        "AI采用",
+        "Agent",
+        "观点"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 3906364007,
+      "title": "日本拟监管海外用户访问本国数据中心算力",
+      "titleEn": "Japan plans controls on overseas data center computing access",
+      "summary": "路透社12月22日报道，日本计划监管海外用户获取日本数据中心先进算力，以防相关能力被用于军事目的。",
+      "summaryEn": "Reuters reported on December 22 that Japan plans to regulate overseas access to advanced computing at domestic data centers to prevent military use.",
+      "change": "报道引述日本经产省官员称，政府计划明年修改外汇及外贸法；拟议措施并非全面禁令，也不针对特定国家。",
+      "changeEn": "A trade ministry official told Reuters the government plans legal amendments next year; the proposed rules are neither a blanket ban nor targeted at specific countries.",
+      "why": "跨境云服务商和 AI 研发团队需要评估未来的算力访问及合规安排，具体影响取决于正式规则。",
+      "whyEn": "Cloud providers and AI teams may need to assess cross-border compute access and compliance once the final rules are published.",
+      "watch": "跟踪修法文本、适用算力门槛、实施时间和海外客户审批要求。",
+      "watchEn": "Watch the legislation, compute thresholds, effective date and approval requirements for overseas customers.",
+      "verification": "单一来源",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-23T08:43:37.195Z",
+      "category": "算力",
+      "region": "全球",
+      "impact": "关注",
+      "score": 84,
+      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
+      "tags": [
+        "日本",
+        "数据中心",
+        "算力"
+      ],
+      "rank": 2
+    },
     {
       "id": 3906363999,
       "title": "Anthropic 推出 Claude Opus 与 Sonnet 5.6",
@@ -64,7 +145,7 @@
       ],
       "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 1
+      "rank": 3
     },
     {
       "id": 3906363973,
@@ -102,20 +183,20 @@
         "Mistral",
         "开放权重"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "id": 3906364000,
-      "title": "OpenAI 推出限定伙伴参与的 Voyager 计划",
-      "titleEn": "OpenAI offers select partners Voyager model access",
-      "summary": "路透社12月21日报道，OpenAI 推出 Voyager 计划，向部分企业和研究机构提供先进模型访问，首个模型为 GPT-Ada。",
-      "summaryEn": "Reuters reported on December 21 that OpenAI launched Voyager for selected companies and researchers, with GPT-Ada as its first model.",
-      "change": "该计划面向有限伙伴；路透称有些合作由伙伴直接使用模型，有些由 OpenAI 代为运行实验。",
-      "changeEn": "Access is limited: Reuters says some partners use models directly while OpenAI runs experiments for others.",
-      "why": "受限伙伴模式可能影响企业获取前沿能力的方式，实际价格和准入条件仍需确认。",
-      "whyEn": "Restricted partnerships may change how organizations access frontier capabilities; pricing and eligibility remain unclear.",
-      "watch": "核对申请条件、合同条款及独立验证的实际应用结果。",
-      "watchEn": "Check eligibility, contract terms and independently verified results from partner applications.",
+      "title": "OpenAI 向限定伙伴开放 GPT-Ada，展示 AI 研发与工程能力",
+      "titleEn": "OpenAI offers GPT-Ada to selected Voyager partners",
+      "summary": "OpenAI 于12月21日推出 Voyager，首个模型 GPT-Ada 面向部分企业和研究机构开放；OpenAI 展示了芯片设计与 GPU 内核优化等应用。",
+      "summaryEn": "On December 21, OpenAI introduced Voyager, offering GPT-Ada to selected companies and research organizations and presenting chip design and GPU kernel optimization examples.",
+      "change": "OpenAI 称 GPT-Ada 可协调多个智能体优化推理内核；Vals 的受控 RSI 评测给出 38.31%，衡量多项 AI 研发任务。",
+      "changeEn": "OpenAI says GPT-Ada can coordinate agents to optimize inference kernels; Vals reports a 38.31% score on its controlled AI research benchmark.",
+      "why": "受限访问和 AI 辅助研发能力影响企业试用与算力效率；基准分数不等于实现自主递归自我改进。",
+      "whyEn": "Limited access and AI-assisted research affect enterprise experimentation and compute efficiency; the benchmark does not establish autonomous recursive self-improvement.",
+      "watch": "核对合作准入、成本、独立复现实验与 AI 研发安全边界。",
+      "watchEn": "Watch partner eligibility, pricing, independent replication and safeguards for AI research.",
       "category": "产品",
       "region": "全球",
       "score": 91,
@@ -126,21 +207,34 @@
           "name": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
           "tier": 2
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/voyager/",
+          "tier": 1
+        },
+        {
+          "name": "Vals AI",
+          "url": "https://www.vals-ai.com/models/openai_gpt-ada",
+          "tier": 1
         }
       ],
-      "verification": "单一来源",
+      "verification": "多源核验",
       "tags": [
         "OpenAI",
-        "企业"
+        "GPT-Ada",
+        "RSI"
       ],
       "firstSeenAt": "2026-12-21T23:42:59Z",
       "impact": "关注",
       "sources": [
-        "Reuters"
+        "Reuters",
+        "OpenAI",
+        "Vals AI"
       ],
       "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 3
+      "rank": 5
     },
     {
       "id": 3906364003,
@@ -178,7 +272,7 @@
       ],
       "url": "https://m.ithome.com/html/1045486.htm",
       "publishedPrecision": "date",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": 3906363985,
@@ -216,7 +310,7 @@
         "Google",
         "API"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "id": 3906363975,
@@ -260,7 +354,7 @@
         "Replit",
         "Cline"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "id": 3906363961,
@@ -304,7 +398,7 @@
         "字节",
         "世界模型"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "id": 3906363974,
@@ -342,7 +436,7 @@
         "Google",
         "安全"
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "id": 3906363962,
@@ -380,7 +474,7 @@
         "GitHub",
         "Agent"
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "id": 3906363991,
@@ -425,7 +519,7 @@
       ],
       "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
       "publishedPrecision": "date",
-      "rank": 10
+      "rank": 12
     },
     {
       "id": 3906363981,
@@ -463,7 +557,7 @@
         "Arm",
         "工业智能体"
       ],
-      "rank": 11
+      "rank": 13
     },
     {
       "id": 3906363967,
@@ -501,7 +595,7 @@
         "Kimi",
         "Copilot"
       ],
-      "rank": 12
+      "rank": 14
     },
     {
       "id": 3906363972,
@@ -539,7 +633,7 @@
         "Databricks",
         "MCP"
       ],
-      "rank": 13
+      "rank": 15
     },
     {
       "id": 3906363996,
@@ -577,7 +671,7 @@
       ],
       "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
       "publishedPrecision": "date",
-      "rank": 14
+      "rank": 16
     },
     {
       "id": 3906363983,
@@ -615,7 +709,7 @@
         "百度",
         "智能体"
       ],
-      "rank": 15
+      "rank": 17
     },
     {
       "id": 3906363959,
@@ -653,7 +747,7 @@
         "Google",
         "音乐"
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": 3906363965,
@@ -691,7 +785,7 @@
         "机器人",
         "融资"
       ],
-      "rank": 17
+      "rank": 19
     },
     {
       "id": 3906363994,
@@ -735,7 +829,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "publishedPrecision": "date",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 18
+      "rank": 20
     },
     {
       "id": 3906364004,
@@ -773,7 +867,7 @@
       ],
       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "publishedPrecision": "date",
-      "rank": 19
+      "rank": 21
     },
     {
       "id": 3906363960,
@@ -811,7 +905,7 @@
         "Google",
         "决策模型"
       ],
-      "rank": 20
+      "rank": 22
     },
     {
       "id": 3906363986,
@@ -849,7 +943,7 @@
         "Anthropic",
         "研究"
       ],
-      "rank": 21
+      "rank": 23
     },
     {
       "id": 3906363987,
@@ -887,7 +981,7 @@
         "华为",
         "芯片"
       ],
-      "rank": 22
+      "rank": 24
     },
     {
       "id": 3906363976,
@@ -925,7 +1019,7 @@
         "Cohere",
         "企业"
       ],
-      "rank": 23
+      "rank": 25
     },
     {
       "id": 3906363982,
@@ -963,7 +1057,7 @@
         "腾讯",
         "图像"
       ],
-      "rank": 24
+      "rank": 26
     },
     {
       "id": 3906363966,
@@ -1001,7 +1095,7 @@
         "字节",
         "视频"
       ],
-      "rank": 25
+      "rank": 27
     },
     {
       "id": 3906363968,
@@ -1045,7 +1139,7 @@
         "AWS",
         "芯片"
       ],
-      "rank": 26
+      "rank": 28
     },
     {
       "id": 3906363979,
@@ -1083,7 +1177,7 @@
         "Meta",
         "多模态"
       ],
-      "rank": 27
+      "rank": 29
     },
     {
       "id": 3906363992,
@@ -1128,7 +1222,7 @@
       ],
       "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
       "publishedPrecision": "date",
-      "rank": 28
+      "rank": 30
     },
     {
       "id": 3906363995,
@@ -1167,7 +1261,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched/",
       "publishedPrecision": "date",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 29
+      "rank": 31
     },
     {
       "id": 3906363997,
@@ -1206,7 +1300,7 @@
       ],
       "url": "https://k.sina.com.cn/article_1887344341_707e96d502001z3n6.html",
       "publishedPrecision": "date",
-      "rank": 30
+      "rank": 32
     },
     {
       "id": 3906364001,
@@ -1244,7 +1338,7 @@
       ],
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
       "publishedPrecision": "date",
-      "rank": 31
+      "rank": 33
     },
     {
       "id": 3906363977,
@@ -1282,7 +1376,7 @@
         "GitHub",
         "Xcode"
       ],
-      "rank": 32
+      "rank": 34
     },
     {
       "id": 3906363980,
@@ -1320,7 +1414,7 @@
         "LangChain",
         "评测"
       ],
-      "rank": 33
+      "rank": 35
     },
     {
       "id": 3906363963,
@@ -1358,7 +1452,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 34
+      "rank": 36
     },
     {
       "id": 3906363993,
@@ -1403,7 +1497,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
       "publishedPrecision": "date",
-      "rank": 35
+      "rank": 37
     },
     {
       "id": 3906363988,
@@ -1441,7 +1535,7 @@
         "美光",
         "HBM"
       ],
-      "rank": 36
+      "rank": 38
     },
     {
       "id": 3906363989,
@@ -1479,7 +1573,7 @@
         "Google",
         "Agent"
       ],
-      "rank": 37
+      "rank": 39
     },
     {
       "id": 3906363978,
@@ -1517,7 +1611,7 @@
         "GitHub",
         "MCP"
       ],
-      "rank": 38
+      "rank": 40
     },
     {
       "id": 3906364005,
@@ -1556,7 +1650,7 @@
       ],
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
       "publishedPrecision": "date",
-      "rank": 39
+      "rank": 41
     },
     {
       "id": 3906363970,
@@ -1594,7 +1688,7 @@
         "Qwen",
         "编程"
       ],
-      "rank": 40
+      "rank": 42
     },
     {
       "id": 3906363984,
@@ -1632,7 +1726,7 @@
         "可灵",
         "视频"
       ],
-      "rank": 41
+      "rank": 43
     },
     {
       "id": 3906363964,
@@ -1670,7 +1764,7 @@
         "Meta",
         "印度"
       ],
-      "rank": 42
+      "rank": 44
     },
     {
       "id": 3906363998,
@@ -1708,7 +1802,7 @@
       ],
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
       "publishedPrecision": "date",
-      "rank": 43
+      "rank": 45
     },
     {
       "id": 3906364002,
@@ -1746,7 +1840,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
       "publishedPrecision": "date",
-      "rank": 44
+      "rank": 46
     },
     {
       "id": 3906363969,
@@ -1784,7 +1878,7 @@
         "Anthropic",
         "Salesforce"
       ],
-      "rank": 45
+      "rank": 47
     },
     {
       "id": 3906363990,
@@ -1822,7 +1916,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 46
+      "rank": 48
     },
     {
       "id": 3906363971,
@@ -1860,7 +1954,7 @@
         "Google",
         "SDK"
       ],
-      "rank": 47
+      "rank": 49
     }
   ]
 }
