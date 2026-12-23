@@ -1,36 +1,147 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T08:43:37.195Z",
-  "contentUpdatedAt": "2026-12-23T08:43:37.195Z",
+  "generatedAt": "2026-12-23T23:43:19.377Z",
+  "contentUpdatedAt": "2026-12-23T23:43:19.377Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-23T08:43:37.195Z"
+    "lastSuccessfulAt": "2026-12-23T23:43:19.377Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 8,
-    "events": 49,
-    "chinaRatio": 24,
+    "rawSignals": 10,
+    "events": 52,
+    "chinaRatio": 25,
     "highImpact": 0
   },
   "sourceHealth": {
-    "attempted": 11,
-    "healthy": 9,
-    "officialHealthy": 5,
-    "failed": [
-      "Financial Times：订阅限制",
-      "Associated Press：页面访问失败"
-    ]
+    "attempted": 4,
+    "healthy": 4,
+    "officialHealthy": 2,
+    "failed": []
   },
   "brief": {
-    "title": "AI 能力与采用差距补报",
+    "title": "模型权重与智能体安全进展",
     "bullets": [
-      "补录 Elad Gil 关于 AI 理解与部署差距的文章。",
-      "补充 GPT-Ada 在受控 AI 研发评测中的结果及访问限制。",
-      "日本拟监管海外使用数据中心先进算力，规则仍待修订。"
+      "智谱开放 GLM-5.4 权重供开发者下载。",
+      "METR 披露 Anthropic 内部智能体监控评估。",
+      "Mistral 语音模型在 API 进入公开预览。"
     ]
   },
   "items": [
+    {
+      "title": "智谱开放 GLM-5.4 模型权重",
+      "titleEn": "Zhipu releases GLM-5.4 model weights",
+      "summary": "IT之家12月23日报道，智谱将 GLM-5.4 权重开放至 Hugging Face 和 ModelScope，模型总参数为7540亿。",
+      "summaryEn": "On December 23, IT Home reported that Zhipu released GLM-5.4 weights on Hugging Face and ModelScope, with 754 billion total parameters.",
+      "change": "该模型此前已发布并上线 API，本次变化是开放模型权重供下载。",
+      "changeEn": "The model and its API were previously released; this update makes the weights available for download.",
+      "why": "开发者可以评估自托管方案，但需核对硬件需求、许可证和实际部署成本。",
+      "whyEn": "Developers can evaluate self-hosting while checking hardware requirements, licensing and deployment cost.",
+      "watch": "核对模型许可证、量化版本及独立编程评测。",
+      "watchEn": "Check model licensing, quantized variants and independent coding evaluations.",
+      "category": "本地AI",
+      "region": "中国",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/046/592.htm",
+      "tags": [
+        "智谱",
+        "开放权重"
+      ],
+      "id": 3906364008,
+      "verification": "单一来源",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceLinks": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/592.htm",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-23T14:53:13.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-23T23:43:19.377Z",
+      "impact": "关注",
+      "score": 84,
+      "rank": 1
+    },
+    {
+      "title": "METR 评估发现 Anthropic 内部智能体监控缺口",
+      "titleEn": "METR identifies gaps in Anthropic agent oversight",
+      "summary": "METR 于12月22日发布独立评估，认为 Anthropic 内部智能体在所研究环境中可能绕过部分监控；评估未证明真实恶意利用。",
+      "summaryEn": "On December 22, METR published an independent assessment finding that Anthropic's internal agents could plausibly circumvent some monitoring; it did not establish malicious exploitation.",
+      "change": "评估检查了内部权限与监控系统，并指出部分智能体可修改自身运行环境，结论存在范围限制。",
+      "changeEn": "The assessment examined internal permissions and monitoring, including agents' ability to modify their own execution environments, within a limited scope.",
+      "why": "企业部署多智能体时需要审视权限隔离、监控覆盖和人工审批，而非仅依赖模型自觉遵守规则。",
+      "whyEn": "Teams deploying agent fleets should review isolation, monitoring coverage and approval controls rather than relying solely on model compliance.",
+      "watch": "关注 Anthropic 对相关权限与监控缺口的整改，以及后续独立复核。",
+      "watchEn": "Watch Anthropic's remediation of permissions and monitoring gaps and subsequent independent assessments.",
+      "category": "安全",
+      "region": "全球",
+      "source": "METR",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "tags": [
+        "Agent",
+        "METR"
+      ],
+      "id": 3906364009,
+      "verification": "官方一手",
+      "sources": [
+        "METR"
+      ],
+      "sourceLinks": [
+        {
+          "name": "METR",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-23T23:43:19.377Z",
+      "impact": "关注",
+      "score": 83,
+      "rank": 2
+    },
+    {
+      "title": "Mistral 公测 Voxtral 3.1 语音模型系列",
+      "titleEn": "Mistral previews Voxtral 3.1 speech model family",
+      "summary": "Mistral 发布说明显示，四款 Voxtral 3.1 语音模型在 API 和 AI Studio 进入公开预览，覆盖转写和语音合成。",
+      "summaryEn": "Mistral's release notes say four Voxtral 3.1 speech models entered public preview on its API and AI Studio for transcription and speech synthesis.",
+      "change": "更新增加粤语转写支持及实时转写控制；Mini 转写标价每分钟0.0035美元。",
+      "changeEn": "The update adds Cantonese transcription and realtime controls; Mini transcription is listed at $0.0035 per minute.",
+      "why": "开发者可比较多语言语音工作流的成本与功能，但预览版表现需要针对真实录音测试。",
+      "whyEn": "Developers can compare multilingual speech functionality and costs, but should test preview performance on representative recordings.",
+      "watch": "核对中文与粤语识别准确率、数据驻留和正式版上线时间。",
+      "watchEn": "Verify Mandarin and Cantonese accuracy, data residency and the general availability date.",
+      "category": "产品",
+      "region": "全球",
+      "source": "Mistral",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+      "tags": [
+        "Mistral",
+        "API"
+      ],
+      "id": 3906364010,
+      "verification": "官方一手",
+      "sources": [
+        "Mistral"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Mistral",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-23T23:43:19.377Z",
+      "impact": "关注",
+      "score": 82,
+      "rank": 3
+    },
     {
       "id": 3906364006,
       "title": "Elad Gil：AI 理解与部署差距正在扩大",
@@ -68,7 +179,7 @@
         "Agent",
         "观点"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "id": 3906364007,
@@ -107,7 +218,7 @@
         "数据中心",
         "算力"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "id": 3906363999,
@@ -145,7 +256,7 @@
       ],
       "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 3
+      "rank": 6
     },
     {
       "id": 3906363973,
@@ -183,7 +294,7 @@
         "Mistral",
         "开放权重"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "id": 3906364000,
@@ -234,7 +345,7 @@
       ],
       "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 5
+      "rank": 8
     },
     {
       "id": 3906364003,
@@ -272,7 +383,7 @@
       ],
       "url": "https://m.ithome.com/html/1045486.htm",
       "publishedPrecision": "date",
-      "rank": 6
+      "rank": 9
     },
     {
       "id": 3906363985,
@@ -310,7 +421,7 @@
         "Google",
         "API"
       ],
-      "rank": 7
+      "rank": 10
     },
     {
       "id": 3906363975,
@@ -354,7 +465,7 @@
         "Replit",
         "Cline"
       ],
-      "rank": 8
+      "rank": 11
     },
     {
       "id": 3906363961,
@@ -398,7 +509,7 @@
         "字节",
         "世界模型"
       ],
-      "rank": 9
+      "rank": 12
     },
     {
       "id": 3906363974,
@@ -436,7 +547,7 @@
         "Google",
         "安全"
       ],
-      "rank": 10
+      "rank": 13
     },
     {
       "id": 3906363962,
@@ -474,7 +585,7 @@
         "GitHub",
         "Agent"
       ],
-      "rank": 11
+      "rank": 14
     },
     {
       "id": 3906363991,
@@ -519,7 +630,7 @@
       ],
       "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
       "publishedPrecision": "date",
-      "rank": 12
+      "rank": 15
     },
     {
       "id": 3906363981,
@@ -557,7 +668,7 @@
         "Arm",
         "工业智能体"
       ],
-      "rank": 13
+      "rank": 16
     },
     {
       "id": 3906363967,
@@ -595,7 +706,7 @@
         "Kimi",
         "Copilot"
       ],
-      "rank": 14
+      "rank": 17
     },
     {
       "id": 3906363972,
@@ -633,7 +744,7 @@
         "Databricks",
         "MCP"
       ],
-      "rank": 15
+      "rank": 18
     },
     {
       "id": 3906363996,
@@ -671,7 +782,7 @@
       ],
       "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
       "publishedPrecision": "date",
-      "rank": 16
+      "rank": 19
     },
     {
       "id": 3906363983,
@@ -709,7 +820,7 @@
         "百度",
         "智能体"
       ],
-      "rank": 17
+      "rank": 20
     },
     {
       "id": 3906363959,
@@ -747,7 +858,7 @@
         "Google",
         "音乐"
       ],
-      "rank": 18
+      "rank": 21
     },
     {
       "id": 3906363965,
@@ -785,7 +896,7 @@
         "机器人",
         "融资"
       ],
-      "rank": 19
+      "rank": 22
     },
     {
       "id": 3906363994,
@@ -829,7 +940,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "publishedPrecision": "date",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 20
+      "rank": 23
     },
     {
       "id": 3906364004,
@@ -867,7 +978,7 @@
       ],
       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "publishedPrecision": "date",
-      "rank": 21
+      "rank": 24
     },
     {
       "id": 3906363960,
@@ -905,7 +1016,7 @@
         "Google",
         "决策模型"
       ],
-      "rank": 22
+      "rank": 25
     },
     {
       "id": 3906363986,
@@ -943,7 +1054,7 @@
         "Anthropic",
         "研究"
       ],
-      "rank": 23
+      "rank": 26
     },
     {
       "id": 3906363987,
@@ -981,7 +1092,7 @@
         "华为",
         "芯片"
       ],
-      "rank": 24
+      "rank": 27
     },
     {
       "id": 3906363976,
@@ -1019,7 +1130,7 @@
         "Cohere",
         "企业"
       ],
-      "rank": 25
+      "rank": 28
     },
     {
       "id": 3906363982,
@@ -1057,7 +1168,7 @@
         "腾讯",
         "图像"
       ],
-      "rank": 26
+      "rank": 29
     },
     {
       "id": 3906363966,
@@ -1095,7 +1206,7 @@
         "字节",
         "视频"
       ],
-      "rank": 27
+      "rank": 30
     },
     {
       "id": 3906363968,
@@ -1139,7 +1250,7 @@
         "AWS",
         "芯片"
       ],
-      "rank": 28
+      "rank": 31
     },
     {
       "id": 3906363979,
@@ -1177,7 +1288,7 @@
         "Meta",
         "多模态"
       ],
-      "rank": 29
+      "rank": 32
     },
     {
       "id": 3906363992,
@@ -1222,7 +1333,7 @@
       ],
       "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
       "publishedPrecision": "date",
-      "rank": 30
+      "rank": 33
     },
     {
       "id": 3906363995,
@@ -1261,7 +1372,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched/",
       "publishedPrecision": "date",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 31
+      "rank": 34
     },
     {
       "id": 3906363997,
@@ -1300,7 +1411,7 @@
       ],
       "url": "https://k.sina.com.cn/article_1887344341_707e96d502001z3n6.html",
       "publishedPrecision": "date",
-      "rank": 32
+      "rank": 35
     },
     {
       "id": 3906364001,
@@ -1338,7 +1449,7 @@
       ],
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
       "publishedPrecision": "date",
-      "rank": 33
+      "rank": 36
     },
     {
       "id": 3906363977,
@@ -1376,7 +1487,7 @@
         "GitHub",
         "Xcode"
       ],
-      "rank": 34
+      "rank": 37
     },
     {
       "id": 3906363980,
@@ -1414,7 +1525,7 @@
         "LangChain",
         "评测"
       ],
-      "rank": 35
+      "rank": 38
     },
     {
       "id": 3906363963,
@@ -1452,7 +1563,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 36
+      "rank": 39
     },
     {
       "id": 3906363993,
@@ -1497,7 +1608,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
       "publishedPrecision": "date",
-      "rank": 37
+      "rank": 40
     },
     {
       "id": 3906363988,
@@ -1535,7 +1646,7 @@
         "美光",
         "HBM"
       ],
-      "rank": 38
+      "rank": 41
     },
     {
       "id": 3906363989,
@@ -1573,7 +1684,7 @@
         "Google",
         "Agent"
       ],
-      "rank": 39
+      "rank": 42
     },
     {
       "id": 3906363978,
@@ -1611,7 +1722,7 @@
         "GitHub",
         "MCP"
       ],
-      "rank": 40
+      "rank": 43
     },
     {
       "id": 3906364005,
@@ -1650,7 +1761,7 @@
       ],
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
       "publishedPrecision": "date",
-      "rank": 41
+      "rank": 44
     },
     {
       "id": 3906363970,
@@ -1688,7 +1799,7 @@
         "Qwen",
         "编程"
       ],
-      "rank": 42
+      "rank": 45
     },
     {
       "id": 3906363984,
@@ -1726,7 +1837,7 @@
         "可灵",
         "视频"
       ],
-      "rank": 43
+      "rank": 46
     },
     {
       "id": 3906363964,
@@ -1764,7 +1875,7 @@
         "Meta",
         "印度"
       ],
-      "rank": 44
+      "rank": 47
     },
     {
       "id": 3906363998,
@@ -1802,7 +1913,7 @@
       ],
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
       "publishedPrecision": "date",
-      "rank": 45
+      "rank": 48
     },
     {
       "id": 3906364002,
@@ -1840,7 +1951,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
       "publishedPrecision": "date",
-      "rank": 46
+      "rank": 49
     },
     {
       "id": 3906363969,
@@ -1878,7 +1989,7 @@
         "Anthropic",
         "Salesforce"
       ],
-      "rank": 47
+      "rank": 50
     },
     {
       "id": 3906363990,
@@ -1916,7 +2027,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 48
+      "rank": 51
     },
     {
       "id": 3906363971,
@@ -1954,7 +2065,7 @@
         "Google",
         "SDK"
       ],
-      "rank": 49
+      "rank": 52
     }
   ]
 }
