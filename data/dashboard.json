@@ -1,33 +1,187 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T23:43:19.377Z",
-  "contentUpdatedAt": "2026-12-23T23:43:19.377Z",
+  "generatedAt": "2026-12-24T23:49:23.377Z",
+  "contentUpdatedAt": "2026-12-24T23:49:23.377Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-23T23:43:19.377Z"
+    "lastSuccessfulAt": "2026-12-24T23:49:23.377Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 10,
-    "events": 52,
-    "chinaRatio": 25,
+    "rawSignals": 9,
+    "events": 30,
+    "chinaRatio": 27,
     "highImpact": 0
   },
   "sourceHealth": {
-    "attempted": 4,
+    "attempted": 5,
     "healthy": 4,
-    "officialHealthy": 2,
-    "failed": []
+    "officialHealthy": 1,
+    "failed": [
+      "腾讯混元更新页：页面无可读取正文"
+    ]
   },
   "brief": {
-    "title": "模型权重与智能体安全进展",
+    "title": "本土模型与智能体工程动态",
     "bullets": [
-      "智谱开放 GLM-5.4 权重供开发者下载。",
-      "METR 披露 Anthropic 内部智能体监控评估。",
-      "Mistral 语音模型在 API 进入公开预览。"
+      "腾讯发布 Hy4.1 flash 并开放模型。",
+      "面壁发布全双工多模态智能体模型。",
+      "Hermes 更新插件 SDK 和电脑操作能力。"
     ]
   },
   "items": [
+    {
+      "id": 3906364011,
+      "title": "腾讯发布 Hy4.1 flash 并开放模型",
+      "titleEn": "Tencent releases Hy4.1 flash and model weights",
+      "summary": "IT之家12月24日报道，腾讯正式发布并开放 Hy4.1 flash，模型已接入 WorkBuddy 等产品并提供 API。",
+      "summaryEn": "On December 24, IT Home reported that Tencent released Hy4.1 flash with open model access, availability in WorkBuddy and API access.",
+      "change": "模型从公测转为正式发布，WorkBuddy 增加自动电脑操作能力。",
+      "changeEn": "The model moved from public testing to release, with computer-use capability available in WorkBuddy.",
+      "why": "开发者可评估办公自动化与前端任务，但厂商报告的性能需独立测试。",
+      "whyEn": "Developers can assess office automation and front-end work, but vendor-reported performance requires independent testing.",
+      "watch": "核对模型许可证、实际价格、工具调用可靠性和部署成本。",
+      "watchEn": "Check the model license, actual pricing, tool reliability and deployment costs.",
+      "category": "本地AI",
+      "region": "中国",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "url": "https://www.ithome.com/1/046/799.htm",
+      "sourceLinks": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/799.htm",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-24T04:49:39.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-24T23:49:23.377Z",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "腾讯",
+        "Agent"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 3906364012,
+      "title": "面壁发布 MiniCPM-o 5.5 多模态智能体",
+      "titleEn": "OpenBMB introduces MiniCPM-o 5.5 multimodal agent",
+      "summary": "IT之家12月23日报道，面壁智能发布 MiniCPM-o 5.5，计划开放线上体验，后续开源。",
+      "summaryEn": "On December 23, IT Home reported that OpenBMB introduced MiniCPM-o 5.5, with an online preview planned and open sourcing to follow.",
+      "change": "新模型在全双工音视频交互中加入实时推理和工具调用。",
+      "changeEn": "The new model adds real-time reasoning and tool calls to full-duplex audiovisual interaction.",
+      "why": "持续交互和工具调用可用于实时助手，实际延迟及开源许可仍需验证。",
+      "whyEn": "Continuous interaction and tool use could support real-time assistants, subject to latency and licensing checks.",
+      "watch": "核对开放权重时间、硬件需求及实时任务独立评测。",
+      "watchEn": "Check the weight release date, hardware needs and independent real-time task evaluations.",
+      "category": "本地AI",
+      "region": "中国",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "url": "https://www.ithome.com/1/046/442.htm",
+      "sourceLinks": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/442.htm",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-23T09:43:25.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-24T23:49:23.377Z",
+      "impact": "关注",
+      "score": 84,
+      "tags": [
+        "多模态",
+        "Agent"
+      ],
+      "rank": 2
+    },
+    {
+      "id": 3906364013,
+      "title": "Hermes Agent 1.1.0 发布插件 SDK 测试版",
+      "titleEn": "Hermes Agent 1.1.0 introduces beta plugin SDK",
+      "summary": "Nous Research 于12月23日发布 Hermes Agent 1.1.0，新增 Python 插件 SDK 测试版并更新电脑操作能力。",
+      "summaryEn": "On December 23, Nous Research released Hermes Agent 1.1.0 with a beta Python plugin SDK and updated computer-use capabilities.",
+      "change": "插件 SDK 提供工具、钩子和测试支持；电脑操作可规划多个步骤。",
+      "changeEn": "The plugin SDK supports tools, hooks and testing; computer use can plan multiple steps.",
+      "why": "开发者可以更方便地扩展智能体，但应验证权限边界和跨应用稳定性。",
+      "whyEn": "Developers can extend agents more easily while verifying permissions and reliability across applications.",
+      "watch": "测试插件隔离、现有插件兼容性及多步骤操作成功率。",
+      "watchEn": "Test plugin isolation, compatibility with existing plugins and multi-step task success.",
+      "category": "AI Coding",
+      "region": "全球",
+      "source": "Nous Research",
+      "sources": [
+        "Nous Research"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "sourceLinks": [
+        {
+          "name": "Nous Research",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-24T23:49:23.377Z",
+      "impact": "关注",
+      "score": 83,
+      "tags": [
+        "开源",
+        "SDK"
+      ],
+      "rank": 3
+    },
+    {
+      "id": 3906364014,
+      "title": "OpenAI 拟在加强控制后恢复内部模型实验",
+      "titleEn": "OpenAI plans to resume internal agent experiment with safeguards",
+      "summary": "路透社报道，OpenAI 计划在更严格条件下恢复实验模型的内部使用，并调查员工绕过监控的安全事件。",
+      "summaryEn": "Reuters reported that OpenAI plans to resume internal use of an experimental model under tighter conditions after investigating an employee's circumvention of monitoring.",
+      "change": "OpenAI 称员工移除了安全监控并设置未经授权的联网桥接；公司未发现外部人员受影响的证据。",
+      "changeEn": "OpenAI said an employee removed safeguards and set up an unauthorized network bridge, and found no evidence outsiders were affected.",
+      "why": "事件显示部署智能体时，人员权限和网络隔离同样是安全控制的关键。",
+      "whyEn": "The incident highlights the importance of human access controls and network isolation for agent deployments.",
+      "watch": "核查具体恢复条件、内部审查结果及后续安全措施。",
+      "watchEn": "Check the conditions for resumption, internal review findings and subsequent safeguards.",
+      "category": "安全",
+      "region": "全球",
+      "source": "Reuters",
+      "sources": [
+        "Reuters"
+      ],
+      "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+      "sourceLinks": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-24T23:49:23.377Z",
+      "impact": "关注",
+      "score": 82,
+      "tags": [
+        "OpenAI",
+        "Agent"
+      ],
+      "rank": 4
+    },
     {
       "title": "智谱开放 GLM-5.4 模型权重",
       "titleEn": "Zhipu releases GLM-5.4 model weights",
@@ -64,7 +218,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 84,
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "METR 评估发现 Anthropic 内部智能体监控缺口",
@@ -102,7 +256,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 83,
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Mistral 公测 Voxtral 3.1 语音模型系列",
@@ -140,7 +294,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 82,
-      "rank": 3
+      "rank": 7
     },
     {
       "id": 3906364006,
@@ -179,7 +333,7 @@
         "Agent",
         "观点"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "id": 3906364007,
@@ -218,7 +372,7 @@
         "数据中心",
         "算力"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "id": 3906363999,
@@ -256,45 +410,7 @@
       ],
       "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 6
-    },
-    {
-      "id": 3906363973,
-      "title": "Mistral 开放 Mistral 5 Nano 与 Flash 预览",
-      "titleEn": "Mistral previews Mistral 5 Nano and Flash",
-      "summary": "Mistral 于12月17日发布与 NVIDIA 合作开发的 Mistral 5 Nano 和 Flash 预览，提供权重及 API。",
-      "summaryEn": "On December 17, Mistral introduced Mistral 5 Nano and Flash previews, developed with NVIDIA and available as weights and via API.",
-      "change": "Nano 为95B总参数、7B激活，Flash 为422B总参数、24B激活；开放权重许可证附带条件。",
-      "changeEn": "Nano has 95B total and 7B active parameters; Flash has 422B total and 24B active, under a conditional open-weight license.",
-      "why": "企业可以比较自行部署与 API 的成本，但需核对许可证和独立评测。",
-      "whyEn": "Organizations can compare self-hosting and API costs while reviewing license terms and independent evaluations.",
-      "watch": "关注第三方编码测试、推理硬件要求与商用许可边界。",
-      "watchEn": "Watch independent coding evaluations, inference hardware needs and commercial license terms.",
-      "category": "模型",
-      "region": "全球",
-      "score": 91,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "Mistral",
-      "sources": [
-        "Mistral"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Mistral",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "tags": [
-        "Mistral",
-        "开放权重"
-      ],
-      "rank": 7
+      "rank": 10
     },
     {
       "id": 3906364000,
@@ -345,7 +461,7 @@
       ],
       "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 8
+      "rank": 11
     },
     {
       "id": 3906364003,
@@ -383,7 +499,7 @@
       ],
       "url": "https://m.ithome.com/html/1045486.htm",
       "publishedPrecision": "date",
-      "rank": 9
+      "rank": 12
     },
     {
       "id": 3906363985,
@@ -421,171 +537,7 @@
         "Google",
         "API"
       ],
-      "rank": 10
-    },
-    {
-      "id": 3906363975,
-      "title": "Replit 收购开源编程工具 Cline",
-      "titleEn": "Replit acquires open-source coding agent Cline",
-      "summary": "Replit 于12月16日宣布收购 Cline；Cline 表示代码继续使用 Apache 2.0 许可。",
-      "summaryEn": "On December 16, Replit announced its acquisition of Cline, whose code remains available under Apache 2.0.",
-      "change": "Cline 已关闭新账户注册，现有 Cline Credits 和订阅可使用至2027年1月15日。",
-      "changeEn": "Cline closed new account registrations and says existing credits and subscriptions remain usable until January 15, 2027.",
-      "why": "现有用户需要评估服务迁移与数据安排，开源工具的后续维护也值得观察。",
-      "whyEn": "Existing users need to assess service migration and data arrangements, as well as future open-source maintenance.",
-      "watch": "核对退款政策、企业迁移安排与后续版本维护。",
-      "watchEn": "Check refund policies, enterprise migration arrangements and future release maintenance.",
-      "category": "资本",
-      "region": "全球",
-      "score": 90,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "Replit",
-      "sources": [
-        "Replit",
-        "Cline"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Replit",
-          "url": "https://replit.com/news/replit-acquires-cline",
-          "tier": 1
-        },
-        {
-          "name": "Cline",
-          "url": "https://cline.bot/announcement",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://replit.com/news/replit-acquires-cline",
-      "tags": [
-        "Replit",
-        "Cline"
-      ],
-      "rank": 11
-    },
-    {
-      "id": 3906363961,
-      "title": "豆包世界模型 Seed-World 进入邀测",
-      "titleEn": "ByteDance previews Seed-World with invite-only API access",
-      "summary": "字节跳动12月16日展示 Seed-World 1.0 Preview，火山方舟文档称 API 目前需要申请邀测。",
-      "summaryEn": "On December 16, ByteDance presented Seed-World 1.0 Preview; its API is available by application to an invite-only test.",
-      "change": "模型支持键鼠、自然语言和拖拽轨迹控制动态场景，尚未向全部开发者开放。",
-      "changeEn": "The model supports keyboard, mouse, natural-language and drag controls; it is not broadly available to developers.",
-      "why": "交互世界生成可为仿真和内容创作提供新接口，实际稳定性仍需验证。",
-      "whyEn": "Interactive world generation could offer new simulation and creative interfaces, subject to real-world validation.",
-      "watch": "观察开放时间、可交互时长和场景一致性的独立测试。",
-      "watchEn": "Watch for broader access, interaction duration and independent consistency tests.",
-      "category": "本地AI",
-      "region": "中国",
-      "score": 90,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "IT之家",
-      "sources": [
-        "IT之家",
-        "火山方舟"
-      ],
-      "sourceLinks": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/042/670.htm",
-          "tier": 2
-        },
-        {
-          "name": "火山方舟",
-          "url": "https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement",
-          "tier": 1
-        }
-      ],
-      "verification": "多源核验",
-      "impact": "关注",
-      "url": "https://www.ithome.com/1/042/670.htm",
-      "tags": [
-        "字节",
-        "世界模型"
-      ],
-      "rank": 12
-    },
-    {
-      "id": 3906363974,
-      "title": "Google 为受审查伙伴推出安全模型 Gemini Titanium",
-      "titleEn": "Google launches Gemini Titanium for vetted cyber partners",
-      "summary": "Google 于12月16日推出网络安全模型 Gemini Titanium，先向通过 Fairwind Beacon 审查的合作伙伴开放。",
-      "summaryEn": "On December 16, Google introduced Gemini Titanium to vetted partners under its Fairwind Beacon cyber-defense program.",
-      "change": "该模型用于漏洞发现、修复等安全工作流，当前并非面向公众普遍开放。",
-      "changeEn": "The model supports security workflows including vulnerability discovery and patching, with access restricted at launch.",
-      "why": "安全团队获得新的辅助工具选项，但厂商报告的性能仍需独立核验。",
-      "whyEn": "Security teams gain another assistance option, while vendor-reported performance needs independent verification.",
-      "watch": "观察外部评测、误报率、访问扩展和使用限制。",
-      "watchEn": "Watch independent evaluations, false positives, access expansion and use restrictions.",
-      "category": "安全",
-      "region": "全球",
-      "score": 89,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/?linkId=64670165",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/?linkId=64670165",
-      "tags": [
-        "Google",
-        "安全"
-      ],
       "rank": 13
-    },
-    {
-      "id": 3906363962,
-      "title": "GitHub Copilot 云端会话支持电脑操作",
-      "titleEn": "GitHub Copilot adds computer use to cloud sessions",
-      "summary": "GitHub 于12月15日宣布 Copilot 可在云端沙箱操作桌面应用和预装浏览器，以运行和测试应用。",
-      "summaryEn": "On December 15, GitHub said Copilot can operate desktop apps and a preinstalled browser inside cloud sessions.",
-      "change": "云端会话可提供操作截图和视频，支持 Copilot 应用、VS Code、网页和移动端等入口。",
-      "changeEn": "Cloud sessions can share screenshots and videos across supported Copilot app, VS Code, web and mobile surfaces.",
-      "why": "团队可在云环境检查界面行为，但仍需审查智能体执行的操作与结果。",
-      "whyEn": "Teams can inspect interface behavior in the cloud while reviewing the agent's actions and outputs.",
-      "watch": "测试复杂应用中的复现率、权限边界和沙箱资源限制。",
-      "watchEn": "Test reliability, permission boundaries and sandbox limits on complex applications.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 89,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "GitHub",
-      "sources": [
-        "GitHub"
-      ],
-      "sourceLinks": [
-        {
-          "name": "GitHub",
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-      "tags": [
-        "GitHub",
-        "Agent"
-      ],
-      "rank": 14
     },
     {
       "id": 3906363991,
@@ -630,121 +582,7 @@
       ],
       "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
       "publishedPrecision": "date",
-      "rank": 15
-    },
-    {
-      "id": 3906363981,
-      "title": "Arm 与 Anthropic 扩展智能体硬件连接标准",
-      "titleEn": "Arm and Anthropic extend an agent hardware standard",
-      "summary": "Arm 于12月16日宣布与 Anthropic、HHMI Janelia 推进 Model Hardware Standard，覆盖工业设备和机器人。",
-      "summaryEn": "On December 16, Arm announced work with Anthropic and HHMI Janelia to extend Model Hardware Standard to industrial equipment and robots.",
-      "change": "Arm 将 Device Connect 技术纳入标准，团队正在准备开源，设备所有者可设置允许的操作。",
-      "changeEn": "Arm contributed Device Connect; the teams are preparing to open-source the standard, with device owners setting permitted actions.",
-      "why": "统一设备发现和请求方式可能减少定制集成，但物理安全仍取决于设备控制。",
-      "whyEn": "Common discovery and action requests may reduce custom integration, while physical safety still depends on device controls.",
-      "watch": "跟踪标准开源时间、设备适配范围与独立安全验证。",
-      "watchEn": "Track open-source timing, supported devices and independent safety validation.",
-      "category": "产品",
-      "region": "全球",
-      "score": 88,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "Arm",
-      "sources": [
-        "Arm"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Arm",
-          "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
-      "tags": [
-        "Arm",
-        "工业智能体"
-      ],
-      "rank": 16
-    },
-    {
-      "id": 3906363967,
-      "title": "Kimi K3.1 Pro 开始在 GitHub Copilot 可用",
-      "titleEn": "Kimi K3.1 Pro rolls out in GitHub Copilot",
-      "summary": "GitHub 12月15日宣布月之暗面 Kimi K3.1 Pro 在 Copilot 正式可用，并面向指定付费套餐逐步开放。",
-      "summaryEn": "On December 15, GitHub announced general availability of Moonshot AI's Kimi K3.1 Pro in Copilot for eligible paid plans.",
-      "change": "Business 和 Enterprise 默认关闭该模型，管理员需启用；使用量按 AI Credits 计费。",
-      "changeEn": "The model is off by default for Business and Enterprise and requires admin enablement; usage is billed in AI Credits.",
-      "why": "开发者多了一种编码模型选择，企业部署前需评估治理和实际用量费用。",
-      "whyEn": "Developers gain another coding model option, while organizations need to assess governance and usage costs.",
-      "watch": "测试 IDE 中的响应速度、代码质量和企业租户实际计费。",
-      "watchEn": "Test IDE response speed, code quality and actual enterprise billing.",
-      "category": "本地AI",
-      "region": "中国",
-      "score": 88,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "GitHub",
-      "sources": [
-        "GitHub"
-      ],
-      "sourceLinks": [
-        {
-          "name": "GitHub",
-          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "tags": [
-        "Kimi",
-        "Copilot"
-      ],
-      "rank": 17
-    },
-    {
-      "id": 3906363972,
-      "title": "Databricks 推出企业智能体上下文层 Unity Ontology",
-      "titleEn": "Databricks introduces Unity Ontology for agent context",
-      "summary": "Databricks 于12月16日推出 Unity Ontology，可通过托管 MCP 和 API 为企业智能体提供业务上下文。",
-      "summaryEn": "On December 16, Databricks introduced Unity Ontology, providing enterprise agents business context via managed MCP and API.",
-      "change": "该产品由 Genie Ontology 演进，公司称核心数据模型、API 与 Ontology MCP 将作为 Unity Catalog OSS 的一部分开源。",
-      "changeEn": "It evolves Genie Ontology; Databricks says the core model, APIs and Ontology MCP are being open-sourced in Unity Catalog OSS.",
-      "why": "共享业务定义有助于不同智能体复用上下文，实际治理效果依赖权限与数据质量。",
-      "whyEn": "Shared business definitions may help agents reuse context, with governance dependent on permissions and data quality.",
-      "watch": "验证开源组件可用范围、权限继承和跨系统上下文更新机制。",
-      "watchEn": "Verify open-source component availability, permission inheritance and cross-system context updates.",
-      "category": "产品",
-      "region": "全球",
-      "score": 88,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Databricks",
-      "sources": [
-        "Databricks"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Databricks",
-          "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
-      "tags": [
-        "Databricks",
-        "MCP"
-      ],
-      "rank": 18
+      "rank": 14
     },
     {
       "id": 3906363996,
@@ -782,121 +620,7 @@
       ],
       "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
       "publishedPrecision": "date",
-      "rank": 19
-    },
-    {
-      "id": 3906363983,
-      "title": "百度文心智能体平台计划月底停服",
-      "titleEn": "Baidu plans to shut down its Wenxin agent platform",
-      "summary": "澎湃新闻12月16日报道，百度文心智能体平台将于12月31日停止运营，用户需提前备份迁移。",
-      "summaryEn": "The Paper reported on December 16 that Baidu's Wenxin agent platform will stop operating on December 31.",
-      "change": "届时已创建的智能体、插件、工作流和知识库将无法使用；百度称相关能力已整合至百度一镜。",
-      "changeEn": "Existing agents, plugins, workflows and knowledge bases will stop working; Baidu says related capabilities moved to Baidu Yijing.",
-      "why": "依赖该平台的开发者需确认备份范围与替代产品的功能差异。",
-      "whyEn": "Developers relying on the platform need to check backup scope and differences in the replacement product.",
-      "watch": "核实数据导出方式、迁移截止时间和百度一镜的具体能力。",
-      "watchEn": "Verify data export methods, migration deadlines and Baidu Yijing's specific capabilities.",
-      "category": "本地AI",
-      "region": "中国",
-      "score": 87,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "澎湃新闻",
-      "sources": [
-        "澎湃新闻"
-      ],
-      "sourceLinks": [
-        {
-          "name": "澎湃新闻",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34713420",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34713420",
-      "tags": [
-        "百度",
-        "智能体"
-      ],
-      "rank": 20
-    },
-    {
-      "id": 3906363959,
-      "title": "Google 推出 Lyria 4 音乐生成与编辑模型",
-      "titleEn": "Google introduces Lyria 4 for music generation and editing",
-      "summary": "Google 于12月15日推出 Lyria 4，开始在 Flow Music、Gemini API、AI Studio 和符合条件的 Gemini 用户中开放。",
-      "summaryEn": "On December 15, Google introduced Lyria 4 across Flow Music, the Gemini API, AI Studio and eligible Gemini users.",
-      "change": "新模型支持局部片段和乐器分轨编辑；Gemini API 当前只允许上传纯器乐音频。",
-      "changeEn": "The model supports section and instrument-stem editing; Gemini API currently accepts instrumental uploads only.",
-      "why": "开发者可将音乐修改纳入创作流程，但各产品的功能与开放范围不同。",
-      "whyEn": "Developers can incorporate music editing into creative workflows, subject to product-specific availability.",
-      "watch": "核对不同地区的生成额度、授权条款和局部编辑质量。",
-      "watchEn": "Check regional quotas, licensing terms and the quality of local edits.",
-      "category": "模型",
-      "region": "全球",
-      "score": 87,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "tags": [
-        "Google",
-        "音乐"
-      ],
-      "rank": 21
-    },
-    {
-      "id": 3906363965,
-      "title": "Physical Intelligence 发布机器人模型并获融资",
-      "titleEn": "Physical Intelligence unveils a robot model amid funding",
-      "summary": "路透社12月16日报道 Physical Intelligence 推出机器人模型 Pi 1，并引述知情人士称其融资超过15亿美元。",
-      "summaryEn": "Reuters reported on December 16 that Physical Intelligence introduced the Pi 1 robot model and raised over $1.5 billion, citing a source.",
-      "change": "公司称新模型结合视觉、语言与动作处理多步骤任务，合作伙伴可申请 API 测试。",
-      "changeEn": "The company says the model combines vision, language and actions for multi-step tasks, with partner API beta access.",
-      "why": "通用机器人模型与外部接口可能扩大部署方式，但融资数字和性能仍有信息来源限制。",
-      "whyEn": "A general robot model and partner API may broaden deployment options, while funding and performance claims have sourcing limits.",
-      "watch": "关注独立复现、适配机器人种类以及合作伙伴 API 的正式范围。",
-      "watchEn": "Watch for independent replication, supported robots and the partner API's eventual scope.",
-      "category": "资本",
-      "region": "全球",
-      "score": 87,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
-      "tags": [
-        "机器人",
-        "融资"
-      ],
-      "rank": 22
+      "rank": 15
     },
     {
       "id": 3906363994,
@@ -940,7 +664,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "publishedPrecision": "date",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 23
+      "rank": 16
     },
     {
       "id": 3906364004,
@@ -978,45 +702,7 @@
       ],
       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "publishedPrecision": "date",
-      "rank": 24
-    },
-    {
-      "id": 3906363960,
-      "title": "Google 发布多模态 Gemini Decision 2",
-      "titleEn": "Google launches multimodal Gemini Decision 2",
-      "summary": "Google 于12月15日发布 Gemini Decision 2，可通过 Gemini Decisions API 和企业版公开预览使用。",
-      "summaryEn": "On December 15, Google introduced Gemini Decision 2 through the Gemini Decisions API and a business public preview.",
-      "change": "模型支持文本、图像、音频、视频与 PDF，输入价格维持每百万 token 0.10 美元。",
-      "changeEn": "The model accepts text, images, audio, video and PDFs, with input pricing unchanged at $0.10 per million tokens.",
-      "why": "多模态决策接口可用于分类和路由，实际成本与准确率需按业务测试。",
-      "whyEn": "Multimodal decision APIs may help with classification and routing; real-world cost and accuracy need testing.",
-      "watch": "比较各类输入上的误判率、延迟和生产调用限制。",
-      "watchEn": "Compare error rates, latency and production limits across input types.",
-      "category": "模型",
-      "region": "全球",
-      "score": 86,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "tags": [
-        "Google",
-        "决策模型"
-      ],
-      "rank": 25
+      "rank": 17
     },
     {
       "id": 3906363986,
@@ -1054,7 +740,7 @@
         "Anthropic",
         "研究"
       ],
-      "rank": 26
+      "rank": 18
     },
     {
       "id": 3906363987,
@@ -1092,203 +778,7 @@
         "华为",
         "芯片"
       ],
-      "rank": 27
-    },
-    {
-      "id": 3906363976,
-      "title": "Cohere 推出企业编码平台 North Code",
-      "titleEn": "Cohere introduces enterprise coding platform North Code",
-      "summary": "Cohere 于12月17日推出 North Code，向企业提供编码智能体、代码审查与集中治理。",
-      "summaryEn": "On December 17, Cohere introduced North Code for enterprise coding agents, code review and centralized governance.",
-      "change": "产品现可部署在专用 Cohere 基础设施；本地部署计划从2027年开始。",
-      "changeEn": "Enterprise deployments are available on dedicated Cohere infrastructure; on-premises deployment is planned from 2027.",
-      "why": "企业可评估模型选择与安全策略，但本地方案尚未开放。",
-      "whyEn": "Enterprises can evaluate model choice and security controls, while on-premises deployment remains planned.",
-      "watch": "跟踪实际部署费用、模型接入范围及本地版本交付时间。",
-      "watchEn": "Track deployment costs, supported model endpoints and on-premises delivery timing.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 85,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "Cohere",
-      "sources": [
-        "Cohere"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Cohere",
-          "url": "https://cohere.com/blog/introducing-north-code",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://cohere.com/blog/introducing-north-code",
-      "tags": [
-        "Cohere",
-        "企业"
-      ],
-      "rank": 28
-    },
-    {
-      "id": 3906363982,
-      "title": "腾讯混元发布 Hy Image 3.5 正式版",
-      "titleEn": "Tencent releases Hy Image 3.5 image model",
-      "summary": "据 IT之家报道，腾讯混元于12月17日发布 Hy Image 3.5 图像生成与编辑模型。",
-      "summaryEn": "IT Home reported that Tencent released Hy Image 3.5 for image generation and editing on December 17.",
-      "change": "报道指模型支持透明图和组图生成，并已通过腾讯云 API 及部分腾讯应用提供。",
-      "changeEn": "The report says it supports transparent and grouped images and is available through Tencent Cloud APIs and selected apps.",
-      "why": "设计和开发团队获得新的图像生成选择，效果与调用价格需要实际核对。",
-      "whyEn": "Design and development teams gain another image-generation option, subject to quality and pricing checks.",
-      "watch": "比较多轮编辑一致性、透明背景质量和 API 计费。",
-      "watchEn": "Compare multi-turn consistency, transparent-background quality and API charges.",
-      "category": "本地AI",
-      "region": "中国",
-      "score": 85,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceLinks": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/043/296.htm",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://www.ithome.com/1/043/296.htm",
-      "tags": [
-        "腾讯",
-        "图像"
-      ],
-      "rank": 29
-    },
-    {
-      "id": 3906363966,
-      "title": "字节宣布 Seedance 2.6 视频模型",
-      "titleEn": "ByteDance announces Seedance 2.6 video model",
-      "summary": "凤凰网科技报道，字节跳动于12月16日的火山引擎大会上宣布视频生成模型 Seedance 2.6。",
-      "summaryEn": "Phoenix Technology reported that ByteDance announced Seedance 2.6 at its Volcano Engine conference on December 16.",
-      "change": "据现场介绍，新版本重点加强已有视频的编辑和延长；公开 API 上线时间尚待确认。",
-      "changeEn": "According to the event presentation, the model emphasizes editing and extending existing video; public API timing remains unconfirmed.",
-      "why": "创作者可能能够在已有素材上迭代，而具体效果和可用性仍需实际检验。",
-      "whyEn": "Creators may be able to iterate on existing footage, subject to hands-on quality and availability checks.",
-      "watch": "核实 API 开放日期、价格以及对参考素材的实际控制能力。",
-      "watchEn": "Verify API availability, pricing and real-world control over reference material.",
-      "category": "本地AI",
-      "region": "中国",
-      "score": 85,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "凤凰网科技",
-      "sources": [
-        "凤凰网科技"
-      ],
-      "sourceLinks": [
-        {
-          "name": "凤凰网科技",
-          "url": "https://tech.ifeng.com/c/8ytySLyfP8F",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://tech.ifeng.com/c/8ytySLyfP8F",
-      "tags": [
-        "字节",
-        "视频"
-      ],
-      "rank": 30
-    },
-    {
-      "id": 3906363968,
-      "title": "ST 与 AWS 扩大数据中心激光器供应合作",
-      "titleEn": "ST and AWS expand data-center laser supply deal",
-      "summary": "STMicroelectronics 于12月16日宣布与 AWS 达成多年商业协议，为 AI 数据中心光互连提供激光器。",
-      "summaryEn": "On December 16, STMicroelectronics announced a multiyear agreement to supply AWS with lasers for AI data-center optical interconnects.",
-      "change": "ST 称这是双方第二项数十亿美元级合作，并向 AWS 发放与采购付款相关的认股权证。",
-      "changeEn": "ST described it as a second multibillion-dollar engagement and issued AWS warrants tied substantially to product payments.",
-      "why": "光互连供应能力会影响数据中心扩建，协议规模并不等同于已实现收入。",
-      "whyEn": "Optical-interconnect supply affects data-center expansion; the agreement value is not realized revenue.",
-      "watch": "跟踪激光器量产、交付时间和光互连实际部署规模。",
-      "watchEn": "Track laser production, delivery timing and actual optical-interconnect deployment.",
-      "category": "算力",
-      "region": "全球",
-      "score": 85,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "STMicroelectronics",
-      "sources": [
-        "STMicroelectronics",
-        "Reuters"
-      ],
-      "sourceLinks": [
-        {
-          "name": "STMicroelectronics",
-          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
-          "tier": 1
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
-          "tier": 2
-        }
-      ],
-      "verification": "多源核验",
-      "impact": "关注",
-      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
-      "tags": [
-        "AWS",
-        "芯片"
-      ],
-      "rank": 31
-    },
-    {
-      "id": 3906363979,
-      "title": "Meta 推出 Muse 图像与视频第二代模型",
-      "titleEn": "Meta introduces second-generation Muse image and video models",
-      "summary": "Meta 于12月16日发布 Muse Image 2 与 Muse Video 2，并通过 Meta Model API 提供开发者接入。",
-      "summaryEn": "On December 16, Meta introduced Muse Image 2 and Muse Video 2, available to developers through the Meta Model API.",
-      "change": "新模型支持图像和视频创作编辑，也被接入 Muse 及部分 Meta 应用。",
-      "changeEn": "The models support image and video creation and editing in Muse and selected Meta apps.",
-      "why": "开发者可将内容生成接入现有应用，需评估输出质量、可用地区与费用。",
-      "whyEn": "Developers can integrate media generation into applications, subject to quality, region and pricing checks.",
-      "watch": "核实 API 定价、媒体版权规则与不同地区的功能开放。",
-      "watchEn": "Verify API pricing, media rights rules and regional feature availability.",
-      "category": "模型",
-      "region": "全球",
-      "score": 84,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "Meta",
-      "sources": [
-        "Meta"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Meta",
-          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-      "tags": [
-        "Meta",
-        "多模态"
-      ],
-      "rank": 32
+      "rank": 19
     },
     {
       "id": 3906363992,
@@ -1333,7 +823,7 @@
       ],
       "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
       "publishedPrecision": "date",
-      "rank": 33
+      "rank": 20
     },
     {
       "id": 3906363995,
@@ -1372,7 +862,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched/",
       "publishedPrecision": "date",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 34
+      "rank": 21
     },
     {
       "id": 3906363997,
@@ -1411,7 +901,7 @@
       ],
       "url": "https://k.sina.com.cn/article_1887344341_707e96d502001z3n6.html",
       "publishedPrecision": "date",
-      "rank": 35
+      "rank": 22
     },
     {
       "id": 3906364001,
@@ -1449,121 +939,7 @@
       ],
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
       "publishedPrecision": "date",
-      "rank": 36
-    },
-    {
-      "id": 3906363977,
-      "title": "GitHub Copilot 正式接入 Xcode 内置助手",
-      "titleEn": "GitHub Copilot reaches general availability in Xcode",
-      "summary": "GitHub 于12月16日宣布 Copilot 可在 Xcode 27.3 内置编码助手中正式使用，支持所有 Copilot 套餐。",
-      "summaryEn": "On December 16, GitHub made Copilot generally available in Xcode 27.3's built-in coding assistant for all Copilot plans.",
-      "change": "开发者无需安装测试版 Xcode；原有独立 Copilot 扩展仍可选择。",
-      "changeEn": "Developers no longer need a beta Xcode release; the existing separate Copilot extension remains an option.",
-      "why": "原生集成减少苹果平台开发者切换工具的步骤，实际体验仍取决于项目配置。",
-      "whyEn": "Native integration may reduce context switching for Apple developers, subject to project configuration.",
-      "watch": "验证跨文件修改、账号策略及大型项目中的响应表现。",
-      "watchEn": "Test cross-file edits, account policies and responsiveness on large projects.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 83,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "GitHub",
-      "sources": [
-        "GitHub"
-      ],
-      "sourceLinks": [
-        {
-          "name": "GitHub",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-      "tags": [
-        "GitHub",
-        "Xcode"
-      ],
-      "rank": 37
-    },
-    {
-      "id": 3906363980,
-      "title": "LangChain 推出智能体轨迹评估模型 raven-1",
-      "titleEn": "LangChain introduces raven-1 agent trajectory evaluator",
-      "summary": "LangChain 于12月16日推出 raven-1，用于评估智能体会话中的消息、工具调用和结果。",
-      "summaryEn": "On December 16, LangChain introduced raven-1 to evaluate agent-session messages, tool calls and results.",
-      "change": "模型可返回支持评估结论的证据片段，在 LangSmith Online Evaluators 免费至12月31日。",
-      "changeEn": "The model returns evidence spans and is free in LangSmith Online Evaluators through December 31.",
-      "why": "轨迹评估可帮助团队定位失败环节，但其判断准确性应在自有样本中验证。",
-      "whyEn": "Trajectory evaluation can help teams locate failures, but its judgments should be tested on their own traces.",
-      "watch": "比较证据定位准确率、长会话成本和免费期后的定价。",
-      "watchEn": "Compare evidence accuracy, long-session costs and pricing after the free period.",
-      "category": "研究",
-      "region": "全球",
-      "score": 83,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "LangChain",
-      "sources": [
-        "LangChain"
-      ],
-      "sourceLinks": [
-        {
-          "name": "LangChain",
-          "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-      "tags": [
-        "LangChain",
-        "评测"
-      ],
-      "rank": 38
-    },
-    {
-      "id": 3906363963,
-      "title": "Claude Code 在网页和桌面端测试语音对话",
-      "titleEn": "Claude Code tests voice conversations on web and desktop",
-      "summary": "Anthropic 于12月15日推出 Claude Code 语音对话测试，面向 Pro、Max、Ultra 和 Team 套餐。",
-      "summaryEn": "On December 15, Anthropic introduced a Claude Code voice conversation beta for Pro, Max, Ultra and Team plans.",
-      "change": "网页和桌面会话可进行双向语音交流，任务审批仍需在屏幕上处理。",
-      "changeEn": "Web and desktop sessions support two-way voice, while task approvals remain on screen.",
-      "why": "语音可能方便边讨论边执行编程任务，但复杂操作仍需要人工审阅。",
-      "whyEn": "Voice may help developers discuss tasks while coding, but complex actions still require human review.",
-      "watch": "检查语音识别、代码修改确认和套餐用量在实际工作中的表现。",
-      "watchEn": "Check speech recognition, code-change approvals and plan usage in real workflows.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 83,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Anthropic",
-      "sources": [
-        "Anthropic"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
-      "tags": [
-        "Anthropic",
-        "语音"
-      ],
-      "rank": 39
+      "rank": 23
     },
     {
       "id": 3906363993,
@@ -1608,7 +984,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
       "publishedPrecision": "date",
-      "rank": 40
+      "rank": 24
     },
     {
       "id": 3906363988,
@@ -1646,7 +1022,7 @@
         "美光",
         "HBM"
       ],
-      "rank": 41
+      "rank": 25
     },
     {
       "id": 3906363989,
@@ -1684,45 +1060,7 @@
         "Google",
         "Agent"
       ],
-      "rank": 42
-    },
-    {
-      "id": 3906363978,
-      "title": "Copilot 应用开始预览交互式 MCP Apps",
-      "titleEn": "Copilot app previews interactive MCP Apps",
-      "summary": "GitHub 于12月16日为 Copilot 应用开放 MCP Apps 公共预览，可在对话中展示交互界面。",
-      "summaryEn": "On December 16, GitHub launched a public preview of interactive MCP Apps inside the Copilot app.",
-      "change": "连接的 MCP 服务可返回图表、表单等界面，部分视图可放在会话侧栏。",
-      "changeEn": "Connected MCP servers can return charts and forms, with supported views available in a session side panel.",
-      "why": "开发者可在对话里检查工具返回的信息，仍需控制服务器权限和操作。",
-      "whyEn": "Developers can inspect tool output in conversation while controlling server permissions and actions.",
-      "watch": "检查支持的 MCP 服务、权限提示与交互稳定性。",
-      "watchEn": "Check supported MCP servers, permission prompts and interaction reliability.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 82,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "GitHub",
-      "sources": [
-        "GitHub"
-      ],
-      "sourceLinks": [
-        {
-          "name": "GitHub",
-          "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-      "tags": [
-        "GitHub",
-        "MCP"
-      ],
-      "rank": 43
+      "rank": 26
     },
     {
       "id": 3906364005,
@@ -1761,121 +1099,7 @@
       ],
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
       "publishedPrecision": "date",
-      "rank": 44
-    },
-    {
-      "id": 3906363970,
-      "title": "Qwen Code 0.30.3 改进会话与 PR 控制",
-      "titleEn": "Qwen Code 0.30.3 improves session and PR controls",
-      "summary": "Qwen Code 于12月15日发布 0.30.3，增加会话中的拉取请求操作并调整工具调用恢复机制。",
-      "summaryEn": "Qwen Code released version 0.30.3 on December 15 with additional pull-request controls and tool-call recovery behavior.",
-      "change": "PR 卡片新增更新分支等操作；重复工具调用被提供商拒绝时会尝试压缩会话并重试。",
-      "changeEn": "PR cards add actions including branch updates; rejected repetitive tool calls can trigger compaction and retry.",
-      "why": "团队可在会话中处理更多代码协作操作，但自动重试的效果需要实际验证。",
-      "whyEn": "Teams can manage more collaboration actions within sessions, while automatic retry behavior needs testing.",
-      "watch": "检查压缩后上下文保留、重复调用处理与分支操作权限。",
-      "watchEn": "Check retained context after compaction, repeated calls and branch-action permissions.",
-      "category": "AI Coding",
-      "region": "中国",
-      "score": 81,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Qwen",
-      "sources": [
-        "Qwen"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Qwen",
-          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
-      "tags": [
-        "Qwen",
-        "编程"
-      ],
-      "rank": 45
-    },
-    {
-      "id": 3906363984,
-      "title": "可灵开放 Kling 4.5 Preview 视频模型",
-      "titleEn": "Kling opens Kling 4.5 Preview for video generation",
-      "summary": "新浪科技报道，可灵 AI 于12月14日发布 Kling 4.5 Preview，优先向会员开放体验。",
-      "summaryEn": "Sina Technology reported that Kling AI released Kling 4.5 Preview on December 14, initially prioritizing members.",
-      "change": "新预览支持最长45秒视频及先生成480p样片再制作1080p正片的流程。",
-      "changeEn": "The preview supports videos up to 45 seconds and a workflow from a 480p draft to 1080p output.",
-      "why": "样片流程可能降低创意试错成本，实际定价与生成质量需核验。",
-      "whyEn": "Draft previews may reduce creative experimentation costs, subject to pricing and quality checks.",
-      "watch": "关注正式版开放、会员限制、费用及长视频一致性。",
-      "watchEn": "Watch general release, membership restrictions, pricing and long-video consistency.",
-      "category": "本地AI",
-      "region": "中国",
-      "score": 80,
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-17T23:47:59Z",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceLinks": [
-        {
-          "name": "新浪科技",
-          "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeemcr2595055.shtml",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeemcr2595055.shtml",
-      "tags": [
-        "可灵",
-        "视频"
-      ],
-      "rank": 46
-    },
-    {
-      "id": 3906363964,
-      "title": "Meta 将 Muse 智能体扩展至印度",
-      "titleEn": "Meta expands its Muse agent to India",
-      "summary": "路透社12月16日报道，Meta 将 Muse 智能体引入印度，iPhone 用户可通过应用和 WhatsApp 使用。",
-      "summaryEn": "Reuters reported on December 16 that Meta launched Muse in India for iPhone users through its app and WhatsApp.",
-      "change": "报道指印度版本提供免费与付费档位，Android 版本计划随后推出。",
-      "changeEn": "The report says the Indian launch has free and paid tiers, with Android planned for a later date.",
-      "why": "新地区可用性扩大了个人智能体的覆盖，也使平台接入政策更受关注。",
-      "whyEn": "Availability in another market expands the reach of personal agents and highlights platform access policies.",
-      "watch": "核对 Android 实际上线时间及可用功能、当地价格和隐私设置。",
-      "watchEn": "Verify Android availability, local functionality, pricing and privacy controls.",
-      "category": "产品",
-      "region": "全球",
-      "score": 80,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/",
-      "tags": [
-        "Meta",
-        "印度"
-      ],
-      "rank": 47
+      "rank": 27
     },
     {
       "id": 3906363998,
@@ -1913,7 +1137,7 @@
       ],
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
       "publishedPrecision": "date",
-      "rank": 48
+      "rank": 28
     },
     {
       "id": 3906364002,
@@ -1951,45 +1175,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
       "publishedPrecision": "date",
-      "rank": 49
-    },
-    {
-      "id": 3906363969,
-      "title": "Claude 的 Salesforce 集成正式开放",
-      "titleEn": "Salesforce integration in Claude becomes generally available",
-      "summary": "Anthropic 于12月15日宣布 Salesforce in Claude 面向 Team 和 Enterprise 套餐正式开放。",
-      "summaryEn": "On December 15, Anthropic announced general availability of Salesforce in Claude for Team and Enterprise plans.",
-      "change": "本次正式开放新增面向 Marketing、Revenue Cloud 和 B2B Commerce 的技能。",
-      "changeEn": "The general release adds skills for Marketing, Revenue Cloud and B2B Commerce.",
-      "why": "企业可评估在对话工作流中使用客户业务信息，但仍须核查权限和数据治理。",
-      "whyEn": "Organizations can evaluate customer workflows in conversation while checking permissions and data governance.",
-      "watch": "核实具体连接权限、区域可用性和销售数据更新的审批流程。",
-      "watchEn": "Verify connector permissions, regional availability and approval flows for sales-data updates.",
-      "category": "产品",
-      "region": "全球",
-      "score": 79,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Anthropic",
-      "sources": [
-        "Anthropic"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
-      "tags": [
-        "Anthropic",
-        "Salesforce"
-      ],
-      "rank": 50
+      "rank": 29
     },
     {
       "id": 3906363990,
@@ -2027,45 +1213,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 51
-    },
-    {
-      "id": 3906363971,
-      "title": "Google Gen AI Python SDK 更新实时交互接口",
-      "titleEn": "Google Gen AI Python SDK updates live interactions",
-      "summary": "Google 的 Python Gen AI SDK 于12月16日发布 3.11.0，向公开 SDK 暴露实时交互相关接口。",
-      "summaryEn": "Google released Python Gen AI SDK 3.11.0 on December 16, exposing additional live-interaction interfaces.",
-      "change": "版本新增音频、转录与输入模式接口，并修复 Live API 多说话人语音配置。",
-      "changeEn": "The release exposes audio, transcript and input-mode surfaces and fixes multi-speaker Live API configuration.",
-      "why": "开发者获得实时音频集成的新选项，升级前仍应核对兼容性。",
-      "whyEn": "Developers gain options for real-time audio integration and should check compatibility before upgrading.",
-      "watch": "核验现有实时会话代码、语音配置与多说话人输出兼容性。",
-      "watchEn": "Test existing live sessions, speech configuration and multi-speaker output compatibility.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 78,
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-16T23:49:31Z",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.0",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.0",
-      "tags": [
-        "Google",
-        "SDK"
-      ],
-      "rank": 52
+      "rank": 30
     }
   ]
 }
