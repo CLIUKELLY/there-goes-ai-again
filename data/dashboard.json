@@ -1,35 +1,261 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T23:49:23.377Z",
-  "contentUpdatedAt": "2026-12-24T23:49:23.377Z",
+  "generatedAt": "2026-12-25T23:45:36.310Z",
+  "contentUpdatedAt": "2026-12-25T23:45:36.310Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-24T23:49:23.377Z"
+    "lastSuccessfulAt": "2026-12-25T23:45:36.310Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
     "rawSignals": 9,
-    "events": 30,
-    "chinaRatio": 27,
+    "events": 36,
+    "chinaRatio": 25,
     "highImpact": 0
   },
   "sourceHealth": {
-    "attempted": 5,
-    "healthy": 4,
-    "officialHealthy": 1,
-    "failed": [
-      "腾讯混元更新页：页面无可读取正文"
-    ]
+    "attempted": 6,
+    "healthy": 6,
+    "officialHealthy": 6,
+    "failed": []
   },
   "brief": {
-    "title": "本土模型与智能体工程动态",
+    "title": "研发自动化与模型工程进展",
     "bullets": [
-      "腾讯发布 Hy4.1 flash 并开放模型。",
-      "面壁发布全双工多模态智能体模型。",
-      "Hermes 更新插件 SDK 和电脑操作能力。"
+      "Anthropic 和 OpenAI 更新内部 AI 研发相关报告。",
+      "NVIDIA 发布支持循环推理的 Dory2.0 模型。",
+      "inclusionAI 发布长任务编程工具 Ling-Harness。"
     ]
   },
   "items": [
+    {
+      "id": 3906364015,
+      "title": "Anthropic 公开内部 AI 研发自动化调查",
+      "titleEn": "Anthropic publishes internal AI research automation study",
+      "summary": "Anthropic 12月21日公布内部研究，称11月底约一半 AI 研发工作流处于人类监督、智能体主导执行的阶段。",
+      "summaryEn": "On December 21, Anthropic reported that around half of its AI research workflows were agent-led under human supervision by late November.",
+      "change": "调查按自动化等级区分人类监督与完全自主；公司称没有整个工作流达到完全自主等级。",
+      "changeEn": "The study distinguishes supervised agent-led work from full autonomy and reports no entire workflow at its fully autonomous level.",
+      "why": "这为评估智能体如何改变研发分工提供厂商数据，但方法和结果不一定适用于其他组织。",
+      "whyEn": "The company data illustrates changing research roles, but its methods and results may not generalize to other organizations.",
+      "watch": "关注独立复核、自动化测量方法和其他实验室的可比数据。",
+      "watchEn": "Watch independent review, measurement methodology and comparable reports from other labs.",
+      "category": "研究",
+      "region": "全球",
+      "source": "Anthropic",
+      "sources": [
+        "Anthropic"
+      ],
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "sourceLinks": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-25T23:45:36.310Z",
+      "impact": "关注",
+      "score": 88,
+      "tags": [
+        "RSI",
+        "Agent"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 3906364016,
+      "title": "OpenAI 更新 AI 研发加速与模型能力报告",
+      "titleEn": "OpenAI updates research acceleration and model capability report",
+      "summary": "OpenAI 于12月23日更新研发加速报告，加入七个此前未公开内部模型的能力指标。",
+      "summaryEn": "On December 23, OpenAI updated its research acceleration report with capability measurements for seven previously unpublished internal models.",
+      "change": "更新披露内部使用和能力指标变化，OpenAI 认为这些指标有助讨论 AI 加速研发。",
+      "changeEn": "The update reports changes in internal usage and capability metrics that OpenAI considers relevant to AI research acceleration.",
+      "why": "报告为理解实验室研发趋势提供线索，但公司指标不等于自主递归自我改进已经实现。",
+      "whyEn": "The report offers insight into lab research trends, but company metrics do not establish autonomous recursive self-improvement.",
+      "watch": "关注评测方法披露、外部复现及后续人类监督数据。",
+      "watchEn": "Watch evaluation methods, external replication and future reporting on human oversight.",
+      "category": "研究",
+      "region": "全球",
+      "source": "OpenAI",
+      "sources": [
+        "OpenAI"
+      ],
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/?from=bd_signal",
+      "sourceLinks": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier/?from=bd_signal",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-25T23:45:36.310Z",
+      "impact": "关注",
+      "score": 87,
+      "tags": [
+        "OpenAI",
+        "RSI"
+      ],
+      "rank": 2
+    },
+    {
+      "id": 3906364017,
+      "title": "NVIDIA 开放 Dory2.0 4B 循环语言模型",
+      "titleEn": "NVIDIA releases Dory2.0 4B looped language model",
+      "summary": "NVIDIA 于12月22日发布 Dory2.0 4B，提供 BF16、NVFP4 和 GGUF 模型权重。",
+      "summaryEn": "On December 22, NVIDIA released Dory2.0 4B with model weights in BF16, NVFP4 and GGUF formats.",
+      "change": "模型支持每次请求选择一至四次循环，以调整推理计算量。",
+      "changeEn": "The model supports one to four loops per request to adjust inference compute.",
+      "why": "开发者可评估同一模型在速度与任务质量之间的取舍，厂商评测仍需独立验证。",
+      "whyEn": "Developers can evaluate speed and quality tradeoffs in one model; vendor benchmarks need independent validation.",
+      "watch": "测试不同循环次数的实际延迟、内存占用和任务准确率。",
+      "watchEn": "Test latency, memory use and task accuracy across loop counts.",
+      "category": "算力",
+      "region": "全球",
+      "source": "NVIDIA",
+      "sources": [
+        "NVIDIA"
+      ],
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "sourceLinks": [
+        {
+          "name": "NVIDIA",
+          "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-25T23:45:36.310Z",
+      "impact": "关注",
+      "score": 86,
+      "tags": [
+        "NVIDIA",
+        "推理"
+      ],
+      "rank": 3
+    },
+    {
+      "id": 3906364018,
+      "title": "蚂蚁 inclusionAI 发布 Ling-Harness 编程工具",
+      "titleEn": "Ant Group inclusionAI releases Ling-Harness coding tool",
+      "summary": "inclusionAI 于12月24日发布 Ling-Harness 1.0.0，提供面向长时间任务的终端编程智能体。",
+      "summaryEn": "On December 24, inclusionAI released Ling-Harness 1.0.0, a terminal coding agent for long-running tasks.",
+      "change": "首个公开版本为 macOS、Linux 和 Windows 提供可执行文件。",
+      "changeEn": "The first public release provides executables for macOS, Linux and Windows.",
+      "why": "团队可以评估跨多轮上下文的编码任务，但仍需配置运行环境和权限边界。",
+      "whyEn": "Teams can evaluate coding across long-running contexts while configuring runtime and permission boundaries.",
+      "watch": "检查模型接入、沙箱配置及长任务恢复可靠性。",
+      "watchEn": "Check model connectivity, sandbox configuration and recovery on long tasks.",
+      "category": "AI Coding",
+      "region": "中国",
+      "source": "inclusionAI",
+      "sources": [
+        "inclusionAI"
+      ],
+      "url": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
+      "sourceLinks": [
+        {
+          "name": "inclusionAI",
+          "url": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-25T23:45:36.310Z",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "Agent",
+        "开源"
+      ],
+      "rank": 4
+    },
+    {
+      "id": 3906364019,
+      "title": "Mistral 成立科学研究团队 Discovery",
+      "titleEn": "Mistral launches Discovery scientific research team",
+      "summary": "Mistral 于12月22日宣布成立 Discovery 团队，联合科学家和工程师研究科学发现工具。",
+      "summaryEn": "On December 22, Mistral announced Discovery, a team bringing scientists and engineers together to develop tools for scientific discovery.",
+      "change": "团队计划研究物理世界模拟，并与科研机构及产业伙伴合作。",
+      "changeEn": "The team plans to research physical-world simulation and collaborate with research institutions and industry partners.",
+      "why": "科学软件团队可关注可复用的模拟工具，但具体产品和研究成果仍待发布。",
+      "whyEn": "Scientific software teams can watch for reusable simulation tools, although concrete products and results are still pending.",
+      "watch": "关注首批开源工具、合作成果与可复现实验。",
+      "watchEn": "Watch for the first open tools, partnership outputs and reproducible experiments.",
+      "category": "研究",
+      "region": "全球",
+      "source": "Mistral",
+      "sources": [
+        "Mistral"
+      ],
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "sourceLinks": [
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-25T23:45:36.310Z",
+      "impact": "关注",
+      "score": 84,
+      "tags": [
+        "科研",
+        "Mistral"
+      ],
+      "rank": 5
+    },
+    {
+      "id": 3906364020,
+      "title": "Sakana AI 入选日本物理 AI 研发项目",
+      "titleEn": "Sakana AI selected for Japan physical AI research project",
+      "summary": "Sakana AI 于12月25日宣布入选日本经济产业省和 NEDO 的物理 AI 模型研发项目。",
+      "summaryEn": "On December 25, Sakana AI announced its selection for a Japanese METI and NEDO research project on models for physical AI.",
+      "change": "项目支持面向物理 AI 的模型研发；公告为项目入选消息，并非模型正式发布。",
+      "changeEn": "The project supports model research for physical AI; the announcement concerns selection rather than a model release.",
+      "why": "该项目值得产业团队关注，以了解未来物理 AI 模型与日本产业应用的结合。",
+      "whyEn": "Industry teams can track how future physical AI models connect with Japanese industrial applications.",
+      "watch": "关注项目交付时间、模型发布及可公开验证的实验结果。",
+      "watchEn": "Watch project milestones, model releases and publicly verifiable experimental results.",
+      "category": "研究",
+      "region": "全球",
+      "source": "Sakana AI",
+      "sources": [
+        "Sakana AI"
+      ],
+      "url": "https://sakana.ai/nedo-sawara/",
+      "sourceLinks": [
+        {
+          "name": "Sakana AI",
+          "url": "https://sakana.ai/nedo-sawara/",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-25T23:45:36.310Z",
+      "impact": "关注",
+      "score": 83,
+      "tags": [
+        "日本",
+        "物理AI"
+      ],
+      "rank": 6
+    },
     {
       "id": 3906364011,
       "title": "腾讯发布 Hy4.1 flash 并开放模型",
@@ -66,7 +292,7 @@
         "腾讯",
         "Agent"
       ],
-      "rank": 1
+      "rank": 7
     },
     {
       "id": 3906364012,
@@ -104,7 +330,7 @@
         "多模态",
         "Agent"
       ],
-      "rank": 2
+      "rank": 8
     },
     {
       "id": 3906364013,
@@ -142,7 +368,7 @@
         "开源",
         "SDK"
       ],
-      "rank": 3
+      "rank": 9
     },
     {
       "id": 3906364014,
@@ -180,7 +406,7 @@
         "OpenAI",
         "Agent"
       ],
-      "rank": 4
+      "rank": 10
     },
     {
       "title": "智谱开放 GLM-5.4 模型权重",
@@ -218,7 +444,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 84,
-      "rank": 5
+      "rank": 11
     },
     {
       "title": "METR 评估发现 Anthropic 内部智能体监控缺口",
@@ -256,7 +482,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 83,
-      "rank": 6
+      "rank": 12
     },
     {
       "title": "Mistral 公测 Voxtral 3.1 语音模型系列",
@@ -294,7 +520,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 82,
-      "rank": 7
+      "rank": 13
     },
     {
       "id": 3906364006,
@@ -333,7 +559,7 @@
         "Agent",
         "观点"
       ],
-      "rank": 8
+      "rank": 14
     },
     {
       "id": 3906364007,
@@ -372,7 +598,7 @@
         "数据中心",
         "算力"
       ],
-      "rank": 9
+      "rank": 15
     },
     {
       "id": 3906363999,
@@ -410,7 +636,7 @@
       ],
       "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 10
+      "rank": 16
     },
     {
       "id": 3906364000,
@@ -461,7 +687,7 @@
       ],
       "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 11
+      "rank": 17
     },
     {
       "id": 3906364003,
@@ -499,7 +725,7 @@
       ],
       "url": "https://m.ithome.com/html/1045486.htm",
       "publishedPrecision": "date",
-      "rank": 12
+      "rank": 18
     },
     {
       "id": 3906363985,
@@ -537,7 +763,7 @@
         "Google",
         "API"
       ],
-      "rank": 13
+      "rank": 19
     },
     {
       "id": 3906363991,
@@ -582,7 +808,7 @@
       ],
       "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
       "publishedPrecision": "date",
-      "rank": 14
+      "rank": 20
     },
     {
       "id": 3906363996,
@@ -620,7 +846,7 @@
       ],
       "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
       "publishedPrecision": "date",
-      "rank": 15
+      "rank": 21
     },
     {
       "id": 3906363994,
@@ -664,7 +890,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "publishedPrecision": "date",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 16
+      "rank": 22
     },
     {
       "id": 3906364004,
@@ -702,7 +928,7 @@
       ],
       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "publishedPrecision": "date",
-      "rank": 17
+      "rank": 23
     },
     {
       "id": 3906363986,
@@ -740,7 +966,7 @@
         "Anthropic",
         "研究"
       ],
-      "rank": 18
+      "rank": 24
     },
     {
       "id": 3906363987,
@@ -778,7 +1004,7 @@
         "华为",
         "芯片"
       ],
-      "rank": 19
+      "rank": 25
     },
     {
       "id": 3906363992,
@@ -823,7 +1049,7 @@
       ],
       "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
       "publishedPrecision": "date",
-      "rank": 20
+      "rank": 26
     },
     {
       "id": 3906363995,
@@ -862,7 +1088,7 @@
       "url": "https://openai.com/index/faster-inference-with-etched/",
       "publishedPrecision": "date",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 21
+      "rank": 27
     },
     {
       "id": 3906363997,
@@ -901,7 +1127,7 @@
       ],
       "url": "https://k.sina.com.cn/article_1887344341_707e96d502001z3n6.html",
       "publishedPrecision": "date",
-      "rank": 22
+      "rank": 28
     },
     {
       "id": 3906364001,
@@ -939,7 +1165,7 @@
       ],
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
       "publishedPrecision": "date",
-      "rank": 23
+      "rank": 29
     },
     {
       "id": 3906363993,
@@ -984,7 +1210,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
       "publishedPrecision": "date",
-      "rank": 24
+      "rank": 30
     },
     {
       "id": 3906363988,
@@ -1022,7 +1248,7 @@
         "美光",
         "HBM"
       ],
-      "rank": 25
+      "rank": 31
     },
     {
       "id": 3906363989,
@@ -1060,7 +1286,7 @@
         "Google",
         "Agent"
       ],
-      "rank": 26
+      "rank": 32
     },
     {
       "id": 3906364005,
@@ -1099,7 +1325,7 @@
       ],
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
       "publishedPrecision": "date",
-      "rank": 27
+      "rank": 33
     },
     {
       "id": 3906363998,
@@ -1137,7 +1363,7 @@
       ],
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
       "publishedPrecision": "date",
-      "rank": 28
+      "rank": 34
     },
     {
       "id": 3906364002,
@@ -1175,7 +1401,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
       "publishedPrecision": "date",
-      "rank": 29
+      "rank": 35
     },
     {
       "id": 3906363990,
@@ -1213,7 +1439,7 @@
         "Anthropic",
         "语音"
       ],
-      "rank": 30
+      "rank": 36
     }
   ]
 }
