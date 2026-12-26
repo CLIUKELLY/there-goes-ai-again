@@ -1,33 +1,305 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T23:45:36.310Z",
-  "contentUpdatedAt": "2026-12-25T23:45:36.310Z",
+  "generatedAt": "2026-12-26T23:47:23.964Z",
+  "contentUpdatedAt": "2026-12-26T23:47:23.964Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-25T23:45:36.310Z"
+    "lastSuccessfulAt": "2026-12-26T23:47:23.964Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 9,
-    "events": 36,
-    "chinaRatio": 25,
+    "rawSignals": 10,
+    "events": 32,
+    "chinaRatio": 41,
     "highImpact": 0
   },
   "sourceHealth": {
-    "attempted": 6,
-    "healthy": 6,
-    "officialHealthy": 6,
+    "attempted": 10,
+    "healthy": 10,
+    "officialHealthy": 7,
     "failed": []
   },
   "brief": {
-    "title": "研发自动化与模型工程进展",
+    "title": "编程工具与多模态模型更新",
     "bullets": [
-      "Anthropic 和 OpenAI 更新内部 AI 研发相关报告。",
-      "NVIDIA 发布支持循环推理的 Dory2.0 模型。",
-      "inclusionAI 发布长任务编程工具 Ling-Harness。"
+      "DeepSeek Search API 新增图片搜索功能。",
+      "Dify 和 Qwen Code 更新智能体开发能力。",
+      "商汤与 inclusionAI 发布多模态模型权重。"
     ]
   },
   "items": [
+    {
+      "id": 3906364021,
+      "title": "DeepSeek Search API 增加图片搜索",
+      "titleEn": "DeepSeek Search API adds image search",
+      "summary": "DeepSeek 更新 Search API，支持以文搜图、以图搜图及指定区域检索；IT之家于12月25日报道该更新。",
+      "summaryEn": "DeepSeek added text-to-image and image-to-image search, including region selection, as reported by IT Home on December 25.",
+      "change": "独立 Search API 返回图片及文字结果，官方文档列出每千次成功请求5元。",
+      "changeEn": "The standalone Search API returns image and text results; official documentation lists five yuan per 1,000 successful requests.",
+      "why": "开发者可将图片检索接入智能体，并按请求量估算直接调用成本。",
+      "whyEn": "Developers can add image retrieval to agents and estimate direct-call costs by request volume.",
+      "watch": "测试图片结果质量、临时链接有效期与实际调用费用。",
+      "watchEn": "Test image result quality, temporary link lifetime and actual request charges.",
+      "category": "本地AI",
+      "region": "中国",
+      "source": "DeepSeek",
+      "sources": [
+        "DeepSeek",
+        "IT之家"
+      ],
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/search/",
+      "sourceLinks": [
+        {
+          "name": "DeepSeek",
+          "url": "https://api-docs.deepseek.com/zh-cn/guides/search/",
+          "tier": 1
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/740.htm",
+          "tier": 2
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-26T23:47:23.964Z",
+      "impact": "关注",
+      "score": 88,
+      "tags": [
+        "DeepSeek",
+        "API"
+      ],
+      "rank": 1
+    },
+    {
+      "id": 3906364022,
+      "title": "Dify 1.21.1 支持从编码助手构建应用",
+      "titleEn": "Dify 1.21.1 adds app building from coding assistants",
+      "summary": "Dify 发布1.21.1，测试版插件可连接自托管工作区与 Claude Code 或 Codex 会话。",
+      "summaryEn": "Dify released version 1.21.1 with a beta plugin connecting self-hosted workspaces to Claude Code or Codex sessions.",
+      "change": "版本还新增 MCP 客户端访问范围选择，并提示滚动升级时先更新工作流恢复节点。",
+      "changeEn": "The release also adds MCP client access scoping and warns operators to upgrade workflow resume workers first.",
+      "why": "团队可用编码助手搭建和测试工作流，升级前需核对权限及检查点兼容性。",
+      "whyEn": "Teams can build and test workflows from coding assistants while checking permissions and checkpoint compatibility before upgrading.",
+      "watch": "验证插件登录流程、MCP 权限和升级回滚顺序。",
+      "watchEn": "Verify plugin sign-in, MCP permissions and upgrade and rollback order.",
+      "category": "AI Coding",
+      "region": "全球",
+      "source": "Dify",
+      "sources": [
+        "Dify"
+      ],
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "sourceLinks": [
+        {
+          "name": "Dify",
+          "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-26T23:47:23.964Z",
+      "impact": "关注",
+      "score": 87,
+      "tags": [
+        "Dify",
+        "MCP"
+      ],
+      "rank": 2
+    },
+    {
+      "id": 3906364023,
+      "title": "Qwen Code 0.32.0 更新 Web Shell 与技能路径",
+      "titleEn": "Qwen Code 0.32.0 updates Web Shell and skill paths",
+      "summary": "Qwen Code 发布0.32.0，Web Shell 支持对选定表格行本地绘图，并调整技能加载方式。",
+      "summaryEn": "Qwen Code released version 0.32.0 with local charting for selected table rows and changes to skill loading.",
+      "change": "Serve 不再逐轮复制技能，而从安装路径运行；版本包含兼容性变更。",
+      "changeEn": "Serve now runs skills from installed paths instead of copying them each turn, introducing a compatibility change.",
+      "why": "开发者可以在会话内探索表格，但升级前应检查技能的相对路径和权限。",
+      "whyEn": "Developers can explore tables in-session while checking skill paths and permissions before upgrading.",
+      "watch": "验证现有技能加载、表格图表及升级后的权限行为。",
+      "watchEn": "Verify existing skill loading, table charts and permission behavior after upgrading.",
+      "category": "AI Coding",
+      "region": "中国",
+      "source": "Qwen Code",
+      "sources": [
+        "Qwen Code"
+      ],
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "sourceLinks": [
+        {
+          "name": "Qwen Code",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-26T23:47:23.964Z",
+      "impact": "关注",
+      "score": 86,
+      "tags": [
+        "Qwen",
+        "开发工具"
+      ],
+      "rank": 3
+    },
+    {
+      "id": 3906364024,
+      "title": "inclusionAI 开放 Ling-3.3-flash 多模态权重",
+      "titleEn": "inclusionAI releases Ling-3.3-flash multimodal weights",
+      "summary": "inclusionAI 在 Hugging Face 发布 Ling-3.3-flash，模型卡显示支持文字、图片和视频输入。",
+      "summaryEn": "inclusionAI published Ling-3.3-flash on Hugging Face, with a model card describing text, image and video input support.",
+      "change": "模型采用混合专家架构，总参数5600亿、每 token 激活250亿，提供百万 token 上下文。",
+      "changeEn": "The mixture-of-experts model has 560 billion total parameters, 25 billion active per token and a one-million-token context.",
+      "why": "开发者可评估多模态长上下文任务，但部署显存、许可和独立表现仍需核对。",
+      "whyEn": "Developers can assess long-context multimodal tasks while checking GPU memory, licensing and independent performance.",
+      "watch": "核对权重许可、推理硬件需求和真实任务评测。",
+      "watchEn": "Check weight licensing, inference hardware requirements and real-world task evaluations.",
+      "category": "本地AI",
+      "region": "中国",
+      "source": "inclusionAI",
+      "sources": [
+        "inclusionAI"
+      ],
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "sourceLinks": [
+        {
+          "name": "inclusionAI",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-26T23:47:23.964Z",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "模型",
+        "开放权重"
+      ],
+      "rank": 4
+    },
+    {
+      "id": 3906364025,
+      "title": "商汤开放 SenseNova Decision 4B 及量化版本",
+      "titleEn": "SenseTime releases SenseNova Decision 4B and quantized variants",
+      "summary": "商汤模型卡显示，SenseNova Decision 4B 于12月23日发布，24日增加 GGUF 量化版本。",
+      "summaryEn": "SenseTime's model card says SenseNova Decision 4B was released on December 23, followed by quantized GGUF variants on December 24.",
+      "change": "模型接受文字、图像和视频输入，可输出选项概率、图像坐标或视频时间范围。",
+      "changeEn": "The model accepts text, images and video and can output option probabilities, image coordinates or video time spans.",
+      "why": "结构化输出适合评估任务路由与视觉定位，但置信度和现场准确率需验证。",
+      "whyEn": "Structured outputs can support task routing and visual localization, subject to confidence and accuracy validation.",
+      "watch": "测试量化版本的硬件需求、定位准确率和概率校准。",
+      "watchEn": "Test hardware requirements, localization accuracy and probability calibration for quantized variants.",
+      "category": "本地AI",
+      "region": "中国",
+      "source": "SenseTime",
+      "sources": [
+        "SenseTime"
+      ],
+      "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+      "sourceLinks": [
+        {
+          "name": "SenseTime",
+          "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+          "tier": 1
+        }
+      ],
+      "verification": "官方一手",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-26T23:47:23.964Z",
+      "impact": "关注",
+      "score": 84,
+      "tags": [
+        "多模态",
+        "部署"
+      ],
+      "rank": 5
+    },
+    {
+      "id": 3906364026,
+      "title": "范式智能发布端侧机器人规划模型 Phai-E1",
+      "titleEn": "Phancy releases Phai-E1 on-device robot planner",
+      "summary": "Pandaily 于12月25日报道，范式智能开放4B机器人规划模型 Phai-E1，可与 PhanthyMotus 框架结合。",
+      "summaryEn": "On December 25, Pandaily reported that Phancy released Phai-E1, a 4B robot planning model for its PhanthyMotus framework.",
+      "change": "模型负责规划与结构化工具调用，下游执行器负责动作控制；权重可下载。",
+      "changeEn": "The model handles planning and structured tool calls while downstream executors control actions; weights are downloadable.",
+      "why": "本地规划可减少对联网的依赖，但真实机器人部署需要独立测试和安全防护。",
+      "whyEn": "Local planning may reduce network dependence, while real robot deployment needs independent tests and safeguards.",
+      "watch": "核对权重许可、机器人兼容性及真实场景安全评估。",
+      "watchEn": "Check the weight license, robot compatibility and real-world safety assessments.",
+      "category": "本地AI",
+      "region": "中国",
+      "source": "Pandaily",
+      "sources": [
+        "Pandaily"
+      ],
+      "url": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source",
+      "sourceLinks": [
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-26T23:47:23.964Z",
+      "impact": "关注",
+      "score": 83,
+      "tags": [
+        "机器人",
+        "开源"
+      ],
+      "rank": 6
+    },
+    {
+      "id": 3906364027,
+      "title": "Mistral 更新 Vibe 编程智能体运行框架",
+      "titleEn": "Mistral updates its Vibe coding agent harness",
+      "summary": "AICoder 报道 Mistral 更新 Vibe 编程智能体框架，并公布基于 Mistral 5 的编码评测变化。",
+      "summaryEn": "AICoder reported an update to Mistral's Vibe coding agent harness and published coding evaluation changes for Mistral 5.",
+      "change": "报道指模型权重不变，框架更新后评测分数提高；相关数字需独立核验。",
+      "changeEn": "The report says benchmark scores rose after the harness update without weight changes; the figures need independent verification.",
+      "why": "开发团队可比较不同运行框架对同一模型编码任务的影响。",
+      "whyEn": "Development teams can compare how different harnesses affect coding tasks for the same model.",
+      "watch": "在自有代码库验证成功率、成本和版本配置。",
+      "watchEn": "Measure task success, cost and version configuration on representative repositories.",
+      "category": "AI Coding",
+      "region": "全球",
+      "source": "AICoder",
+      "sources": [
+        "AICoder"
+      ],
+      "url": "https://aicoder.com/news/news-20261224-mistral-vibe-harness-upgrade-coding-agent-index",
+      "sourceLinks": [
+        {
+          "name": "AICoder",
+          "url": "https://aicoder.com/news/news-20261224-mistral-vibe-harness-upgrade-coding-agent-index",
+          "tier": 2
+        }
+      ],
+      "verification": "单一来源",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-26T23:47:23.964Z",
+      "impact": "关注",
+      "score": 82,
+      "tags": [
+        "Mistral",
+        "Agent"
+      ],
+      "rank": 7
+    },
     {
       "id": 3906364015,
       "title": "Anthropic 公开内部 AI 研发自动化调查",
@@ -64,7 +336,7 @@
         "RSI",
         "Agent"
       ],
-      "rank": 1
+      "rank": 8
     },
     {
       "id": 3906364016,
@@ -102,7 +374,7 @@
         "OpenAI",
         "RSI"
       ],
-      "rank": 2
+      "rank": 9
     },
     {
       "id": 3906364017,
@@ -140,7 +412,7 @@
         "NVIDIA",
         "推理"
       ],
-      "rank": 3
+      "rank": 10
     },
     {
       "id": 3906364018,
@@ -178,7 +450,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 4
+      "rank": 11
     },
     {
       "id": 3906364019,
@@ -216,7 +488,7 @@
         "科研",
         "Mistral"
       ],
-      "rank": 5
+      "rank": 12
     },
     {
       "id": 3906364020,
@@ -254,7 +526,7 @@
         "日本",
         "物理AI"
       ],
-      "rank": 6
+      "rank": 13
     },
     {
       "id": 3906364011,
@@ -292,7 +564,7 @@
         "腾讯",
         "Agent"
       ],
-      "rank": 7
+      "rank": 14
     },
     {
       "id": 3906364012,
@@ -330,7 +602,7 @@
         "多模态",
         "Agent"
       ],
-      "rank": 8
+      "rank": 15
     },
     {
       "id": 3906364013,
@@ -368,7 +640,7 @@
         "开源",
         "SDK"
       ],
-      "rank": 9
+      "rank": 16
     },
     {
       "id": 3906364014,
@@ -406,7 +678,7 @@
         "OpenAI",
         "Agent"
       ],
-      "rank": 10
+      "rank": 17
     },
     {
       "title": "智谱开放 GLM-5.4 模型权重",
@@ -444,7 +716,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 84,
-      "rank": 11
+      "rank": 18
     },
     {
       "title": "METR 评估发现 Anthropic 内部智能体监控缺口",
@@ -482,7 +754,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 83,
-      "rank": 12
+      "rank": 19
     },
     {
       "title": "Mistral 公测 Voxtral 3.1 语音模型系列",
@@ -520,7 +792,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 82,
-      "rank": 13
+      "rank": 20
     },
     {
       "id": 3906364006,
@@ -559,7 +831,7 @@
         "Agent",
         "观点"
       ],
-      "rank": 14
+      "rank": 21
     },
     {
       "id": 3906364007,
@@ -598,7 +870,7 @@
         "数据中心",
         "算力"
       ],
-      "rank": 15
+      "rank": 22
     },
     {
       "id": 3906363999,
@@ -636,7 +908,7 @@
       ],
       "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 16
+      "rank": 23
     },
     {
       "id": 3906364000,
@@ -687,7 +959,7 @@
       ],
       "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 17
+      "rank": 24
     },
     {
       "id": 3906364003,
@@ -725,90 +997,7 @@
       ],
       "url": "https://m.ithome.com/html/1045486.htm",
       "publishedPrecision": "date",
-      "rank": 18
-    },
-    {
-      "id": 3906363985,
-      "title": "Google 推出面向高频任务的 Gemini Helium",
-      "titleEn": "Google introduces Gemini Helium for high-volume work",
-      "summary": "Google 于12月18日推出 Gemini Helium，开始在 Gemini API、AI Studio 和 Gemini 应用等渠道开放。",
-      "summaryEn": "On December 18, Google introduced Gemini Helium across the Gemini API, AI Studio and Gemini app.",
-      "change": "该模型标价每百万输入 token 1.50 美元、输出 7.50 美元，支持100万 token 上下文。",
-      "changeEn": "The model is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a one-million-token context.",
-      "why": "开发者可比较其在高频编码和智能体工作负载中的成本与速度，厂商性能数据仍需独立核验。",
-      "whyEn": "Developers can compare costs and speed for coding and agent workloads; vendor performance claims need independent testing.",
-      "watch": "验证实际延迟、任务完成率和不同套餐的可用范围。",
-      "watchEn": "Verify real-world latency, task completion and access across plans.",
-      "category": "模型",
-      "region": "全球",
-      "score": 90,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-18T23:47:49Z",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "tags": [
-        "Google",
-        "API"
-      ],
-      "rank": 19
-    },
-    {
-      "id": 3906363991,
-      "title": "OpenAI 发布支持实时视频的 GPT-Live-1.2",
-      "titleEn": "OpenAI adds live video to GPT-Live-1.2",
-      "summary": "OpenAI 于12月18日发布 GPT-Live-1.2，付费 ChatGPT 用户可在手机端使用实时视频及屏幕共享，开发者可通过 API 接入。",
-      "summaryEn": "On December 18, OpenAI launched GPT-Live-1.2, bringing mobile live video to paid ChatGPT users and developers via its API.",
-      "change": "该语音模型在同时听说的基础上新增实时视频输入；Free 和 Go 使用仅支持音频的 Quip。",
-      "changeEn": "The voice model adds live video to simultaneous listening and speaking; Free and Go use the audio-only Quip model.",
-      "why": "开发者可探索结合画面和语音的实时指导，但实际表现及使用成本仍需验证。",
-      "whyEn": "Developers can explore guidance that combines video and voice, although reliability and cost still need testing.",
-      "watch": "检查不同地区的使用限额、API 定价，以及快速动作和小字识别表现。",
-      "watchEn": "Check regional usage limits, API pricing, and accuracy on fast motion and small text.",
-      "category": "模型",
-      "score": 89,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "sourceLinks": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
-          "tier": 1
-        },
-        {
-          "name": "OpenAI Safety",
-          "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
-          "tier": 1
-        }
-      ],
-      "tags": [
-        "OpenAI",
-        "语音",
-        "视频"
-      ],
-      "firstSeenAt": "2026-12-18T23:52:41Z",
-      "region": "全球",
-      "impact": "关注",
-      "verification": "官方一手",
-      "source": "OpenAI",
-      "sources": [
-        "OpenAI",
-        "OpenAI Safety"
-      ],
-      "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/",
-      "publishedPrecision": "date",
-      "rank": 20
+      "rank": 25
     },
     {
       "id": 3906363996,
@@ -846,51 +1035,7 @@
       ],
       "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
       "publishedPrecision": "date",
-      "rank": 21
-    },
-    {
-      "id": 3906363994,
-      "title": "Anthropic 宣布扩大 Claude 对 AI 研究的限制",
-      "titleEn": "Anthropic expands safeguards on AI research",
-      "summary": "Anthropic 于12月18日表示，下一代 Opus 将限制大语言模型预训练研究，并对公开模型的相关能力增长采取训练措施。",
-      "summaryEn": "On December 18, Anthropic said its next Opus model will restrict LLM pretraining research and described training measures for public models.",
-      "change": "公司表示受限请求在其应用中将回退至较早模型，API 开发者可以选择启用回退。",
-      "changeEn": "The company says blocked requests will fall back to an earlier model in its apps, with API developers able to opt in.",
-      "why": "研究团队需要评估模型选择和研究工作流可能受到的限制；公司也承认可能出现误拦截。",
-      "whyEn": "Research teams may need to reassess model choices and workflows; the company acknowledges possible false positives.",
-      "watch": "观察下一代模型发布时的具体限制、误拦截率与 API 回退实现。",
-      "watchEn": "Check the scope of restrictions, false positives and API fallback when the next model launches.",
-      "category": "安全",
-      "score": 87,
-      "sourceLinks": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "tier": 1
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
-          "tier": 2
-        }
-      ],
-      "tags": [
-        "Anthropic",
-        "模型安全"
-      ],
-      "firstSeenAt": "2026-12-19T23:44:06Z",
-      "region": "全球",
-      "impact": "关注",
-      "verification": "官方一手",
-      "source": "Anthropic",
-      "sources": [
-        "Anthropic",
-        "Reuters"
-      ],
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "publishedPrecision": "date",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "rank": 22
+      "rank": 26
     },
     {
       "id": 3906364004,
@@ -928,166 +1073,6 @@
       ],
       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "publishedPrecision": "date",
-      "rank": 23
-    },
-    {
-      "id": 3906363986,
-      "title": "Anthropic 公布生物学猜想目录与验证资助",
-      "titleEn": "Anthropic opens biology conjecture catalog and grants",
-      "summary": "Anthropic 于12月17日公布 Claude Conjectures 目录，并设立最高1亿美元的研究资助计划。",
-      "summaryEn": "On December 17, Anthropic published Claude Conjectures and announced up to $100 million in research grants.",
-      "change": "目录汇集数百个由研究人员和 Claude 智能体整理的候选猜想，尚需实验验证。",
-      "changeEn": "The catalog contains hundreds of candidate conjectures developed by researchers and Claude agents that still require experimental validation.",
-      "why": "公开候选与证据可供研究团队筛选实验方向，不能把猜想等同于已确认发现。",
-      "whyEn": "Public candidates and evidence may help labs select experiments, but conjectures are not established discoveries.",
-      "watch": "关注独立实验结果、失败案例以及资助项目的公开进展。",
-      "watchEn": "Watch independent experiments, negative results and reporting by funded projects.",
-      "category": "研究",
-      "region": "全球",
-      "score": 85,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-18T23:47:49Z",
-      "source": "Anthropic",
-      "sources": [
-        "Anthropic"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/conjectures",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://www.anthropic.com/conjectures",
-      "tags": [
-        "Anthropic",
-        "研究"
-      ],
-      "rank": 24
-    },
-    {
-      "id": 3906363987,
-      "title": "路透称华为拟扩大 AI 芯片产量但受内存约束",
-      "titleEn": "Reuters reports Huawei AI chip target faces memory constraints",
-      "summary": "路透社12月18日援引知情人士报道，华为设定2027年超过200万颗 AI 芯片目标，但面临高带宽内存短缺。",
-      "summaryEn": "Reuters reported on December 18, citing sources, that Huawei targets over two million AI chips in 2027 but faces high-bandwidth memory shortages.",
-      "change": "报道称产量目标依赖制造进展与内存供应，华为未回应路透社的置评请求。",
-      "changeEn": "The report says the target depends on manufacturing and memory supplies; Huawei did not respond to Reuters' request for comment.",
-      "why": "供应链约束可能影响国产算力采购与部署节奏，报道中的目标并非已完成产量。",
-      "whyEn": "Supply constraints could affect domestic AI deployment and procurement; the reported target is not completed output.",
-      "watch": "跟踪华为正式披露的交付数量、内存供应和制造进度。",
-      "watchEn": "Track Huawei's disclosed deliveries, memory supplies and manufacturing progress.",
-      "category": "算力",
-      "region": "中国",
-      "score": 85,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-18T23:47:49Z",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
-      "tags": [
-        "华为",
-        "芯片"
-      ],
-      "rank": 25
-    },
-    {
-      "id": 3906363992,
-      "title": "Perplexity 推出跨设备编程智能体",
-      "titleEn": "Perplexity launches a cross-device coding agent",
-      "summary": "Perplexity 发布面向 Pro 和 Max 用户的编程智能体，可通过 Mac 应用及 macOS、Linux 命令行使用。",
-      "summaryEn": "Perplexity launched a coding agent for Pro and Max users through its Mac app and macOS and Linux CLI.",
-      "change": "用户可在同一任务中切换模型，并将工作分配给本地设备或远程 Linux 服务器。",
-      "changeEn": "Users can switch models within a task and assign work to local devices or remote Linux servers.",
-      "why": "跨模型与跨设备执行有望减少切换工具时的上下文迁移，但团队仍需评估凭据与权限管理。",
-      "whyEn": "Cross-model and cross-device execution may reduce context switching, but teams must assess credential and permission controls.",
-      "watch": "验证远程任务断线恢复、模型切换后的上下文保留和套餐用量限制。",
-      "watchEn": "Test remote-task recovery, context retention across models and plan usage limits.",
-      "category": "AI Coding",
-      "score": 84,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "sourceLinks": [
-        {
-          "name": "Perplexity",
-          "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
-          "tier": 1
-        },
-        {
-          "name": "TestingCatalog",
-          "url": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/",
-          "tier": 2
-        }
-      ],
-      "tags": [
-        "Perplexity",
-        "Agent",
-        "Coding"
-      ],
-      "firstSeenAt": "2026-12-18T23:52:41Z",
-      "region": "全球",
-      "impact": "关注",
-      "verification": "官方一手",
-      "source": "Perplexity",
-      "sources": [
-        "Perplexity",
-        "TestingCatalog"
-      ],
-      "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
-      "publishedPrecision": "date",
-      "rank": 26
-    },
-    {
-      "id": 3906363995,
-      "title": "OpenAI 展示与 Etched 合作的推理内核优化",
-      "titleEn": "OpenAI reports inference kernel work with Etched",
-      "summary": "OpenAI 于12月18日介绍与芯片公司 Etched 的合作，称其模型在该公司硬件上编写并优化了推理内核。",
-      "summaryEn": "On December 18, OpenAI described work with chip company Etched using its models to write and optimize inference kernels.",
-      "change": "OpenAI 称一次 Kimi K3 内核实验在28小时内达到估算性能上限的97%；该结果为公司提供的实验数据。",
-      "changeEn": "OpenAI says one Kimi K3 kernel reached 97% of its estimated performance ceiling in 28 hours; this is a company-reported result.",
-      "why": "如果结果能够复现，模型辅助内核开发可能缩短新硬件的软件适配时间。",
-      "whyEn": "If reproduced, model-assisted kernel development could shorten software adaptation for new hardware.",
-      "watch": "等待独立复现，并比较实际工作负载成本、正确性与硬件可用性。",
-      "watchEn": "Look for independent replication and compare workload cost, correctness and hardware availability.",
-      "category": "算力",
-      "score": 84,
-      "sourceLinks": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/faster-inference-with-etched/",
-          "tier": 1
-        }
-      ],
-      "tags": [
-        "OpenAI",
-        "推理",
-        "芯片"
-      ],
-      "firstSeenAt": "2026-12-19T23:44:06Z",
-      "region": "全球",
-      "impact": "关注",
-      "verification": "官方一手",
-      "source": "OpenAI",
-      "sources": [
-        "OpenAI"
-      ],
-      "url": "https://openai.com/index/faster-inference-with-etched/",
-      "publishedPrecision": "date",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
       "rank": 27
     },
     {
@@ -1168,127 +1153,6 @@
       "rank": 29
     },
     {
-      "id": 3906363993,
-      "title": "MCP 参考服务器发布安全修复版本",
-      "titleEn": "MCP reference servers publish security fixes",
-      "summary": "MCP 参考服务器 v2.9.0 更新了文件系统和 Git 服务，修复长文本处理及远程配置相关问题。",
-      "summaryEn": "MCP reference servers v2.9.0 updated the filesystem and Git servers to address long-file processing and remote configuration issues.",
-      "change": "文件系统服务器修复长行造成的 CPU 占用，Git 服务器修复部分远程配置可能向模型暴露命令行的问题。",
-      "changeEn": "The filesystem server fixes excessive CPU use on long lines, while the Git server prevents some remote commands from being exposed to a model.",
-      "why": "使用这些参考服务器的团队可检查受影响版本并安排升级，以降低服务中断和凭据泄露风险。",
-      "whyEn": "Teams using these reference servers can review affected versions and upgrade to reduce disruption and credential exposure risks.",
-      "watch": "核对 npm 与 PyPI 的实际安装版本，并验证升级后的现有工作流。",
-      "watchEn": "Check installed npm and PyPI versions and verify existing workflows after upgrading.",
-      "category": "安全",
-      "score": 83,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "sourceLinks": [
-        {
-          "name": "Model Context Protocol",
-          "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
-          "tier": 1
-        },
-        {
-          "name": "PyPI",
-          "url": "https://pypi.org/project/mcp-server-git/2026.12.18/",
-          "tier": 1
-        }
-      ],
-      "tags": [
-        "MCP",
-        "安全",
-        "开发工具"
-      ],
-      "firstSeenAt": "2026-12-18T23:52:41Z",
-      "region": "全球",
-      "impact": "关注",
-      "verification": "官方一手",
-      "source": "Model Context Protocol",
-      "sources": [
-        "Model Context Protocol",
-        "PyPI"
-      ],
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0",
-      "publishedPrecision": "date",
-      "rank": 30
-    },
-    {
-      "id": 3906363988,
-      "title": "美光计划在纽约建设高带宽内存封装设施",
-      "titleEn": "Micron plans high-bandwidth memory packaging in New York",
-      "summary": "路透社12月17日报道，美光计划投资250亿美元在纽约建设高带宽内存先进封装设施。",
-      "summaryEn": "Reuters reported on December 17 that Micron plans a $25 billion advanced packaging facility for high-bandwidth memory in New York.",
-      "change": "公司表示新设施预计2031年开始生产，并计划先建立试点产线。",
-      "changeEn": "Micron says the new facility is expected to begin production in 2031, with a pilot line planned earlier.",
-      "why": "新封装产能可能改善长期 AI 内存供应，但短期供给不会立即增加。",
-      "whyEn": "The packaging capacity could improve long-term AI memory supply, but will not immediately increase near-term output.",
-      "watch": "跟踪试点产线、建设审批及2031年量产计划。",
-      "watchEn": "Track pilot-line progress, construction approvals and the 2031 production plan.",
-      "category": "算力",
-      "region": "全球",
-      "score": 82,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-18T23:47:49Z",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
-      "tags": [
-        "美光",
-        "HBM"
-      ],
-      "rank": 31
-    },
-    {
-      "id": 3906363989,
-      "title": "Google ADK Python 更新智能体路由和 MCP 导出",
-      "titleEn": "Google ADK Python updates routing and MCP export",
-      "summary": "Google 的 ADK Python 于12月17日发布 2.17.0，增加智能体分类路由与 MCP 导出能力。",
-      "summaryEn": "Google released ADK Python 2.17.0 on December 17, adding agent classification routing and MCP export capabilities.",
-      "change": "该版本支持批量分类问题、将完整 App 导出为 MCP 服务，并更新实时会话上下文。",
-      "changeEn": "The release supports batched classification, exporting full Apps as MCP servers and updating live session context.",
-      "why": "开发者可减少自建接口工作，但升级时需检查既有工具与实时会话的兼容性。",
-      "whyEn": "Developers may reduce integration work but should check existing tools and live-session compatibility when upgrading.",
-      "watch": "测试 MCP 输出、路由准确性和无需重连更新上下文的行为。",
-      "watchEn": "Test MCP outputs, routing accuracy and context updates without reconnecting.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 82,
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-18T23:47:49Z",
-      "source": "Google",
-      "sources": [
-        "Google"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Google",
-          "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "impact": "关注",
-      "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
-      "tags": [
-        "Google",
-        "Agent"
-      ],
-      "rank": 32
-    },
-    {
       "id": 3906364005,
       "title": "OpenAI Agents Python SDK 0.29.0 增加 A2A 执行器",
       "titleEn": "OpenAI Agents Python SDK 0.29.0 adds A2A executor",
@@ -1325,7 +1189,7 @@
       ],
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
       "publishedPrecision": "date",
-      "rank": 33
+      "rank": 30
     },
     {
       "id": 3906363998,
@@ -1363,7 +1227,7 @@
       ],
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
       "publishedPrecision": "date",
-      "rank": 34
+      "rank": 31
     },
     {
       "id": 3906364002,
@@ -1401,45 +1265,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
       "publishedPrecision": "date",
-      "rank": 35
-    },
-    {
-      "id": 3906363990,
-      "title": "Claude 桌面端增加语音输入和翻译功能",
-      "titleEn": "Claude expands desktop dictation and voice translation",
-      "summary": "据 Indian Express 12月18日报道，Anthropic 宣布 Claude 新增桌面语音输入与移动端实时翻译。",
-      "summaryEn": "The Indian Express reported on December 18 that Anthropic added desktop dictation and mobile live translation to Claude.",
-      "change": "Quick Write 可在桌面应用中通过语音输入文字，语音模式也扩展语言支持。",
-      "changeEn": "Quick Write lets users dictate text in desktop applications, and voice mode adds broader language support.",
-      "why": "跨应用听写为写作提供新入口，识别效果与权限管理仍需实际测试。",
-      "whyEn": "Cross-app dictation offers another writing workflow, subject to recognition and permission testing.",
-      "watch": "核对支持的操作系统、语言、套餐和语音数据设置。",
-      "watchEn": "Check supported operating systems, languages, plans and voice-data settings.",
-      "category": "产品",
-      "region": "全球",
-      "score": 78,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-18T23:47:49Z",
-      "source": "The Indian Express",
-      "sources": [
-        "The Indian Express"
-      ],
-      "sourceLinks": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-makes-claude-more-useful-with-voice-commands-and-multilingual-support-11010771/",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "impact": "关注",
-      "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-makes-claude-more-useful-with-voice-commands-and-multilingual-support-11010771/",
-      "tags": [
-        "Anthropic",
-        "语音"
-      ],
-      "rank": 36
+      "rank": 32
     }
   ]
 }
