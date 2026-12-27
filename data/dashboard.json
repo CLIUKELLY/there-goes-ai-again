@@ -1,33 +1,209 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T23:47:23.964Z",
-  "contentUpdatedAt": "2026-12-26T23:47:23.964Z",
+  "generatedAt": "2026-12-27T23:44:53.161Z",
+  "contentUpdatedAt": "2026-12-27T23:44:53.161Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-26T23:47:23.964Z"
+    "lastSuccessfulAt": "2026-12-27T23:44:53.161Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
     "rawSignals": 10,
-    "events": 32,
-    "chinaRatio": 41,
-    "highImpact": 0
+    "events": 36,
+    "chinaRatio": 39,
+    "highImpact": 1
   },
   "sourceHealth": {
-    "attempted": 10,
-    "healthy": 10,
-    "officialHealthy": 7,
+    "attempted": 15,
+    "healthy": 15,
+    "officialHealthy": 6,
     "failed": []
   },
   "brief": {
-    "title": "编程工具与多模态模型更新",
+    "title": "AI 算力、模型路由与部署更新",
     "bullets": [
-      "DeepSeek Search API 新增图片搜索功能。",
-      "Dify 和 Qwen Code 更新智能体开发能力。",
-      "商汤与 inclusionAI 发布多模态模型权重。"
+      "SK hynix 宣布提前量产 HBM4E，首批用于客户验证。",
+      "Vercel 公测自动模型路由，开发者需核算路由费用。",
+      "OpenMOSS 开放机器人模型，Antigravity 扩展远程部署。"
     ]
   },
   "items": [
+    {
+      "title": "SK hynix 提前量产 8 层 HBM4E，面向客户验证",
+      "titleEn": "SK hynix starts production of 8-high HBM4E for customer qualification",
+      "summary": "SK hynix 12月27日宣布提前量产32GB、8层 HBM4E，首批生产级器件供全球客户验证；大规模交付时间未公布。",
+      "summaryEn": "On December 27, SK hynix announced early production of 32 GB eight-high HBM4E, with production-grade units for customer qualification; large-scale delivery timing remains undisclosed.",
+      "change": "公司称单引脚速度超过16Gbps，相比 HBM4 能效提升超过20%；路透引述分析师称现阶段主要面向商业样品。",
+      "changeEn": "The company claims over 16 Gbps per pin and more than 20% better power efficiency than HBM4; an analyst told Reuters the initial output appears aimed at commercial samples.",
+      "why": "更高带宽内存可能影响下一代 AI 加速器的系统设计和能耗，但量产公告不等于客户已完成验证。",
+      "whyEn": "Higher-bandwidth memory could affect next-generation AI accelerator design and energy use, but a production announcement does not mean customers have completed qualification.",
+      "watch": "关注客户验证结果、实际大规模出货时间和独立系统能效数据。",
+      "watchEn": "Watch for customer qualification results, volume shipment timing, and independent system-level efficiency measurements.",
+      "category": "算力",
+      "region": "全球",
+      "impact": "高影响",
+      "score": 92,
+      "source": "SK hynix",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "sourceLinks": [
+        {
+          "name": "SK hynix",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "tier": 1
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "tags": [
+        "HBM4E",
+        "AI芯片"
+      ],
+      "id": 3906364028,
+      "firstSeenAt": "2026-12-27T23:44:53.161Z",
+      "sources": [
+        "SK hynix",
+        "Reuters"
+      ],
+      "verification": "多源核验",
+      "rank": 1
+    },
+    {
+      "title": "Vercel 公测 AI Gateway 自动模型路由",
+      "titleEn": "Vercel opens AI Gateway automatic model routing beta",
+      "summary": "Vercel 12月26日开放 AI Gateway 的 Auto Routing 公测，开发者可用 vercel/auto 按请求难度选择模型。",
+      "summaryEn": "On December 26, Vercel opened its AI Gateway Auto Routing public beta, letting developers use vercel/auto to select a model according to request difficulty.",
+      "change": "路由器结合难度和缓存成本选模型，支持 AI SDK 6 及 OpenAI、Anthropic 接口；暂不支持自带密钥。",
+      "changeEn": "The router considers difficulty and cache costs and supports AI SDK 6 and OpenAI and Anthropic interfaces; bring-your-own-key is not supported.",
+      "why": "开发者可减少手动选型工作，但仍需衡量路由决策调用和目标模型的实际费用。",
+      "whyEn": "Developers can reduce manual model selection, but must still measure the cost of decision calls and the selected models.",
+      "watch": "比较真实任务质量、缓存命中率及决策调用带来的费用变化。",
+      "watchEn": "Compare real-task quality, cache hit rates, and the cost added by decision calls.",
+      "category": "算力",
+      "region": "全球",
+      "impact": "关注",
+      "score": 85,
+      "source": "Vercel",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "sourceLinks": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+          "tier": 1
+        },
+        {
+          "name": "Vercel Docs",
+          "url": "https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing",
+          "tier": 1
+        }
+      ],
+      "publishedAt": "2026-12-26T23:44:00.000Z",
+      "publishedPrecision": "datetime",
+      "tags": [
+        "路由",
+        "API"
+      ],
+      "id": 3906364029,
+      "firstSeenAt": "2026-12-27T23:44:53.161Z",
+      "sources": [
+        "Vercel",
+        "Vercel Docs"
+      ],
+      "verification": "官方一手",
+      "rank": 2
+    },
+    {
+      "title": "OpenMOSS 开放 ETA-RL-27B 机器人智能体权重",
+      "titleEn": "OpenMOSS releases ETA-RL-27B embodied agent weights",
+      "summary": "OpenMOSS 于12月26日前后开放 ETA-RL-27B 权重，开发者可下载 BF16 模型用于机器人操作研究。",
+      "summaryEn": "OpenMOSS released ETA-RL-27B weights around December 26, making the BF16 model downloadable for robotic manipulation research.",
+      "change": "27B 模型接收多视角图像与机器人状态，经可验证强化学习训练，支持 MCP 控制接口和可选机器人 SDK。",
+      "changeEn": "The 27B model takes multiview images and robot state, was trained with verifiable reinforcement learning, and supports an MCP control interface and an optional robot SDK.",
+      "why": "开放权重方便研究者复现长时序操作任务；模型卡中的仿真结果不能直接视为实体机器人表现。",
+      "whyEn": "Open weights let researchers reproduce long-horizon manipulation experiments; simulated results in the model card do not establish physical-robot performance.",
+      "watch": "核查实体机器人成功率、部署硬件需求和不同控制环境的复现结果。",
+      "watchEn": "Check physical-robot success rates, deployment hardware needs, and reproduction across control environments.",
+      "category": "开源",
+      "region": "中国",
+      "impact": "关注",
+      "score": 84,
+      "source": "OpenMOSS",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+      "sourceLinks": [
+        {
+          "name": "OpenMOSS",
+          "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+          "tier": 1
+        },
+        {
+          "name": "AF",
+          "url": "https://af.net/realtime/openmoss-releases-open-weight-27b-embodied-agent-eta-rl-27b/",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "tags": [
+        "机器人",
+        "开放权重"
+      ],
+      "id": 3906364030,
+      "firstSeenAt": "2026-12-27T23:44:53.161Z",
+      "sources": [
+        "OpenMOSS",
+        "AF"
+      ],
+      "verification": "官方一手",
+      "rank": 3
+    },
+    {
+      "title": "Google Antigravity 支持远程智能体部署完整应用",
+      "titleEn": "Google Antigravity adds full-stack deployment from remote agents",
+      "summary": "Google 12月26日宣布 Antigravity 远程智能体可将应用部署到 Cloud Run，并生成可分享的网址。",
+      "summaryEn": "On December 26, Google announced that Antigravity remote agents can deploy applications to Cloud Run and return a shareable URL.",
+      "change": "部署流程可配置托管、Firestore 数据库与登录；符合条件的个人订阅账户可在 Starter Tier 内使用有限免费额度。",
+      "changeEn": "The deployment flow can configure hosting, a Firestore database, and sign-in; eligible personal subscribers can use a limited free Starter Tier.",
+      "why": "原型开发者能够从智能体会话走到可访问应用，正式使用仍需评估权限和云资源费用。",
+      "whyEn": "Prototype developers can move from an agent session to an accessible app, while production use still requires permission and cloud-cost checks.",
+      "watch": "核实免费额度、项目权限及超出额度后的 Cloud Run 计费。",
+      "watchEn": "Verify free-tier limits, project permissions, and Cloud Run charges after the allowance is exceeded.",
+      "category": "AI Coding",
+      "region": "全球",
+      "impact": "关注",
+      "score": 84,
+      "source": "Google Antigravity",
+      "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+      "sourceLinks": [
+        {
+          "name": "Google Antigravity",
+          "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+          "tier": 1
+        },
+        {
+          "name": "Advance Intelligence",
+          "url": "https://www.advanceintelligence.ai/2026-12-26",
+          "tier": 2
+        }
+      ],
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "tags": [
+        "Agent",
+        "部署"
+      ],
+      "id": 3906364031,
+      "firstSeenAt": "2026-12-27T23:44:53.161Z",
+      "sources": [
+        "Google Antigravity",
+        "Advance Intelligence"
+      ],
+      "verification": "多源核验",
+      "rank": 4
+    },
     {
       "id": 3906364021,
       "title": "DeepSeek Search API 增加图片搜索",
@@ -70,7 +246,7 @@
         "DeepSeek",
         "API"
       ],
-      "rank": 1
+      "rank": 5
     },
     {
       "id": 3906364022,
@@ -108,7 +284,7 @@
         "Dify",
         "MCP"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "id": 3906364023,
@@ -146,7 +322,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "id": 3906364024,
@@ -184,7 +360,7 @@
         "模型",
         "开放权重"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "id": 3906364025,
@@ -222,7 +398,7 @@
         "多模态",
         "部署"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "id": 3906364026,
@@ -260,7 +436,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 6
+      "rank": 10
     },
     {
       "id": 3906364027,
@@ -298,7 +474,7 @@
         "Mistral",
         "Agent"
       ],
-      "rank": 7
+      "rank": 11
     },
     {
       "id": 3906364015,
@@ -336,7 +512,7 @@
         "RSI",
         "Agent"
       ],
-      "rank": 8
+      "rank": 12
     },
     {
       "id": 3906364016,
@@ -374,7 +550,7 @@
         "OpenAI",
         "RSI"
       ],
-      "rank": 9
+      "rank": 13
     },
     {
       "id": 3906364017,
@@ -412,7 +588,7 @@
         "NVIDIA",
         "推理"
       ],
-      "rank": 10
+      "rank": 14
     },
     {
       "id": 3906364018,
@@ -450,7 +626,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 11
+      "rank": 15
     },
     {
       "id": 3906364019,
@@ -488,7 +664,7 @@
         "科研",
         "Mistral"
       ],
-      "rank": 12
+      "rank": 16
     },
     {
       "id": 3906364020,
@@ -526,7 +702,7 @@
         "日本",
         "物理AI"
       ],
-      "rank": 13
+      "rank": 17
     },
     {
       "id": 3906364011,
@@ -564,7 +740,7 @@
         "腾讯",
         "Agent"
       ],
-      "rank": 14
+      "rank": 18
     },
     {
       "id": 3906364012,
@@ -602,7 +778,7 @@
         "多模态",
         "Agent"
       ],
-      "rank": 15
+      "rank": 19
     },
     {
       "id": 3906364013,
@@ -640,7 +816,7 @@
         "开源",
         "SDK"
       ],
-      "rank": 16
+      "rank": 20
     },
     {
       "id": 3906364014,
@@ -678,7 +854,7 @@
         "OpenAI",
         "Agent"
       ],
-      "rank": 17
+      "rank": 21
     },
     {
       "title": "智谱开放 GLM-5.4 模型权重",
@@ -716,7 +892,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 84,
-      "rank": 18
+      "rank": 22
     },
     {
       "title": "METR 评估发现 Anthropic 内部智能体监控缺口",
@@ -754,7 +930,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 83,
-      "rank": 19
+      "rank": 23
     },
     {
       "title": "Mistral 公测 Voxtral 3.1 语音模型系列",
@@ -792,7 +968,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 82,
-      "rank": 20
+      "rank": 24
     },
     {
       "id": 3906364006,
@@ -831,7 +1007,7 @@
         "Agent",
         "观点"
       ],
-      "rank": 21
+      "rank": 25
     },
     {
       "id": 3906364007,
@@ -870,7 +1046,7 @@
         "数据中心",
         "算力"
       ],
-      "rank": 22
+      "rank": 26
     },
     {
       "id": 3906363999,
@@ -908,7 +1084,7 @@
       ],
       "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 23
+      "rank": 27
     },
     {
       "id": 3906364000,
@@ -959,7 +1135,7 @@
       ],
       "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
       "publishedPrecision": "date",
-      "rank": 24
+      "rank": 28
     },
     {
       "id": 3906364003,
@@ -997,7 +1173,7 @@
       ],
       "url": "https://m.ithome.com/html/1045486.htm",
       "publishedPrecision": "date",
-      "rank": 25
+      "rank": 29
     },
     {
       "id": 3906363996,
@@ -1035,7 +1211,7 @@
       ],
       "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
       "publishedPrecision": "date",
-      "rank": 26
+      "rank": 30
     },
     {
       "id": 3906364004,
@@ -1073,7 +1249,7 @@
       ],
       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "publishedPrecision": "date",
-      "rank": 27
+      "rank": 31
     },
     {
       "id": 3906363997,
@@ -1112,7 +1288,7 @@
       ],
       "url": "https://k.sina.com.cn/article_1887344341_707e96d502001z3n6.html",
       "publishedPrecision": "date",
-      "rank": 28
+      "rank": 32
     },
     {
       "id": 3906364001,
@@ -1150,7 +1326,7 @@
       ],
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
       "publishedPrecision": "date",
-      "rank": 29
+      "rank": 33
     },
     {
       "id": 3906364005,
@@ -1189,7 +1365,7 @@
       ],
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
       "publishedPrecision": "date",
-      "rank": 30
+      "rank": 34
     },
     {
       "id": 3906363998,
@@ -1227,7 +1403,7 @@
       ],
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
       "publishedPrecision": "date",
-      "rank": 31
+      "rank": 35
     },
     {
       "id": 3906364002,
@@ -1265,7 +1441,7 @@
       ],
       "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
       "publishedPrecision": "date",
-      "rank": 32
+      "rank": 36
     }
   ]
 }
