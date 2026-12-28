@@ -1,33 +1,117 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T23:44:53.161Z",
-  "contentUpdatedAt": "2026-12-27T23:44:53.161Z",
+  "generatedAt": "2026-12-28T23:45:23.176Z",
+  "contentUpdatedAt": "2026-12-28T23:45:23.176Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-27T23:44:53.161Z"
+    "lastSuccessfulAt": "2026-12-28T23:45:23.176Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 10,
-    "events": 36,
-    "chinaRatio": 39,
+    "rawSignals": 7,
+    "events": 31,
+    "chinaRatio": 45,
     "highImpact": 1
   },
   "sourceHealth": {
-    "attempted": 15,
-    "healthy": 15,
-    "officialHealthy": 6,
-    "failed": []
+    "attempted": 6,
+    "healthy": 5,
+    "officialHealthy": 2,
+    "failed": [
+      "https://hy.tencent.com/research/hypa?langVersion=zh（打开后无可读正文）"
+    ]
   },
   "brief": {
-    "title": "AI 算力、模型路由与部署更新",
+    "title": "机器人模型、文档识别与 Kimi API 更新",
     "bullets": [
-      "SK hynix 宣布提前量产 HBM4E，首批用于客户验证。",
-      "Vercel 公测自动模型路由，开发者需核算路由费用。",
-      "OpenMOSS 开放机器人模型，Antigravity 扩展远程部署。"
+      "原力灵机开放 DM1-Flash 机器人模型与推理代码。",
+      "蚂蚁发布 DT-OCR-1.0 文档识别权重和代码。",
+      "Kimi K3.2 Flash 据报道已开放直接 API 调用。"
     ]
   },
   "items": [
+    {
+      "title": "原力灵机开放 DM1-Flash 机器人基础模型",
+      "titleEn": "Dexmal releases DM1-Flash robot foundation model",
+      "summary": "原力灵机12月28日发布并开放50亿参数 DM1-Flash，开发者可下载权重与推理代码开展机器人操作研究。",
+      "summaryEn": "On December 28, Dexmal released the 5B DM1-Flash robot foundation model, with weights and inference code available to robotics researchers.",
+      "change": "模型将推理与动作生成整合在同一策略中，支持思考与非思考模式及视觉反馈纠错。",
+      "changeEn": "The model combines reasoning and action generation in one policy, with thinking and non-thinking modes and visual feedback correction.",
+      "why": "开放模型提供跨机器人操作实验的起点，但厂商展示的真机任务表现不等于所有机型可直接使用。",
+      "whyEn": "The open model provides a starting point for cross-robot experiments, but vendor-reported robot results do not establish usability on every platform.",
+      "watch": "观察独立真机复现、未见机型成功率与推理硬件要求。",
+      "watchEn": "Watch independent physical-robot replication, success on unseen platforms and inference hardware requirements.",
+      "source": "Dexmal",
+      "url": "https://github.com/dexmal/opendm",
+      "sourceLinks": [
+        {
+          "name": "Dexmal",
+          "url": "https://github.com/dexmal/opendm",
+          "tier": 1
+        },
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+          "tier": 2
+        }
+      ],
+      "category": "开源",
+      "tags": [
+        "机器人",
+        "开放权重"
+      ],
+      "id": 3906364032,
+      "firstSeenAt": "2026-12-28T23:45:23.176Z",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "region": "中国",
+      "impact": "关注",
+      "score": 85,
+      "sources": [
+        "Dexmal",
+        "Pandaily"
+      ],
+      "verification": "官方一手",
+      "rank": 1
+    },
+    {
+      "title": "蚂蚁开放 DT-OCR-1.0 文档识别权重与代码",
+      "titleEn": "Ant releases DT-OCR-1.0 document model weights and code",
+      "summary": "蚂蚁研究团队12月28日开放 DT-OCR-1.0 模型权重与代码，供开发者部署中英文文档解析。",
+      "summaryEn": "On December 28, Ant's research team released DT-OCR-1.0 weights and code for developers to deploy Chinese and English document parsing.",
+      "change": "此前12月21日发布的工具现提供0.8B识别权重，配合版面模型处理多页 PDF、表格和公式。",
+      "changeEn": "The tool released on December 21 now provides 0.8B recognition weights and pairs with a layout model for multipage PDFs, tables and formulas.",
+      "why": "团队可自部署文档识别流程，但模型报告的精度和吞吐来自指定测试配置。",
+      "whyEn": "Teams can self-host document parsing, but reported accuracy and throughput come from specified test configurations.",
+      "watch": "用业务文档验证表格还原、中文识别准确度和 GPU 资源成本。",
+      "watchEn": "Test table reconstruction, Chinese recognition accuracy and GPU costs on representative documents.",
+      "source": "Ant Research",
+      "url": "https://github.com/ant-research/DT-OCR",
+      "sourceLinks": [
+        {
+          "name": "Ant Research",
+          "url": "https://github.com/ant-research/DT-OCR",
+          "tier": 1
+        }
+      ],
+      "category": "本地AI",
+      "tags": [
+        "OCR",
+        "开放权重"
+      ],
+      "id": 3906364033,
+      "firstSeenAt": "2026-12-28T23:45:23.176Z",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "region": "中国",
+      "impact": "关注",
+      "score": 85,
+      "sources": [
+        "Ant Research"
+      ],
+      "verification": "官方一手",
+      "rank": 2
+    },
     {
       "title": "SK hynix 提前量产 8 层 HBM4E，面向客户验证",
       "titleEn": "SK hynix starts production of 8-high HBM4E for customer qualification",
@@ -70,7 +154,7 @@
         "Reuters"
       ],
       "verification": "多源核验",
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Vercel 公测 AI Gateway 自动模型路由",
@@ -114,7 +198,7 @@
         "Vercel Docs"
       ],
       "verification": "官方一手",
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "OpenMOSS 开放 ETA-RL-27B 机器人智能体权重",
@@ -158,7 +242,7 @@
         "AF"
       ],
       "verification": "官方一手",
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Google Antigravity 支持远程智能体部署完整应用",
@@ -202,7 +286,7 @@
         "Advance Intelligence"
       ],
       "verification": "多源核验",
-      "rank": 4
+      "rank": 6
     },
     {
       "id": 3906364021,
@@ -246,7 +330,7 @@
         "DeepSeek",
         "API"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "id": 3906364022,
@@ -284,7 +368,7 @@
         "Dify",
         "MCP"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "id": 3906364023,
@@ -322,7 +406,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "id": 3906364024,
@@ -360,7 +444,7 @@
         "模型",
         "开放权重"
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "id": 3906364025,
@@ -398,7 +482,7 @@
         "多模态",
         "部署"
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "id": 3906364026,
@@ -436,7 +520,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 10
+      "rank": 12
     },
     {
       "id": 3906364027,
@@ -474,7 +558,7 @@
         "Mistral",
         "Agent"
       ],
-      "rank": 11
+      "rank": 13
     },
     {
       "id": 3906364015,
@@ -512,7 +596,7 @@
         "RSI",
         "Agent"
       ],
-      "rank": 12
+      "rank": 14
     },
     {
       "id": 3906364016,
@@ -550,7 +634,7 @@
         "OpenAI",
         "RSI"
       ],
-      "rank": 13
+      "rank": 15
     },
     {
       "id": 3906364017,
@@ -588,7 +672,7 @@
         "NVIDIA",
         "推理"
       ],
-      "rank": 14
+      "rank": 16
     },
     {
       "id": 3906364018,
@@ -626,7 +710,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 15
+      "rank": 17
     },
     {
       "id": 3906364019,
@@ -664,7 +748,7 @@
         "科研",
         "Mistral"
       ],
-      "rank": 16
+      "rank": 18
     },
     {
       "id": 3906364020,
@@ -702,7 +786,7 @@
         "日本",
         "物理AI"
       ],
-      "rank": 17
+      "rank": 19
     },
     {
       "id": 3906364011,
@@ -740,7 +824,7 @@
         "腾讯",
         "Agent"
       ],
-      "rank": 18
+      "rank": 20
     },
     {
       "id": 3906364012,
@@ -778,7 +862,7 @@
         "多模态",
         "Agent"
       ],
-      "rank": 19
+      "rank": 21
     },
     {
       "id": 3906364013,
@@ -816,7 +900,7 @@
         "开源",
         "SDK"
       ],
-      "rank": 20
+      "rank": 22
     },
     {
       "id": 3906364014,
@@ -854,7 +938,7 @@
         "OpenAI",
         "Agent"
       ],
-      "rank": 21
+      "rank": 23
     },
     {
       "title": "智谱开放 GLM-5.4 模型权重",
@@ -892,7 +976,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 84,
-      "rank": 22
+      "rank": 24
     },
     {
       "title": "METR 评估发现 Anthropic 内部智能体监控缺口",
@@ -930,7 +1014,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 83,
-      "rank": 23
+      "rank": 25
     },
     {
       "title": "Mistral 公测 Voxtral 3.1 语音模型系列",
@@ -968,7 +1052,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 82,
-      "rank": 24
+      "rank": 26
     },
     {
       "id": 3906364006,
@@ -1007,7 +1091,7 @@
         "Agent",
         "观点"
       ],
-      "rank": 25
+      "rank": 27
     },
     {
       "id": 3906364007,
@@ -1046,109 +1130,20 @@
         "数据中心",
         "算力"
       ],
-      "rank": 26
-    },
-    {
-      "id": 3906363999,
-      "title": "Anthropic 推出 Claude Opus 与 Sonnet 5.6",
-      "titleEn": "Anthropic launches Claude Opus and Sonnet 5.6",
-      "summary": "路透社12月21日报道，Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6，Sonnet 成为 Claude 免费版默认模型。",
-      "summaryEn": "Reuters reported on December 21 that Anthropic launched Claude Opus 5.6 and Sonnet 5.6, with Sonnet becoming the default on the free Claude plan.",
-      "change": "报道列出 Opus 每百万输入和输出 token 分别为4美元和20美元；Sonnet 分别为2美元和10美元。",
-      "changeEn": "Reuters lists Opus at $4 per million input tokens and $20 per million output tokens, and Sonnet at $2 and $10 respectively.",
-      "why": "开发者可以按价格和任务表现重新比较模型，但厂商宣称的能力提升需要独立评测。",
-      "whyEn": "Developers can compare model cost and task performance, although the vendor’s capability claims need independent testing.",
-      "watch": "验证免费版额度、API 地区可用性和独立编码评测。",
-      "watchEn": "Check free-tier limits, regional API access and independent coding evaluations.",
-      "category": "模型",
-      "region": "全球",
-      "score": 95,
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "tags": [
-        "Anthropic",
-        "API"
-      ],
-      "firstSeenAt": "2026-12-21T23:42:59Z",
-      "impact": "关注",
-      "sources": [
-        "Reuters"
-      ],
-      "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
-      "publishedPrecision": "date",
-      "rank": 27
-    },
-    {
-      "id": 3906364000,
-      "title": "OpenAI 向限定伙伴开放 GPT-Ada，展示 AI 研发与工程能力",
-      "titleEn": "OpenAI offers GPT-Ada to selected Voyager partners",
-      "summary": "OpenAI 于12月21日推出 Voyager，首个模型 GPT-Ada 面向部分企业和研究机构开放；OpenAI 展示了芯片设计与 GPU 内核优化等应用。",
-      "summaryEn": "On December 21, OpenAI introduced Voyager, offering GPT-Ada to selected companies and research organizations and presenting chip design and GPU kernel optimization examples.",
-      "change": "OpenAI 称 GPT-Ada 可协调多个智能体优化推理内核；Vals 的受控 RSI 评测给出 38.31%，衡量多项 AI 研发任务。",
-      "changeEn": "OpenAI says GPT-Ada can coordinate agents to optimize inference kernels; Vals reports a 38.31% score on its controlled AI research benchmark.",
-      "why": "受限访问和 AI 辅助研发能力影响企业试用与算力效率；基准分数不等于实现自主递归自我改进。",
-      "whyEn": "Limited access and AI-assisted research affect enterprise experimentation and compute efficiency; the benchmark does not establish autonomous recursive self-improvement.",
-      "watch": "核对合作准入、成本、独立复现实验与 AI 研发安全边界。",
-      "watchEn": "Watch partner eligibility, pricing, independent replication and safeguards for AI research.",
-      "category": "产品",
-      "region": "全球",
-      "score": 91,
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
-          "tier": 2
-        },
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/voyager/",
-          "tier": 1
-        },
-        {
-          "name": "Vals AI",
-          "url": "https://www.vals-ai.com/models/openai_gpt-ada",
-          "tier": 1
-        }
-      ],
-      "verification": "多源核验",
-      "tags": [
-        "OpenAI",
-        "GPT-Ada",
-        "RSI"
-      ],
-      "firstSeenAt": "2026-12-21T23:42:59Z",
-      "impact": "关注",
-      "sources": [
-        "Reuters",
-        "OpenAI",
-        "Vals AI"
-      ],
-      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
-      "publishedPrecision": "date",
       "rank": 28
     },
     {
       "id": 3906364003,
       "title": "月之暗面发布 Kimi K3.2 Flash",
       "titleEn": "Moonshot launches Kimi K3.2 Flash",
-      "summary": "IT之家12月22日报道，月之暗面推出 Kimi K3.2 Flash，开始在 Kimi Work、Code、网页和应用中逐步上线。",
-      "summaryEn": "On December 22, ITHome reported that Moonshot launched Kimi K3.2 Flash and began rolling it out across Kimi Work, Code, the web and app.",
-      "change": "报道指模型支持图片、视频和100万 token 上下文；API 和权重计划在未来几周开放。",
-      "changeEn": "The report says the model supports images, video and a one-million-token context; API access and weights are planned for the coming weeks.",
-      "why": "开发者可关注其轻量模型选择及国产芯片部署潜力，API 尚未开放，实际成本和性能需验证。",
-      "whyEn": "Developers gain a potential lightweight option for domestic hardware, but API access, real costs and performance still need verification.",
-      "watch": "核对 API 上线日期、实际价格、权重许可和独立任务评测。",
-      "watchEn": "Check the API launch date, actual pricing, weight license and independent task evaluations.",
+      "summary": "月之暗面原先推出 Kimi K3.2 Flash；据 Runtime Wire 报道，12月28日 Kimi API 开始提供直接调用。",
+      "summaryEn": "Moonshot previously launched Kimi K3.2 Flash; Runtime Wire reports direct Kimi API access opened on December 28.",
+      "change": "此次新增直接 API 调用，报道列出每百万未缓存输入0.30美元、输出1.20美元；账户须充值。",
+      "changeEn": "Direct API access is the new development; the report lists $0.30 per million uncached input tokens and $1.20 per million output tokens, with a funded account required.",
+      "why": "开发者可在应用中直接测试较低价格模型，推理强度和输出长度仍影响总成本。",
+      "whyEn": "Developers can test the lower-priced model directly in applications, while reasoning effort and output length affect total costs.",
+      "watch": "核对地区可用性、实际限速、推理强度与缓存写入费用。",
+      "watchEn": "Check regional availability, actual rate limits, reasoning effort and cache write charges.",
       "category": "本地AI",
       "region": "中国",
       "score": 91,
@@ -1158,6 +1153,11 @@
         {
           "name": "IT之家",
           "url": "https://m.ithome.com/html/1045486.htm",
+          "tier": 2
+        },
+        {
+          "name": "Runtime Wire",
+          "url": "https://runtimewire.com/article/moonshot-kimi-k3-2-flash-api",
           "tier": 2
         }
       ],
@@ -1169,49 +1169,12 @@
       "firstSeenAt": "2026-12-22T23:50:31Z",
       "impact": "关注",
       "sources": [
-        "IT之家"
+        "IT之家",
+        "Runtime Wire"
       ],
       "url": "https://m.ithome.com/html/1045486.htm",
       "publishedPrecision": "date",
       "rank": 29
-    },
-    {
-      "id": 3906363996,
-      "title": "Meta 发布本地多模态模型 Muse Glimmer 1.5",
-      "titleEn": "Meta releases local multimodal Muse Glimmer 1.5",
-      "summary": "Meta 于12月18日发布 Muse Glimmer 1.5，并提供完整精度及量化权重和本地推理工具。",
-      "summaryEn": "On December 18, Meta released Muse Glimmer 1.5 with full-precision and quantized weights and a local inference package.",
-      "change": "该模型有300亿参数，支持图片和视频输入，权重按 Apache 2.0 许可开放。",
-      "changeEn": "The 30-billion-parameter model accepts images and video and is released under the Apache 2.0 license.",
-      "why": "开放权重为本地编码与智能体部署提供新选择，实际硬件需求和效果仍取决于配置。",
-      "whyEn": "Open weights offer another option for local coding and agent deployment, with hardware needs and results depending on configuration.",
-      "watch": "比较不同量化版本的显存、速度与独立编程评测。",
-      "watchEn": "Compare memory use, speed and independent coding evaluations across quantized versions.",
-      "category": "模型",
-      "region": "全球",
-      "score": 88,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "source": "Meta",
-      "sourceLinks": [
-        {
-          "name": "Meta",
-          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "tags": [
-        "Meta",
-        "开放权重"
-      ],
-      "firstSeenAt": "2026-12-20T23:46:26Z",
-      "impact": "关注",
-      "sources": [
-        "Meta"
-      ],
-      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-      "publishedPrecision": "date",
-      "rank": 30
     },
     {
       "id": 3906364004,
@@ -1249,84 +1212,7 @@
       ],
       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "publishedPrecision": "date",
-      "rank": 31
-    },
-    {
-      "id": 3906363997,
-      "title": "腾讯 WorkBuddy 接入 Qwen4-Max",
-      "titleEn": "Tencent WorkBuddy adds Qwen4-Max model",
-      "summary": "据观察者网12月19日报道，腾讯 WorkBuddy 将阿里 Qwen4-Max 列为内置模型，现阶段订阅用户优先调用。",
-      "summaryEn": "Observer reported on December 19 that Tencent WorkBuddy added Alibaba Qwen4-Max as a built-in model, with subscribers receiving priority access.",
-      "change": "报道引述腾讯称，由于资源紧张，其他用户的开放将视资源情况逐步推进。",
-      "changeEn": "The report quotes Tencent as saying access for other users will expand gradually as capacity permits.",
-      "why": "跨厂商模型选择有助于用户比较办公任务表现，但实际额度与免费用户可用时间仍不明确。",
-      "whyEn": "Cross-provider model choice lets users compare office-task performance, while quotas and free-user availability remain unclear.",
-      "watch": "核对免费用户开放时间、调用额度及任务表现。",
-      "watchEn": "Check free-user availability, usage limits and performance on office tasks.",
-      "category": "本地AI",
-      "region": "中国",
-      "score": 84,
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "source": "观察者网",
-      "sourceLinks": [
-        {
-          "name": "观察者网",
-          "url": "https://k.sina.com.cn/article_1887344341_707e96d502001z3n6.html",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "tags": [
-        "腾讯",
-        "Qwen",
-        "产品"
-      ],
-      "firstSeenAt": "2026-12-20T23:46:26Z",
-      "impact": "关注",
-      "sources": [
-        "观察者网"
-      ],
-      "url": "https://k.sina.com.cn/article_1887344341_707e96d502001z3n6.html",
-      "publishedPrecision": "date",
-      "rank": 32
-    },
-    {
-      "id": 3906364001,
-      "title": "Qwen Code 0.30.8 发布并披露托管运行限制",
-      "titleEn": "Qwen Code 0.30.8 notes managed runtime issues",
-      "summary": "Qwen Code 发布 0.30.8，提供嵌入式托管智能体的 Spring Boot Starter 等开发功能。",
-      "summaryEn": "Qwen Code released version 0.30.8 with developer features including a Spring Boot starter for embedded managed agents.",
-      "change": "官方说明托管运行时发布资源缺失；从旧版升级的本地数据库还需要重置，旧数据库保存在备份目录。",
-      "changeEn": "The release notes warn that managed runtime assets are missing and an older local database requires a reset, with the old database preserved in backups.",
-      "why": "使用托管模式的团队需要评估部署和数据迁移影响后再升级。",
-      "whyEn": "Teams using managed mode need to assess deployment and data migration before upgrading.",
-      "watch": "关注修复版本、运行时资源发布及升级后数据恢复验证。",
-      "watchEn": "Check the fixed release, runtime asset publication and data recovery after upgrading.",
-      "category": "AI Coding",
-      "region": "中国",
-      "score": 84,
-      "publishedAt": "2026-12-19T00:00:00.000Z",
-      "source": "Qwen",
-      "sourceLinks": [
-        {
-          "name": "Qwen",
-          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "tags": [
-        "Qwen",
-        "开发工具"
-      ],
-      "firstSeenAt": "2026-12-21T23:42:59Z",
-      "impact": "关注",
-      "sources": [
-        "Qwen"
-      ],
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
-      "publishedPrecision": "date",
-      "rank": 33
+      "rank": 30
     },
     {
       "id": 3906364005,
@@ -1365,83 +1251,7 @@
       ],
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
       "publishedPrecision": "date",
-      "rank": 34
-    },
-    {
-      "id": 3906363998,
-      "title": "Hermes Agent 1.0.8 更新任务调度与项目共享",
-      "titleEn": "Hermes Agent 1.0.8 updates scheduling and project sharing",
-      "summary": "Nous Research 发布 Hermes Agent 1.0.8，更新覆盖命令行、桌面应用、Docker 和云端。",
-      "summaryEn": "Nous Research released Hermes Agent 1.0.8 with updates spanning its CLI, desktop apps, Docker and cloud.",
-      "change": "版本说明列出跨智能体共享项目、定时任务错峰启动和 webhook 事件排队等变化。",
-      "changeEn": "The release notes list shared projects across agents, staggered scheduled jobs and queued webhook events.",
-      "why": "这些能力可帮助管理多智能体任务，但部署前应检查版本说明中记录的桌面测试失败。",
-      "whyEn": "These capabilities may help manage multi-agent tasks, but teams should review desktop test failures disclosed in the release notes.",
-      "watch": "验证任务排队、升级兼容性及 Linux 桌面端问题的修复情况。",
-      "watchEn": "Test job queues and upgrade compatibility, and check for fixes to the Linux desktop issues.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 80,
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "source": "Nous Research",
-      "sourceLinks": [
-        {
-          "name": "Nous Research",
-          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "tags": [
-        "Agent",
-        "开源"
-      ],
-      "firstSeenAt": "2026-12-20T23:46:26Z",
-      "impact": "关注",
-      "sources": [
-        "Nous Research"
-      ],
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
-      "publishedPrecision": "date",
-      "rank": 35
-    },
-    {
-      "id": 3906364002,
-      "title": "MCP Python SDK 2.4.0 增加 OAuth 客户端",
-      "titleEn": "MCP Python SDK 2.4.0 adds an OAuth client",
-      "summary": "MCP Python SDK 发布 2.4.0，新增内置 OAuth 客户端以及试行版 Agent Skills 和扩展接口。",
-      "summaryEn": "MCP Python SDK 2.4.0 adds a built-in OAuth client and provisional Agent Skills and extension APIs.",
-      "change": "版本支持 Python 3.15，同时停止支持 Python 3.10，要求 Python 3.11 及以上。",
-      "changeEn": "The release supports Python 3.15 and drops Python 3.10, requiring Python 3.11 or later.",
-      "why": "开发者可使用内置认证能力，但现有服务升级时需要检查 Python 版本与接口兼容性。",
-      "whyEn": "Developers gain built-in authentication support but should check Python and API compatibility before upgrading existing services.",
-      "watch": "测试 OAuth 迁移、中间件行为和现有工具输出兼容性。",
-      "watchEn": "Test OAuth migration, middleware behavior and compatibility with existing tool outputs.",
-      "category": "开源",
-      "region": "全球",
-      "score": 80,
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "source": "Model Context Protocol",
-      "sourceLinks": [
-        {
-          "name": "Model Context Protocol",
-          "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "tags": [
-        "MCP",
-        "SDK"
-      ],
-      "firstSeenAt": "2026-12-21T23:42:59Z",
-      "impact": "关注",
-      "sources": [
-        "Model Context Protocol"
-      ],
-      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
-      "publishedPrecision": "date",
-      "rank": 36
+      "rank": 31
     }
   ]
 }
