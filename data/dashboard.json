@@ -1,35 +1,147 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T23:45:23.176Z",
-  "contentUpdatedAt": "2026-12-28T23:45:23.176Z",
+  "generatedAt": "2026-12-29T23:41:19.285Z",
+  "contentUpdatedAt": "2026-12-29T23:41:19.285Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-28T23:45:23.176Z"
+    "lastSuccessfulAt": "2026-12-29T23:41:19.285Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 7,
-    "events": 31,
-    "chinaRatio": 45,
+    "rawSignals": 8,
+    "events": 34,
+    "chinaRatio": 50,
     "highImpact": 1
   },
   "sourceHealth": {
-    "attempted": 6,
+    "attempted": 7,
     "healthy": 5,
     "officialHealthy": 2,
     "failed": [
-      "https://hy.tencent.com/research/hypa?langVersion=zh（打开后无可读正文）"
+      "https://trustthebench.com/news/moore-threads-mtt-s6000-ai-gpu（无法访问）",
+      "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861（正文受限）"
     ]
   },
   "brief": {
-    "title": "机器人模型、文档识别与 Kimi API 更新",
+    "title": "国产算力、编程工具与视频模型更新",
     "bullets": [
-      "原力灵机开放 DM1-Flash 机器人模型与推理代码。",
-      "蚂蚁发布 DT-OCR-1.0 文档识别权重和代码。",
-      "Kimi K3.2 Flash 据报道已开放直接 API 调用。"
+      "摩尔线程发布训练推理芯片及配套集群方案。",
+      "Qwen Code 新增可独立构建的命令行程序。",
+      "Sand.ai 开放 MAGI-2 权重并限制商业使用。"
     ]
   },
   "items": [
+    {
+      "id": 3906364034,
+      "title": "摩尔线程发布 MTT S6000 与 AI 集群方案",
+      "titleEn": "Moore Threads unveils MTT S6000 and AI cluster design",
+      "summary": "据 Server News Hub 报道，摩尔线程12月29日发布 MTT S6000 训练推理 GPU 和配套服务器与集群方案。",
+      "summaryEn": "On December 29, Moore Threads unveiled the MTT S6000 training and inference GPU and accompanying server and cluster designs, Server News Hub reported.",
+      "change": "报道引述公司披露，产品处于客户技术对接及订单洽谈阶段，尚未形成销售收入。",
+      "changeEn": "The report cites the company disclosure saying the products are in customer discussions and have not yet generated sales revenue.",
+      "why": "新芯片和系统为中国 AI 基础设施提供潜在选择，但产品设计不等于已完成商业交付。",
+      "whyEn": "The chips and systems could offer another option for Chinese AI infrastructure, but a product design does not establish commercial delivery.",
+      "watch": "核实客户订单、实际交付、软件兼容性和独立性能测试。",
+      "watchEn": "Check customer orders, actual delivery, software compatibility and independent performance tests.",
+      "source": "Server News Hub",
+      "sources": [
+        "Server News Hub"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Server News Hub",
+          "url": "https://servernewshub.com/moore-threads-mtt-s6000-sgx6000h-december-2026/",
+          "tier": 2
+        }
+      ],
+      "url": "https://servernewshub.com/moore-threads-mtt-s6000-sgx6000h-december-2026/",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-29T23:41:19.285Z",
+      "category": "算力",
+      "region": "中国",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "AI"
+      ],
+      "verification": "单一来源",
+      "rank": 1
+    },
+    {
+      "id": 3906364035,
+      "title": "Qwen Code 0.33.1 增加单文件命令行构建",
+      "titleEn": "Qwen Code 0.33.1 adds a standalone CLI build",
+      "summary": "Qwen Code 12月28日发布0.33.1，开发者可构建不依赖 Node 或 Bun 的单文件命令行程序。",
+      "summaryEn": "On December 28, Qwen Code released version 0.33.1 with a build script for a standalone CLI executable that does not require Node or Bun.",
+      "change": "构建目标包括 macOS arm64 及 glibc Linux x64、arm64，serve 和 daemon 可从单文件运行。",
+      "changeEn": "Build targets include macOS arm64 and glibc Linux x64 and arm64, and serve and daemon can run from the single file.",
+      "why": "这可简化受支持平台的分发；部署团队仍需验证升级和平台兼容性。",
+      "whyEn": "This can simplify distribution on supported platforms, while deployment teams still need to test upgrades and platform compatibility.",
+      "watch": "测试构建产物、技能加载和现有托管工作区的兼容性。",
+      "watchEn": "Test build artifacts, skill loading and compatibility with existing managed workspaces.",
+      "source": "Qwen Code",
+      "sources": [
+        "Qwen Code"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Qwen Code",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+          "tier": 1
+        }
+      ],
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "publishedAt": "2026-12-28T03:28:00.000Z",
+      "publishedPrecision": "datetime",
+      "firstSeenAt": "2026-12-29T23:41:19.285Z",
+      "category": "AI Coding",
+      "region": "中国",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "AI"
+      ],
+      "verification": "官方一手",
+      "rank": 2
+    },
+    {
+      "id": 3906364036,
+      "title": "Sand.ai 开放 MAGI-2 音视频生成模型权重",
+      "titleEn": "Sand.ai releases MAGI-2 audio-video generation weights",
+      "summary": "Sand.ai 于12月28日开放 MAGI-2 权重和推理代码，模型可根据文本、首帧或多模态参考生成带声音的视频。",
+      "summaryEn": "On December 28, Sand.ai released MAGI-2 weights and inference code for generating video with sound from text, a first frame or multimodal references.",
+      "change": "模型总参数4820亿、每 token 激活约270亿；公开权重的商业使用须另获书面授权。",
+      "changeEn": "The model has 482 billion total parameters and about 27 billion active per token; commercial use of the released weights requires separate written authorization.",
+      "why": "研究人员可测试联合音视频生成，但官方推理配置需要大量 GPU 显存。",
+      "whyEn": "Researchers can test joint audio-video generation, but the official inference configuration requires substantial GPU memory.",
+      "watch": "核实许可证、部署显存、生成质量与不同硬件配置的效果。",
+      "watchEn": "Check the license, GPU memory, generation quality and performance on different hardware configurations.",
+      "source": "Sand.ai",
+      "sources": [
+        "Sand.ai"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Sand.ai",
+          "url": "https://github.com/SandAI-org/MAGI-2",
+          "tier": 1
+        }
+      ],
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-29T23:41:19.285Z",
+      "category": "模型",
+      "region": "中国",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "AI"
+      ],
+      "verification": "官方一手",
+      "rank": 3
+    },
     {
       "title": "原力灵机开放 DM1-Flash 机器人基础模型",
       "titleEn": "Dexmal releases DM1-Flash robot foundation model",
@@ -72,7 +184,7 @@
         "Pandaily"
       ],
       "verification": "官方一手",
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "蚂蚁开放 DT-OCR-1.0 文档识别权重与代码",
@@ -110,7 +222,7 @@
         "Ant Research"
       ],
       "verification": "官方一手",
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "SK hynix 提前量产 8 层 HBM4E，面向客户验证",
@@ -154,7 +266,7 @@
         "Reuters"
       ],
       "verification": "多源核验",
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Vercel 公测 AI Gateway 自动模型路由",
@@ -198,7 +310,7 @@
         "Vercel Docs"
       ],
       "verification": "官方一手",
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "OpenMOSS 开放 ETA-RL-27B 机器人智能体权重",
@@ -242,7 +354,7 @@
         "AF"
       ],
       "verification": "官方一手",
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "Google Antigravity 支持远程智能体部署完整应用",
@@ -286,7 +398,7 @@
         "Advance Intelligence"
       ],
       "verification": "多源核验",
-      "rank": 6
+      "rank": 9
     },
     {
       "id": 3906364021,
@@ -330,7 +442,7 @@
         "DeepSeek",
         "API"
       ],
-      "rank": 7
+      "rank": 10
     },
     {
       "id": 3906364022,
@@ -368,7 +480,7 @@
         "Dify",
         "MCP"
       ],
-      "rank": 8
+      "rank": 11
     },
     {
       "id": 3906364023,
@@ -406,7 +518,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 9
+      "rank": 12
     },
     {
       "id": 3906364024,
@@ -444,7 +556,7 @@
         "模型",
         "开放权重"
       ],
-      "rank": 10
+      "rank": 13
     },
     {
       "id": 3906364025,
@@ -482,7 +594,7 @@
         "多模态",
         "部署"
       ],
-      "rank": 11
+      "rank": 14
     },
     {
       "id": 3906364026,
@@ -520,7 +632,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 12
+      "rank": 15
     },
     {
       "id": 3906364027,
@@ -558,7 +670,7 @@
         "Mistral",
         "Agent"
       ],
-      "rank": 13
+      "rank": 16
     },
     {
       "id": 3906364015,
@@ -596,7 +708,7 @@
         "RSI",
         "Agent"
       ],
-      "rank": 14
+      "rank": 17
     },
     {
       "id": 3906364016,
@@ -634,7 +746,7 @@
         "OpenAI",
         "RSI"
       ],
-      "rank": 15
+      "rank": 18
     },
     {
       "id": 3906364017,
@@ -672,7 +784,7 @@
         "NVIDIA",
         "推理"
       ],
-      "rank": 16
+      "rank": 19
     },
     {
       "id": 3906364018,
@@ -710,7 +822,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 17
+      "rank": 20
     },
     {
       "id": 3906364019,
@@ -748,7 +860,7 @@
         "科研",
         "Mistral"
       ],
-      "rank": 18
+      "rank": 21
     },
     {
       "id": 3906364020,
@@ -786,7 +898,7 @@
         "日本",
         "物理AI"
       ],
-      "rank": 19
+      "rank": 22
     },
     {
       "id": 3906364011,
@@ -824,7 +936,7 @@
         "腾讯",
         "Agent"
       ],
-      "rank": 20
+      "rank": 23
     },
     {
       "id": 3906364012,
@@ -862,7 +974,7 @@
         "多模态",
         "Agent"
       ],
-      "rank": 21
+      "rank": 24
     },
     {
       "id": 3906364013,
@@ -900,7 +1012,7 @@
         "开源",
         "SDK"
       ],
-      "rank": 22
+      "rank": 25
     },
     {
       "id": 3906364014,
@@ -938,7 +1050,7 @@
         "OpenAI",
         "Agent"
       ],
-      "rank": 23
+      "rank": 26
     },
     {
       "title": "智谱开放 GLM-5.4 模型权重",
@@ -976,7 +1088,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 84,
-      "rank": 24
+      "rank": 27
     },
     {
       "title": "METR 评估发现 Anthropic 内部智能体监控缺口",
@@ -1014,7 +1126,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 83,
-      "rank": 25
+      "rank": 28
     },
     {
       "title": "Mistral 公测 Voxtral 3.1 语音模型系列",
@@ -1052,7 +1164,7 @@
       "firstSeenAt": "2026-12-23T23:43:19.377Z",
       "impact": "关注",
       "score": 82,
-      "rank": 26
+      "rank": 29
     },
     {
       "id": 3906364006,
@@ -1091,7 +1203,7 @@
         "Agent",
         "观点"
       ],
-      "rank": 27
+      "rank": 30
     },
     {
       "id": 3906364007,
@@ -1130,7 +1242,7 @@
         "数据中心",
         "算力"
       ],
-      "rank": 28
+      "rank": 31
     },
     {
       "id": 3906364003,
@@ -1174,7 +1286,7 @@
       ],
       "url": "https://m.ithome.com/html/1045486.htm",
       "publishedPrecision": "date",
-      "rank": 29
+      "rank": 32
     },
     {
       "id": 3906364004,
@@ -1212,7 +1324,7 @@
       ],
       "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
       "publishedPrecision": "date",
-      "rank": 30
+      "rank": 33
     },
     {
       "id": 3906364005,
@@ -1251,7 +1363,7 @@
       ],
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
       "publishedPrecision": "date",
-      "rank": 31
+      "rank": 34
     }
   ]
 }
