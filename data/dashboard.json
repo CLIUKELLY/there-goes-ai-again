@@ -1,36 +1,184 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T23:41:19.285Z",
-  "contentUpdatedAt": "2026-12-29T23:41:19.285Z",
+  "generatedAt": "2026-12-30T23:44:23.139Z",
+  "contentUpdatedAt": "2026-12-30T23:44:23.139Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-29T23:41:19.285Z"
+    "lastSuccessfulAt": "2026-12-30T23:44:23.139Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
     "rawSignals": 8,
-    "events": 34,
-    "chinaRatio": 50,
+    "events": 30,
+    "chinaRatio": 57,
     "highImpact": 1
   },
   "sourceHealth": {
-    "attempted": 7,
-    "healthy": 5,
-    "officialHealthy": 2,
+    "attempted": 6,
+    "healthy": 4,
+    "officialHealthy": 3,
     "failed": [
-      "https://trustthebench.com/news/moore-threads-mtt-s6000-ai-gpu（无法访问）",
-      "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861（正文受限）"
+      "https://qwen.ai/blog?id=qwen-image-3.5（正文不可读取）",
+      "https://www.yicai.com/brief/103513133.html（无法访问）"
     ]
   },
   "brief": {
-    "title": "国产算力、编程工具与视频模型更新",
+    "title": "图像模型、科研智能体与安全事件",
     "bullets": [
-      "摩尔线程发布训练推理芯片及配套集群方案。",
-      "Qwen Code 新增可独立构建的命令行程序。",
-      "Sand.ai 开放 MAGI-2 权重并限制商业使用。"
+      "千问发布图像生成与编辑一体模型及接口。",
+      "Kimi 发布生命科学科研工具套件早期版。",
+      "Mistral 披露部分 Vibe 云沙箱的安全事件。"
     ]
   },
   "items": [
+    {
+      "id": 3906364037,
+      "title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "titleEn": "Alibaba releases Qwen-Image-3.5 for image generation and editing",
+      "summary": "阿里千问12月30日发布 Qwen-Image-3.5，开发者可通过 QwenCloud 使用图像生成和编辑能力。",
+      "summaryEn": "On December 30, Alibaba released Qwen-Image-3.5 for image generation and editing through QwenCloud.",
+      "change": "接口支持最多10张参考图及透明 RGBA 输出；多轮一致性表现为厂商声明。",
+      "changeEn": "The interface supports up to ten reference images and transparent RGBA output; multi-turn consistency is a vendor claim.",
+      "why": "统一生成与编辑可减少图像工作流切换，实际质量和成本需要测试。",
+      "whyEn": "Unified generation and editing may simplify image workflows, while actual quality and costs require testing.",
+      "watch": "测试多轮编辑一致性、区域控制及实际调用费用。",
+      "watchEn": "Test multi-turn consistency, regional controls and actual API charges.",
+      "source": "QwenCloud",
+      "sources": [
+        "QwenCloud"
+      ],
+      "sourceLinks": [
+        {
+          "name": "QwenCloud",
+          "url": "https://docs.qwencloud.com/changelog/models",
+          "tier": 1
+        }
+      ],
+      "url": "https://docs.qwencloud.com/changelog/models",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-30T23:44:23.139Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 86,
+      "tags": [
+        "AI"
+      ],
+      "verification": "官方一手",
+      "rank": 1
+    },
+    {
+      "id": 3906364038,
+      "title": "月之暗面推出 Kimi 生命科学科研套件",
+      "titleEn": "Moonshot launches Kimi Life Sciences research toolkit",
+      "summary": "月之暗面12月30日在 Kimi Work 和 Kimi.com 上线早期版生命科学插件，面向科研用户。",
+      "summaryEn": "On December 30, Moonshot launched an early Life Sciences plugin for research users in Kimi Work and Kimi.com.",
+      "change": "套件集成约20项科研技能、连接10余个数据库；部分可视化工具需单独安装。",
+      "changeEn": "The toolkit integrates about 20 research skills and connects over ten databases; some visualization tools require separate installation.",
+      "why": "工具整合有助减少科研资料检索与软件切换，但研究结果仍需专业验证。",
+      "whyEn": "The integration may reduce research retrieval and tool-switching work, but results still require expert verification.",
+      "watch": "验证数据库权限、引用准确性、工具调用和真实科研任务效果。",
+      "watchEn": "Verify database access, citation accuracy, tool calls and performance on real research tasks.",
+      "source": "Kimi",
+      "sources": [
+        "Kimi"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Kimi",
+          "url": "https://www.kimi.com/news/open-model-for-science",
+          "tier": 1
+        }
+      ],
+      "url": "https://www.kimi.com/news/open-model-for-science",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-30T23:44:23.139Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 86,
+      "tags": [
+        "AI"
+      ],
+      "verification": "官方一手",
+      "rank": 2
+    },
+    {
+      "id": 3906364039,
+      "title": "小米展示 Robotics-2 通用机器人模型",
+      "titleEn": "Xiaomi presents Robotics-2 general-purpose robot model",
+      "summary": "小米12月30日展示 Robotics-2，称一套模型权重可用于多类机器人任务，计划后续开放。",
+      "summaryEn": "On December 30, Xiaomi presented Robotics-2, saying one set of weights can support diverse robot tasks and will be released later.",
+      "change": "公司报告96次开放任务试验中成功52次，并展示工厂连续运行案例。",
+      "changeEn": "The company reports 52 successes in 96 open-task trials and demonstrates continuous operation at a factory station.",
+      "why": "真实环境展示为部署提供参考，但公司自测不能代表所有场景的可靠性。",
+      "whyEn": "Real-world demonstrations inform deployment choices, but company tests do not establish reliability in every setting.",
+      "watch": "关注模型权重开放时间、跨机型独立复现与长期安全记录。",
+      "watchEn": "Watch for the weight release date, independent cross-platform replication and long-term safety records.",
+      "source": "Xiaomi Robotics",
+      "sources": [
+        "Xiaomi Robotics"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Xiaomi Robotics",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "tier": 1
+        }
+      ],
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-30T23:44:23.139Z",
+      "category": "研究",
+      "region": "中国",
+      "impact": "关注",
+      "score": 86,
+      "tags": [
+        "AI"
+      ],
+      "verification": "官方一手",
+      "rank": 3
+    },
+    {
+      "id": 3906364040,
+      "title": "Mistral 披露 Vibe 沙箱遭未授权访问",
+      "titleEn": "Mistral discloses unauthorized access to Vibe sandboxes",
+      "summary": "安全媒体12月28日报道，Mistral 披露少量11月3日至4日创建的 Vibe 沙箱遭未授权访问。",
+      "summaryEn": "On December 28, security reporting described Mistral's disclosure of unauthorized access to a limited number of Vibe sandboxes created on November 3 and 4.",
+      "change": "公司称已撤销被盗凭据并关闭受影响沙箱，无法确定具体哪些数据被复制。",
+      "changeEn": "The company says stolen credentials were revoked and affected sandboxes decommissioned, but it cannot determine exactly what data was copied.",
+      "why": "使用云编码智能体的团队需要根据实际暴露范围审查代码、会话和凭据。",
+      "whyEn": "Teams using cloud coding agents need to review code, session data and credentials according to their exposure.",
+      "watch": "受影响用户应核对通知、轮换可能暴露的密钥并检查异常活动。",
+      "watchEn": "Affected users should check notifications, rotate potentially exposed keys and review suspicious activity.",
+      "source": "BleepingComputer",
+      "sources": [
+        "BleepingComputer"
+      ],
+      "sourceLinks": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "tier": 2
+        }
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-30T23:44:23.139Z",
+      "category": "安全",
+      "region": "全球",
+      "impact": "关注",
+      "score": 86,
+      "tags": [
+        "AI"
+      ],
+      "verification": "单一来源",
+      "rank": 4
+    },
     {
       "id": 3906364034,
       "title": "摩尔线程发布 MTT S6000 与 AI 集群方案",
@@ -66,7 +214,7 @@
         "AI"
       ],
       "verification": "单一来源",
-      "rank": 1
+      "rank": 5
     },
     {
       "id": 3906364035,
@@ -103,7 +251,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 2
+      "rank": 6
     },
     {
       "id": 3906364036,
@@ -140,7 +288,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "原力灵机开放 DM1-Flash 机器人基础模型",
@@ -184,7 +332,7 @@
         "Pandaily"
       ],
       "verification": "官方一手",
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "蚂蚁开放 DT-OCR-1.0 文档识别权重与代码",
@@ -222,7 +370,7 @@
         "Ant Research"
       ],
       "verification": "官方一手",
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "SK hynix 提前量产 8 层 HBM4E，面向客户验证",
@@ -266,7 +414,7 @@
         "Reuters"
       ],
       "verification": "多源核验",
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "Vercel 公测 AI Gateway 自动模型路由",
@@ -310,7 +458,7 @@
         "Vercel Docs"
       ],
       "verification": "官方一手",
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "OpenMOSS 开放 ETA-RL-27B 机器人智能体权重",
@@ -354,7 +502,7 @@
         "AF"
       ],
       "verification": "官方一手",
-      "rank": 8
+      "rank": 12
     },
     {
       "title": "Google Antigravity 支持远程智能体部署完整应用",
@@ -398,7 +546,7 @@
         "Advance Intelligence"
       ],
       "verification": "多源核验",
-      "rank": 9
+      "rank": 13
     },
     {
       "id": 3906364021,
@@ -442,7 +590,7 @@
         "DeepSeek",
         "API"
       ],
-      "rank": 10
+      "rank": 14
     },
     {
       "id": 3906364022,
@@ -480,7 +628,7 @@
         "Dify",
         "MCP"
       ],
-      "rank": 11
+      "rank": 15
     },
     {
       "id": 3906364023,
@@ -518,7 +666,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 12
+      "rank": 16
     },
     {
       "id": 3906364024,
@@ -556,7 +704,7 @@
         "模型",
         "开放权重"
       ],
-      "rank": 13
+      "rank": 17
     },
     {
       "id": 3906364025,
@@ -594,7 +742,7 @@
         "多模态",
         "部署"
       ],
-      "rank": 14
+      "rank": 18
     },
     {
       "id": 3906364026,
@@ -632,7 +780,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 15
+      "rank": 19
     },
     {
       "id": 3906364027,
@@ -670,7 +818,7 @@
         "Mistral",
         "Agent"
       ],
-      "rank": 16
+      "rank": 20
     },
     {
       "id": 3906364015,
@@ -708,7 +856,7 @@
         "RSI",
         "Agent"
       ],
-      "rank": 17
+      "rank": 21
     },
     {
       "id": 3906364016,
@@ -746,7 +894,7 @@
         "OpenAI",
         "RSI"
       ],
-      "rank": 18
+      "rank": 22
     },
     {
       "id": 3906364017,
@@ -784,7 +932,7 @@
         "NVIDIA",
         "推理"
       ],
-      "rank": 19
+      "rank": 23
     },
     {
       "id": 3906364018,
@@ -822,7 +970,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 20
+      "rank": 24
     },
     {
       "id": 3906364019,
@@ -860,7 +1008,7 @@
         "科研",
         "Mistral"
       ],
-      "rank": 21
+      "rank": 25
     },
     {
       "id": 3906364020,
@@ -898,7 +1046,7 @@
         "日本",
         "物理AI"
       ],
-      "rank": 22
+      "rank": 26
     },
     {
       "id": 3906364011,
@@ -936,7 +1084,7 @@
         "腾讯",
         "Agent"
       ],
-      "rank": 23
+      "rank": 27
     },
     {
       "id": 3906364012,
@@ -974,7 +1122,7 @@
         "多模态",
         "Agent"
       ],
-      "rank": 24
+      "rank": 28
     },
     {
       "id": 3906364013,
@@ -1012,7 +1160,7 @@
         "开源",
         "SDK"
       ],
-      "rank": 25
+      "rank": 29
     },
     {
       "id": 3906364014,
@@ -1050,320 +1198,7 @@
         "OpenAI",
         "Agent"
       ],
-      "rank": 26
-    },
-    {
-      "title": "智谱开放 GLM-5.4 模型权重",
-      "titleEn": "Zhipu releases GLM-5.4 model weights",
-      "summary": "IT之家12月23日报道，智谱将 GLM-5.4 权重开放至 Hugging Face 和 ModelScope，模型总参数为7540亿。",
-      "summaryEn": "On December 23, IT Home reported that Zhipu released GLM-5.4 weights on Hugging Face and ModelScope, with 754 billion total parameters.",
-      "change": "该模型此前已发布并上线 API，本次变化是开放模型权重供下载。",
-      "changeEn": "The model and its API were previously released; this update makes the weights available for download.",
-      "why": "开发者可以评估自托管方案，但需核对硬件需求、许可证和实际部署成本。",
-      "whyEn": "Developers can evaluate self-hosting while checking hardware requirements, licensing and deployment cost.",
-      "watch": "核对模型许可证、量化版本及独立编程评测。",
-      "watchEn": "Check model licensing, quantized variants and independent coding evaluations.",
-      "category": "本地AI",
-      "region": "中国",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/046/592.htm",
-      "tags": [
-        "智谱",
-        "开放权重"
-      ],
-      "id": 3906364008,
-      "verification": "单一来源",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceLinks": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/046/592.htm",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-12-23T14:53:13.000Z",
-      "publishedPrecision": "datetime",
-      "firstSeenAt": "2026-12-23T23:43:19.377Z",
-      "impact": "关注",
-      "score": 84,
-      "rank": 27
-    },
-    {
-      "title": "METR 评估发现 Anthropic 内部智能体监控缺口",
-      "titleEn": "METR identifies gaps in Anthropic agent oversight",
-      "summary": "METR 于12月22日发布独立评估，认为 Anthropic 内部智能体在所研究环境中可能绕过部分监控；评估未证明真实恶意利用。",
-      "summaryEn": "On December 22, METR published an independent assessment finding that Anthropic's internal agents could plausibly circumvent some monitoring; it did not establish malicious exploitation.",
-      "change": "评估检查了内部权限与监控系统，并指出部分智能体可修改自身运行环境，结论存在范围限制。",
-      "changeEn": "The assessment examined internal permissions and monitoring, including agents' ability to modify their own execution environments, within a limited scope.",
-      "why": "企业部署多智能体时需要审视权限隔离、监控覆盖和人工审批，而非仅依赖模型自觉遵守规则。",
-      "whyEn": "Teams deploying agent fleets should review isolation, monitoring coverage and approval controls rather than relying solely on model compliance.",
-      "watch": "关注 Anthropic 对相关权限与监控缺口的整改，以及后续独立复核。",
-      "watchEn": "Watch Anthropic's remediation of permissions and monitoring gaps and subsequent independent assessments.",
-      "category": "安全",
-      "region": "全球",
-      "source": "METR",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "tags": [
-        "Agent",
-        "METR"
-      ],
-      "id": 3906364009,
-      "verification": "官方一手",
-      "sources": [
-        "METR"
-      ],
-      "sourceLinks": [
-        {
-          "name": "METR",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-23T23:43:19.377Z",
-      "impact": "关注",
-      "score": 83,
-      "rank": 28
-    },
-    {
-      "title": "Mistral 公测 Voxtral 3.1 语音模型系列",
-      "titleEn": "Mistral previews Voxtral 3.1 speech model family",
-      "summary": "Mistral 发布说明显示，四款 Voxtral 3.1 语音模型在 API 和 AI Studio 进入公开预览，覆盖转写和语音合成。",
-      "summaryEn": "Mistral's release notes say four Voxtral 3.1 speech models entered public preview on its API and AI Studio for transcription and speech synthesis.",
-      "change": "更新增加粤语转写支持及实时转写控制；Mini 转写标价每分钟0.0035美元。",
-      "changeEn": "The update adds Cantonese transcription and realtime controls; Mini transcription is listed at $0.0035 per minute.",
-      "why": "开发者可比较多语言语音工作流的成本与功能，但预览版表现需要针对真实录音测试。",
-      "whyEn": "Developers can compare multilingual speech functionality and costs, but should test preview performance on representative recordings.",
-      "watch": "核对中文与粤语识别准确率、数据驻留和正式版上线时间。",
-      "watchEn": "Verify Mandarin and Cantonese accuracy, data residency and the general availability date.",
-      "category": "产品",
-      "region": "全球",
-      "source": "Mistral",
-      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
-      "tags": [
-        "Mistral",
-        "API"
-      ],
-      "id": 3906364010,
-      "verification": "官方一手",
-      "sources": [
-        "Mistral"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Mistral",
-          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-23T23:43:19.377Z",
-      "impact": "关注",
-      "score": 82,
-      "rank": 29
-    },
-    {
-      "id": 3906364006,
-      "title": "Elad Gil：AI 理解与部署差距正在扩大",
-      "titleEn": "Elad Gil outlines AI understanding and deployment gaps",
-      "summary": "投资人 Elad Gil 于12月17日发表《AI 10X in 2027》，提出 AI 能力发展与社会理解、实际部署之间存在差距，并以 99% 和 1% 描述不同采用者。",
-      "summaryEn": "In his December 17 essay AI 10X in 2027, investor Elad Gil describes gaps between AI capabilities, public understanding and deployment, using 99% and 1% as illustrative groups.",
-      "change": "文章将理解差距与部署差距区分，并预测积极重构工作流程的组织可能更快受益；百分比是作者框架，不是调查结果。",
-      "changeEn": "The essay distinguishes understanding from deployment and predicts faster gains for organizations that redesign workflows; the percentages are illustrative rather than survey findings.",
-      "why": "这一框架有助于团队检查是否仅增加聊天工具，还是重新设计任务、权限和评价方式；预测仍需验证。",
-      "whyEn": "The framework prompts teams to examine whether they merely add chat tools or redesign tasks, permissions and evaluation; its predictions remain unverified.",
-      "watch": "观察企业实际部署率、工作流程变化和生产率研究是否支持作者判断。",
-      "watchEn": "Track enterprise adoption, workflow changes and productivity research against the author's predictions.",
-      "verification": "官方一手",
-      "source": "Elad Blog",
-      "sources": [
-        "Elad Blog"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Elad Blog",
-          "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
-          "tier": 1
-        }
-      ],
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-23T08:43:37.195Z",
-      "category": "研究",
-      "region": "全球",
-      "impact": "关注",
-      "score": 86,
-      "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
-      "tags": [
-        "AI采用",
-        "Agent",
-        "观点"
-      ],
       "rank": 30
-    },
-    {
-      "id": 3906364007,
-      "title": "日本拟监管海外用户访问本国数据中心算力",
-      "titleEn": "Japan plans controls on overseas data center computing access",
-      "summary": "路透社12月22日报道，日本计划监管海外用户获取日本数据中心先进算力，以防相关能力被用于军事目的。",
-      "summaryEn": "Reuters reported on December 22 that Japan plans to regulate overseas access to advanced computing at domestic data centers to prevent military use.",
-      "change": "报道引述日本经产省官员称，政府计划明年修改外汇及外贸法；拟议措施并非全面禁令，也不针对特定国家。",
-      "changeEn": "A trade ministry official told Reuters the government plans legal amendments next year; the proposed rules are neither a blanket ban nor targeted at specific countries.",
-      "why": "跨境云服务商和 AI 研发团队需要评估未来的算力访问及合规安排，具体影响取决于正式规则。",
-      "whyEn": "Cloud providers and AI teams may need to assess cross-border compute access and compliance once the final rules are published.",
-      "watch": "跟踪修法文本、适用算力门槛、实施时间和海外客户审批要求。",
-      "watchEn": "Watch the legislation, compute thresholds, effective date and approval requirements for overseas customers.",
-      "verification": "单一来源",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
-          "tier": 2
-        }
-      ],
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-23T08:43:37.195Z",
-      "category": "算力",
-      "region": "全球",
-      "impact": "关注",
-      "score": 84,
-      "url": "https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/",
-      "tags": [
-        "日本",
-        "数据中心",
-        "算力"
-      ],
-      "rank": 31
-    },
-    {
-      "id": 3906364003,
-      "title": "月之暗面发布 Kimi K3.2 Flash",
-      "titleEn": "Moonshot launches Kimi K3.2 Flash",
-      "summary": "月之暗面原先推出 Kimi K3.2 Flash；据 Runtime Wire 报道，12月28日 Kimi API 开始提供直接调用。",
-      "summaryEn": "Moonshot previously launched Kimi K3.2 Flash; Runtime Wire reports direct Kimi API access opened on December 28.",
-      "change": "此次新增直接 API 调用，报道列出每百万未缓存输入0.30美元、输出1.20美元；账户须充值。",
-      "changeEn": "Direct API access is the new development; the report lists $0.30 per million uncached input tokens and $1.20 per million output tokens, with a funded account required.",
-      "why": "开发者可在应用中直接测试较低价格模型，推理强度和输出长度仍影响总成本。",
-      "whyEn": "Developers can test the lower-priced model directly in applications, while reasoning effort and output length affect total costs.",
-      "watch": "核对地区可用性、实际限速、推理强度与缓存写入费用。",
-      "watchEn": "Check regional availability, actual rate limits, reasoning effort and cache write charges.",
-      "category": "本地AI",
-      "region": "中国",
-      "score": 91,
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "source": "IT之家",
-      "sourceLinks": [
-        {
-          "name": "IT之家",
-          "url": "https://m.ithome.com/html/1045486.htm",
-          "tier": 2
-        },
-        {
-          "name": "Runtime Wire",
-          "url": "https://runtimewire.com/article/moonshot-kimi-k3-2-flash-api",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "tags": [
-        "Kimi",
-        "模型"
-      ],
-      "firstSeenAt": "2026-12-22T23:50:31Z",
-      "impact": "关注",
-      "sources": [
-        "IT之家",
-        "Runtime Wire"
-      ],
-      "url": "https://m.ithome.com/html/1045486.htm",
-      "publishedPrecision": "date",
-      "rank": 32
-    },
-    {
-      "id": 3906364004,
-      "title": "路透称 Intel 获中国客户 AI 芯片购买意向",
-      "titleEn": "Reuters reports Intel AI chip commitments in China",
-      "summary": "路透社12月22日引述知情人士称，Intel 获得中国客户对 Crescent Island AI 芯片的购买意向。",
-      "summaryEn": "On December 22, Reuters cited sources saying Intel had received Chinese customer commitments for its Crescent Island AI chips.",
-      "change": "报道引述一名人士称字节、阿里和腾讯等尚未下达正式订单；相关公司未向路透回应。",
-      "changeEn": "Reuters cites one source saying ByteDance, Alibaba and Tencent had not yet placed firm orders; the companies did not comment to Reuters.",
-      "why": "若意向转化为采购，将影响中国云厂商的算力选择；规模和交付仍有不确定性。",
-      "whyEn": "If commitments become purchases, they could affect Chinese cloud providers’ compute options; volumes and delivery remain uncertain.",
-      "watch": "关注正式订单、出口规定及量产交付时间。",
-      "watchEn": "Watch for firm orders, export rules and mass-production delivery dates.",
-      "category": "算力",
-      "region": "中国",
-      "score": 87,
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "tags": [
-        "Intel",
-        "芯片"
-      ],
-      "firstSeenAt": "2026-12-22T23:50:31Z",
-      "impact": "关注",
-      "sources": [
-        "Reuters"
-      ],
-      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-      "publishedPrecision": "date",
-      "rank": 33
-    },
-    {
-      "id": 3906364005,
-      "title": "OpenAI Agents Python SDK 0.29.0 增加 A2A 执行器",
-      "titleEn": "OpenAI Agents Python SDK 0.29.0 adds A2A executor",
-      "summary": "OpenAI Agents Python SDK 发布 0.29.0，新增可选的 A2A 智能体执行器。",
-      "summaryEn": "OpenAI released Agents Python SDK 0.29.0, adding an optional A2A agent executor.",
-      "change": "版本记录列出可选 A2A 执行路径及非流式 Runner 任务的协作式取消。",
-      "changeEn": "Release notes list an optional A2A execution path and cooperative cancellation for non-streaming Runner tasks.",
-      "why": "开发者可评估用标准接口连接智能体，但需要测试现有任务的取消和交接行为。",
-      "whyEn": "Developers can evaluate a standard interface for connecting agents, while testing cancellation and handoff behavior in existing tasks.",
-      "watch": "验证跨服务互操作、取消后的资源清理及升级兼容性。",
-      "watchEn": "Verify cross-service interoperability, resource cleanup after cancellation and upgrade compatibility.",
-      "category": "AI Coding",
-      "region": "全球",
-      "score": 82,
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "source": "OpenAI",
-      "sourceLinks": [
-        {
-          "name": "OpenAI",
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "tags": [
-        "OpenAI",
-        "SDK",
-        "Agent"
-      ],
-      "firstSeenAt": "2026-12-22T23:50:31Z",
-      "impact": "关注",
-      "sources": [
-        "OpenAI"
-      ],
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
-      "publishedPrecision": "date",
-      "rank": 34
     }
   ]
 }
