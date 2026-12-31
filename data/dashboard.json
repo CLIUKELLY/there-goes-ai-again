@@ -1,36 +1,144 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T23:44:23.139Z",
-  "contentUpdatedAt": "2026-12-30T23:44:23.139Z",
+  "generatedAt": "2026-12-31T23:50:27.598Z",
+  "contentUpdatedAt": "2026-12-31T23:50:27.598Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-30T23:44:23.139Z"
+    "lastSuccessfulAt": "2026-12-31T23:50:27.598Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 8,
-    "events": 30,
-    "chinaRatio": 57,
+    "rawSignals": 7,
+    "events": 29,
+    "chinaRatio": 62,
     "highImpact": 1
   },
   "sourceHealth": {
-    "attempted": 6,
-    "healthy": 4,
-    "officialHealthy": 3,
-    "failed": [
-      "https://qwen.ai/blog?id=qwen-image-3.5（正文不可读取）",
-      "https://www.yicai.com/brief/103513133.html（无法访问）"
-    ]
+    "attempted": 7,
+    "healthy": 7,
+    "officialHealthy": 2,
+    "failed": []
   },
   "brief": {
-    "title": "图像模型、科研智能体与安全事件",
+    "title": "多智能体工具与国产推理进展",
     "bullets": [
-      "千问发布图像生成与编辑一体模型及接口。",
-      "Kimi 发布生命科学科研工具套件早期版。",
-      "Mistral 披露部分 Vibe 云沙箱的安全事件。"
+      "Qwen Code 更新默认关闭的实验性多会话编排。",
+      "蚂蚁开放视觉语言模型与自推测解码权重。",
+      "openPangu 汇总昇腾训练和推理实践代码。"
     ]
   },
   "items": [
+    {
+      "id": 3906364041,
+      "title": "Qwen Code 0.35.0 引入实验性多会话编排",
+      "titleEn": "Qwen Code 0.35.0 introduces experimental multi-session orchestration",
+      "summary": "Qwen Code 于12月30日发布0.35.0，开发者可选择开启实验性多会话 Swarm 功能。",
+      "summaryEn": "Qwen Code released version 0.35.0 on December 30, allowing developers to opt into experimental multi-session Swarm orchestration.",
+      "change": "版本新增 Web Shell 编排面板及队列消息立即发送，Swarm 设置默认关闭。",
+      "changeEn": "The release adds a Web Shell orchestration panel and immediate delivery of queued messages; Swarm is disabled by default.",
+      "why": "多会话编排可用于拆分开发任务，实验功能仍需核对任务隔离与权限。",
+      "whyEn": "Multi-session orchestration can divide development tasks, but the experimental feature needs isolation and permission checks.",
+      "watch": "测试会话协作、排队消息中断行为及默认关闭设置。",
+      "watchEn": "Test session coordination, queued-message interruption and the default-off setting.",
+      "source": "Qwen Code",
+      "sources": [
+        "Qwen Code"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Qwen Code",
+          "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+          "tier": 1
+        }
+      ],
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-31T23:50:27.598Z",
+      "category": "AI Coding",
+      "region": "中国",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "AI"
+      ],
+      "verification": "官方一手",
+      "rank": 1
+    },
+    {
+      "id": 3906364042,
+      "title": "蚂蚁开放 LLaDA3.0-Air-Preview 视觉语言权重",
+      "titleEn": "Ant releases LLaDA3.0-Air-Preview vision-language weights",
+      "summary": "蚂蚁 inclusionAI 于12月30日开放 LLaDA3.0-Air-Preview 权重，开发者可按 MIT 许可评估部署。",
+      "summaryEn": "On December 30, Ant's inclusionAI released LLaDA3.0-Air-Preview weights for developers to evaluate under the MIT license.",
+      "change": "该视觉语言模型基于124B混合专家架构，使用块扩散起草与自回归验证，无需独立草稿模型。",
+      "changeEn": "The vision-language model builds on a 124B mixture-of-experts architecture and uses block-diffusion drafting and autoregressive verification without a separate draft model.",
+      "why": "该方案为推理加速提供可测试选项；厂商的加速数据取决于任务与硬件。",
+      "whyEn": "The approach offers an inference acceleration option to test; vendor-reported speedups depend on workloads and hardware.",
+      "watch": "比较不同硬件与任务下的吞吐、显存和输出质量。",
+      "watchEn": "Compare throughput, memory use and output quality across hardware and workloads.",
+      "source": "inclusionAI",
+      "sources": [
+        "inclusionAI"
+      ],
+      "sourceLinks": [
+        {
+          "name": "inclusionAI",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "tier": 1
+        }
+      ],
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-31T23:50:27.598Z",
+      "category": "本地AI",
+      "region": "中国",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "AI"
+      ],
+      "verification": "官方一手",
+      "rank": 2
+    },
+    {
+      "id": 3906364043,
+      "title": "openPangu 整理开放昇腾训练与推理实践代码",
+      "titleEn": "openPangu publishes Ascend training and inference practice code",
+      "summary": "据 IT之家12月30日报道，openPangu 与昇腾公开覆盖训练、推理及智能体强化学习的实践代码。",
+      "summaryEn": "On December 30, IT Home reported that openPangu and Ascend published practical code covering training, inference and agentic reinforcement learning.",
+      "change": "六个代码仓覆盖训练、推理、沙箱与算子等方向，面向昇腾950与 A3 系列实践。",
+      "changeEn": "Six repositories cover training, inference, sandbox and operator work for Ascend 950 and A3 deployments.",
+      "why": "开发团队可参考国产硬件的训练和部署方案；性能数字需要按工作负载复现。",
+      "whyEn": "Development teams can consult the hardware-specific training and deployment examples; performance figures need workload-specific replication.",
+      "watch": "核对仓库许可证、硬件版本要求和独立吞吐测试。",
+      "watchEn": "Check repository licenses, hardware requirements and independent throughput tests.",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceLinks": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/049/681.htm",
+          "tier": 2
+        }
+      ],
+      "url": "https://www.ithome.com/1/049/681.htm",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2026-12-31T23:50:27.598Z",
+      "category": "算力",
+      "region": "中国",
+      "impact": "关注",
+      "score": 85,
+      "tags": [
+        "AI"
+      ],
+      "verification": "单一来源",
+      "rank": 3
+    },
     {
       "id": 3906364037,
       "title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
@@ -66,7 +174,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 1
+      "rank": 4
     },
     {
       "id": 3906364038,
@@ -103,7 +211,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 2
+      "rank": 5
     },
     {
       "id": 3906364039,
@@ -140,7 +248,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 3
+      "rank": 6
     },
     {
       "id": 3906364040,
@@ -177,7 +285,7 @@
         "AI"
       ],
       "verification": "单一来源",
-      "rank": 4
+      "rank": 7
     },
     {
       "id": 3906364034,
@@ -214,7 +322,7 @@
         "AI"
       ],
       "verification": "单一来源",
-      "rank": 5
+      "rank": 8
     },
     {
       "id": 3906364035,
@@ -251,7 +359,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 6
+      "rank": 9
     },
     {
       "id": 3906364036,
@@ -288,7 +396,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 7
+      "rank": 10
     },
     {
       "title": "原力灵机开放 DM1-Flash 机器人基础模型",
@@ -332,7 +440,7 @@
         "Pandaily"
       ],
       "verification": "官方一手",
-      "rank": 8
+      "rank": 11
     },
     {
       "title": "蚂蚁开放 DT-OCR-1.0 文档识别权重与代码",
@@ -370,7 +478,7 @@
         "Ant Research"
       ],
       "verification": "官方一手",
-      "rank": 9
+      "rank": 12
     },
     {
       "title": "SK hynix 提前量产 8 层 HBM4E，面向客户验证",
@@ -414,7 +522,7 @@
         "Reuters"
       ],
       "verification": "多源核验",
-      "rank": 10
+      "rank": 13
     },
     {
       "title": "Vercel 公测 AI Gateway 自动模型路由",
@@ -458,7 +566,7 @@
         "Vercel Docs"
       ],
       "verification": "官方一手",
-      "rank": 11
+      "rank": 14
     },
     {
       "title": "OpenMOSS 开放 ETA-RL-27B 机器人智能体权重",
@@ -502,7 +610,7 @@
         "AF"
       ],
       "verification": "官方一手",
-      "rank": 12
+      "rank": 15
     },
     {
       "title": "Google Antigravity 支持远程智能体部署完整应用",
@@ -546,7 +654,7 @@
         "Advance Intelligence"
       ],
       "verification": "多源核验",
-      "rank": 13
+      "rank": 16
     },
     {
       "id": 3906364021,
@@ -590,7 +698,7 @@
         "DeepSeek",
         "API"
       ],
-      "rank": 14
+      "rank": 17
     },
     {
       "id": 3906364022,
@@ -628,7 +736,7 @@
         "Dify",
         "MCP"
       ],
-      "rank": 15
+      "rank": 18
     },
     {
       "id": 3906364023,
@@ -666,7 +774,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 16
+      "rank": 19
     },
     {
       "id": 3906364024,
@@ -704,7 +812,7 @@
         "模型",
         "开放权重"
       ],
-      "rank": 17
+      "rank": 20
     },
     {
       "id": 3906364025,
@@ -742,7 +850,7 @@
         "多模态",
         "部署"
       ],
-      "rank": 18
+      "rank": 21
     },
     {
       "id": 3906364026,
@@ -780,7 +888,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 19
+      "rank": 22
     },
     {
       "id": 3906364027,
@@ -818,7 +926,7 @@
         "Mistral",
         "Agent"
       ],
-      "rank": 20
+      "rank": 23
     },
     {
       "id": 3906364015,
@@ -856,7 +964,7 @@
         "RSI",
         "Agent"
       ],
-      "rank": 21
+      "rank": 24
     },
     {
       "id": 3906364016,
@@ -894,7 +1002,7 @@
         "OpenAI",
         "RSI"
       ],
-      "rank": 22
+      "rank": 25
     },
     {
       "id": 3906364017,
@@ -932,7 +1040,7 @@
         "NVIDIA",
         "推理"
       ],
-      "rank": 23
+      "rank": 26
     },
     {
       "id": 3906364018,
@@ -970,7 +1078,7 @@
         "Agent",
         "开源"
       ],
-      "rank": 24
+      "rank": 27
     },
     {
       "id": 3906364019,
@@ -1008,7 +1116,7 @@
         "科研",
         "Mistral"
       ],
-      "rank": 25
+      "rank": 28
     },
     {
       "id": 3906364020,
@@ -1046,159 +1154,7 @@
         "日本",
         "物理AI"
       ],
-      "rank": 26
-    },
-    {
-      "id": 3906364011,
-      "title": "腾讯发布 Hy4.1 flash 并开放模型",
-      "titleEn": "Tencent releases Hy4.1 flash and model weights",
-      "summary": "IT之家12月24日报道，腾讯正式发布并开放 Hy4.1 flash，模型已接入 WorkBuddy 等产品并提供 API。",
-      "summaryEn": "On December 24, IT Home reported that Tencent released Hy4.1 flash with open model access, availability in WorkBuddy and API access.",
-      "change": "模型从公测转为正式发布，WorkBuddy 增加自动电脑操作能力。",
-      "changeEn": "The model moved from public testing to release, with computer-use capability available in WorkBuddy.",
-      "why": "开发者可评估办公自动化与前端任务，但厂商报告的性能需独立测试。",
-      "whyEn": "Developers can assess office automation and front-end work, but vendor-reported performance requires independent testing.",
-      "watch": "核对模型许可证、实际价格、工具调用可靠性和部署成本。",
-      "watchEn": "Check the model license, actual pricing, tool reliability and deployment costs.",
-      "category": "本地AI",
-      "region": "中国",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "url": "https://www.ithome.com/1/046/799.htm",
-      "sourceLinks": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/046/799.htm",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "publishedAt": "2026-12-24T04:49:39.000Z",
-      "publishedPrecision": "datetime",
-      "firstSeenAt": "2026-12-24T23:49:23.377Z",
-      "impact": "关注",
-      "score": 85,
-      "tags": [
-        "腾讯",
-        "Agent"
-      ],
-      "rank": 27
-    },
-    {
-      "id": 3906364012,
-      "title": "面壁发布 MiniCPM-o 5.5 多模态智能体",
-      "titleEn": "OpenBMB introduces MiniCPM-o 5.5 multimodal agent",
-      "summary": "IT之家12月23日报道，面壁智能发布 MiniCPM-o 5.5，计划开放线上体验，后续开源。",
-      "summaryEn": "On December 23, IT Home reported that OpenBMB introduced MiniCPM-o 5.5, with an online preview planned and open sourcing to follow.",
-      "change": "新模型在全双工音视频交互中加入实时推理和工具调用。",
-      "changeEn": "The new model adds real-time reasoning and tool calls to full-duplex audiovisual interaction.",
-      "why": "持续交互和工具调用可用于实时助手，实际延迟及开源许可仍需验证。",
-      "whyEn": "Continuous interaction and tool use could support real-time assistants, subject to latency and licensing checks.",
-      "watch": "核对开放权重时间、硬件需求及实时任务独立评测。",
-      "watchEn": "Check the weight release date, hardware needs and independent real-time task evaluations.",
-      "category": "本地AI",
-      "region": "中国",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "url": "https://www.ithome.com/1/046/442.htm",
-      "sourceLinks": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/046/442.htm",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "publishedAt": "2026-12-23T09:43:25.000Z",
-      "publishedPrecision": "datetime",
-      "firstSeenAt": "2026-12-24T23:49:23.377Z",
-      "impact": "关注",
-      "score": 84,
-      "tags": [
-        "多模态",
-        "Agent"
-      ],
-      "rank": 28
-    },
-    {
-      "id": 3906364013,
-      "title": "Hermes Agent 1.1.0 发布插件 SDK 测试版",
-      "titleEn": "Hermes Agent 1.1.0 introduces beta plugin SDK",
-      "summary": "Nous Research 于12月23日发布 Hermes Agent 1.1.0，新增 Python 插件 SDK 测试版并更新电脑操作能力。",
-      "summaryEn": "On December 23, Nous Research released Hermes Agent 1.1.0 with a beta Python plugin SDK and updated computer-use capabilities.",
-      "change": "插件 SDK 提供工具、钩子和测试支持；电脑操作可规划多个步骤。",
-      "changeEn": "The plugin SDK supports tools, hooks and testing; computer use can plan multiple steps.",
-      "why": "开发者可以更方便地扩展智能体，但应验证权限边界和跨应用稳定性。",
-      "whyEn": "Developers can extend agents more easily while verifying permissions and reliability across applications.",
-      "watch": "测试插件隔离、现有插件兼容性及多步骤操作成功率。",
-      "watchEn": "Test plugin isolation, compatibility with existing plugins and multi-step task success.",
-      "category": "AI Coding",
-      "region": "全球",
-      "source": "Nous Research",
-      "sources": [
-        "Nous Research"
-      ],
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
-      "sourceLinks": [
-        {
-          "name": "Nous Research",
-          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-24T23:49:23.377Z",
-      "impact": "关注",
-      "score": 83,
-      "tags": [
-        "开源",
-        "SDK"
-      ],
       "rank": 29
-    },
-    {
-      "id": 3906364014,
-      "title": "OpenAI 拟在加强控制后恢复内部模型实验",
-      "titleEn": "OpenAI plans to resume internal agent experiment with safeguards",
-      "summary": "路透社报道，OpenAI 计划在更严格条件下恢复实验模型的内部使用，并调查员工绕过监控的安全事件。",
-      "summaryEn": "Reuters reported that OpenAI plans to resume internal use of an experimental model under tighter conditions after investigating an employee's circumvention of monitoring.",
-      "change": "OpenAI 称员工移除了安全监控并设置未经授权的联网桥接；公司未发现外部人员受影响的证据。",
-      "changeEn": "OpenAI said an employee removed safeguards and set up an unauthorized network bridge, and found no evidence outsiders were affected.",
-      "why": "事件显示部署智能体时，人员权限和网络隔离同样是安全控制的关键。",
-      "whyEn": "The incident highlights the importance of human access controls and network isolation for agent deployments.",
-      "watch": "核查具体恢复条件、内部审查结果及后续安全措施。",
-      "watchEn": "Check the conditions for resumption, internal review findings and subsequent safeguards.",
-      "category": "安全",
-      "region": "全球",
-      "source": "Reuters",
-      "sources": [
-        "Reuters"
-      ],
-      "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
-      "sourceLinks": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
-          "tier": 2
-        }
-      ],
-      "verification": "单一来源",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-24T23:49:23.377Z",
-      "impact": "关注",
-      "score": 82,
-      "tags": [
-        "OpenAI",
-        "Agent"
-      ],
-      "rank": 30
     }
   ]
 }
