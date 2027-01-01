@@ -1,33 +1,144 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T23:50:27.598Z",
-  "contentUpdatedAt": "2026-12-31T23:50:27.598Z",
+  "generatedAt": "2027-01-01T23:48:19.317Z",
+  "contentUpdatedAt": "2027-01-01T23:48:19.317Z",
   "status": {
     "state": "fresh",
-    "lastSuccessfulAt": "2026-12-31T23:50:27.598Z"
+    "lastSuccessfulAt": "2027-01-01T23:48:19.317Z"
   },
   "mode": "GPT 联网研究 · 7天滚动数据 · 非RSS",
   "stats": {
-    "rawSignals": 7,
-    "events": 29,
-    "chinaRatio": 62,
+    "rawSignals": 8,
+    "events": 26,
+    "chinaRatio": 65,
     "highImpact": 1
   },
   "sourceHealth": {
-    "attempted": 7,
-    "healthy": 7,
-    "officialHealthy": 2,
+    "attempted": 6,
+    "healthy": 6,
+    "officialHealthy": 3,
     "failed": []
   },
   "brief": {
-    "title": "多智能体工具与国产推理进展",
+    "title": "前沿模型测试与开放权重更新",
     "bullets": [
-      "Qwen Code 更新默认关闭的实验性多会话编排。",
-      "蚂蚁开放视觉语言模型与自推测解码权重。",
-      "openPangu 汇总昇腾训练和推理实践代码。"
+      "Grok 5 开放测试，API 面向部分企业团队。",
+      "River AI 发布大规模预训练基座模型权重。",
+      "Arcee 开放两个稀疏混合专家基座模型。"
     ]
   },
   "items": [
+    {
+      "id": 3906364044,
+      "title": "SpaceXSI 开放 Grok 5 测试版并限制 API 准入",
+      "titleEn": "SpaceXSI opens Grok 5 beta with limited API access",
+      "summary": "SpaceXSI 于12月31日推出 Grok 5 测试版，官方文档称 API 目前仅向部分企业团队开放。",
+      "summaryEn": "On December 31, SpaceXSI launched Grok 5 in beta; official documentation limits API access to selected enterprise teams.",
+      "change": "测试版接受文字和图片输入，支持工具调用；官方文档列出57.6万 token 上下文。",
+      "changeEn": "The beta accepts text and image inputs, supports tool calls and lists a 576,000-token context window in the official documentation.",
+      "why": "开发者获得新的编码与智能体模型选择，但权限、成本和实际效果仍需试用。",
+      "whyEn": "Developers gain another coding and agent model option, subject to access, cost and practical evaluation.",
+      "watch": "核查测试资格、实际价格、模型卡及独立任务评测。",
+      "watchEn": "Check beta eligibility, actual pricing, the model card and independent task evaluations.",
+      "source": "SpaceXSI",
+      "sources": [
+        "SpaceXSI"
+      ],
+      "sourceLinks": [
+        {
+          "name": "SpaceXSI",
+          "url": "https://docs.grok.com/developers/grok-5-beta",
+          "tier": 1
+        }
+      ],
+      "url": "https://docs.grok.com/developers/grok-5-beta",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2027-01-01T23:48:19.317Z",
+      "category": "模型",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "tags": [
+        "模型"
+      ],
+      "verification": "官方一手",
+      "rank": 1
+    },
+    {
+      "id": 3906364045,
+      "title": "River AI 开放 River-1-Base 基座模型权重",
+      "titleEn": "River AI releases River-1-Base foundation model weights",
+      "summary": "River AI 于12月31日开放 River-1-Base 权重，供研究者和开发者评估预训练基座模型。",
+      "summaryEn": "On December 31, River AI released River-1-Base weights for researchers and developers to evaluate the pretrained foundation model.",
+      "change": "公司称模型总参数2.66万亿、每 token 激活528亿，提供100万 token 上下文。",
+      "changeEn": "The company describes 2.66 trillion total parameters, 52.8 billion active per token and a one-million-token context.",
+      "why": "开放基座为定制模型提供选择，但厂商训练效率与评测声明尚需独立复现。",
+      "whyEn": "The released base model offers a customization option, while the vendor's training-efficiency and evaluation claims need independent replication.",
+      "watch": "检查权重许可、硬件资源、后训练效果和独立基准。",
+      "watchEn": "Check the weight license, hardware requirements, post-training results and independent benchmarks.",
+      "source": "River AI",
+      "sources": [
+        "River AI"
+      ],
+      "sourceLinks": [
+        {
+          "name": "River AI",
+          "url": "https://river.ai/river-1-base",
+          "tier": 1
+        }
+      ],
+      "url": "https://river.ai/river-1-base",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2027-01-01T23:48:19.317Z",
+      "category": "开源",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "tags": [
+        "模型"
+      ],
+      "verification": "官方一手",
+      "rank": 2
+    },
+    {
+      "id": 3906364046,
+      "title": "Arcee 发布 Neo-Flash 与 Neo-Lite 基座模型",
+      "titleEn": "Arcee releases Neo-Flash and Neo-Lite base models",
+      "summary": "Arcee AI 于1月1日发布第二代预训练基座模型 Neo-Flash-Base 与 Neo-Lite-Base，提供公开权重。",
+      "summaryEn": "On January 1, Arcee AI released public weights for Neo-Flash-Base and Neo-Lite-Base, its second-generation pretrained base models.",
+      "change": "模型采用稀疏混合专家架构，Neo-Flash 使用循环层设计；厂商报告的训练效率尚待独立核验。",
+      "changeEn": "The models use sparse mixture-of-experts architectures, with looped layers in Neo-Flash; the vendor's training-efficiency claims await independent verification.",
+      "why": "开放基座允许研究者比较循环架构和后训练选择，部署仍取决于硬件和许可。",
+      "whyEn": "Released base models let researchers compare looped architectures and post-training choices, subject to hardware and licensing.",
+      "watch": "核验许可证、显存需求、下游微调效果及独立表现。",
+      "watchEn": "Verify the license, memory requirements, downstream fine-tuning results and independent performance.",
+      "source": "Arcee AI",
+      "sources": [
+        "Arcee AI"
+      ],
+      "sourceLinks": [
+        {
+          "name": "Arcee AI",
+          "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+          "tier": 1
+        }
+      ],
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "publishedPrecision": "date",
+      "firstSeenAt": "2027-01-01T23:48:19.317Z",
+      "category": "模型",
+      "region": "全球",
+      "impact": "关注",
+      "score": 88,
+      "tags": [
+        "模型"
+      ],
+      "verification": "官方一手",
+      "rank": 3
+    },
     {
       "id": 3906364041,
       "title": "Qwen Code 0.35.0 引入实验性多会话编排",
@@ -63,7 +174,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 1
+      "rank": 4
     },
     {
       "id": 3906364042,
@@ -100,7 +211,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 2
+      "rank": 5
     },
     {
       "id": 3906364043,
@@ -137,7 +248,7 @@
         "AI"
       ],
       "verification": "单一来源",
-      "rank": 3
+      "rank": 6
     },
     {
       "id": 3906364037,
@@ -174,7 +285,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 4
+      "rank": 7
     },
     {
       "id": 3906364038,
@@ -211,7 +322,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 5
+      "rank": 8
     },
     {
       "id": 3906364039,
@@ -248,7 +359,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 6
+      "rank": 9
     },
     {
       "id": 3906364040,
@@ -285,7 +396,7 @@
         "AI"
       ],
       "verification": "单一来源",
-      "rank": 7
+      "rank": 10
     },
     {
       "id": 3906364034,
@@ -322,7 +433,7 @@
         "AI"
       ],
       "verification": "单一来源",
-      "rank": 8
+      "rank": 11
     },
     {
       "id": 3906364035,
@@ -359,7 +470,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 9
+      "rank": 12
     },
     {
       "id": 3906364036,
@@ -396,7 +507,7 @@
         "AI"
       ],
       "verification": "官方一手",
-      "rank": 10
+      "rank": 13
     },
     {
       "title": "原力灵机开放 DM1-Flash 机器人基础模型",
@@ -440,7 +551,7 @@
         "Pandaily"
       ],
       "verification": "官方一手",
-      "rank": 11
+      "rank": 14
     },
     {
       "title": "蚂蚁开放 DT-OCR-1.0 文档识别权重与代码",
@@ -478,7 +589,7 @@
         "Ant Research"
       ],
       "verification": "官方一手",
-      "rank": 12
+      "rank": 15
     },
     {
       "title": "SK hynix 提前量产 8 层 HBM4E，面向客户验证",
@@ -522,7 +633,7 @@
         "Reuters"
       ],
       "verification": "多源核验",
-      "rank": 13
+      "rank": 16
     },
     {
       "title": "Vercel 公测 AI Gateway 自动模型路由",
@@ -566,7 +677,7 @@
         "Vercel Docs"
       ],
       "verification": "官方一手",
-      "rank": 14
+      "rank": 17
     },
     {
       "title": "OpenMOSS 开放 ETA-RL-27B 机器人智能体权重",
@@ -610,7 +721,7 @@
         "AF"
       ],
       "verification": "官方一手",
-      "rank": 15
+      "rank": 18
     },
     {
       "title": "Google Antigravity 支持远程智能体部署完整应用",
@@ -654,7 +765,7 @@
         "Advance Intelligence"
       ],
       "verification": "多源核验",
-      "rank": 16
+      "rank": 19
     },
     {
       "id": 3906364021,
@@ -698,7 +809,7 @@
         "DeepSeek",
         "API"
       ],
-      "rank": 17
+      "rank": 20
     },
     {
       "id": 3906364022,
@@ -736,7 +847,7 @@
         "Dify",
         "MCP"
       ],
-      "rank": 18
+      "rank": 21
     },
     {
       "id": 3906364023,
@@ -774,7 +885,7 @@
         "Qwen",
         "开发工具"
       ],
-      "rank": 19
+      "rank": 22
     },
     {
       "id": 3906364024,
@@ -812,7 +923,7 @@
         "模型",
         "开放权重"
       ],
-      "rank": 20
+      "rank": 23
     },
     {
       "id": 3906364025,
@@ -850,7 +961,7 @@
         "多模态",
         "部署"
       ],
-      "rank": 21
+      "rank": 24
     },
     {
       "id": 3906364026,
@@ -888,7 +999,7 @@
         "机器人",
         "开源"
       ],
-      "rank": 22
+      "rank": 25
     },
     {
       "id": 3906364027,
@@ -926,235 +1037,7 @@
         "Mistral",
         "Agent"
       ],
-      "rank": 23
-    },
-    {
-      "id": 3906364015,
-      "title": "Anthropic 公开内部 AI 研发自动化调查",
-      "titleEn": "Anthropic publishes internal AI research automation study",
-      "summary": "Anthropic 12月21日公布内部研究，称11月底约一半 AI 研发工作流处于人类监督、智能体主导执行的阶段。",
-      "summaryEn": "On December 21, Anthropic reported that around half of its AI research workflows were agent-led under human supervision by late November.",
-      "change": "调查按自动化等级区分人类监督与完全自主；公司称没有整个工作流达到完全自主等级。",
-      "changeEn": "The study distinguishes supervised agent-led work from full autonomy and reports no entire workflow at its fully autonomous level.",
-      "why": "这为评估智能体如何改变研发分工提供厂商数据，但方法和结果不一定适用于其他组织。",
-      "whyEn": "The company data illustrates changing research roles, but its methods and results may not generalize to other organizations.",
-      "watch": "关注独立复核、自动化测量方法和其他实验室的可比数据。",
-      "watchEn": "Watch independent review, measurement methodology and comparable reports from other labs.",
-      "category": "研究",
-      "region": "全球",
-      "source": "Anthropic",
-      "sources": [
-        "Anthropic"
-      ],
-      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-      "sourceLinks": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/research/ai-changing-ai-research",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-25T23:45:36.310Z",
-      "impact": "关注",
-      "score": 88,
-      "tags": [
-        "RSI",
-        "Agent"
-      ],
-      "rank": 24
-    },
-    {
-      "id": 3906364016,
-      "title": "OpenAI 更新 AI 研发加速与模型能力报告",
-      "titleEn": "OpenAI updates research acceleration and model capability report",
-      "summary": "OpenAI 于12月23日更新研发加速报告，加入七个此前未公开内部模型的能力指标。",
-      "summaryEn": "On December 23, OpenAI updated its research acceleration report with capability measurements for seven previously unpublished internal models.",
-      "change": "更新披露内部使用和能力指标变化，OpenAI 认为这些指标有助讨论 AI 加速研发。",
-      "changeEn": "The update reports changes in internal usage and capability metrics that OpenAI considers relevant to AI research acceleration.",
-      "why": "报告为理解实验室研发趋势提供线索，但公司指标不等于自主递归自我改进已经实现。",
-      "whyEn": "The report offers insight into lab research trends, but company metrics do not establish autonomous recursive self-improvement.",
-      "watch": "关注评测方法披露、外部复现及后续人类监督数据。",
-      "watchEn": "Watch evaluation methods, external replication and future reporting on human oversight.",
-      "category": "研究",
-      "region": "全球",
-      "source": "OpenAI",
-      "sources": [
-        "OpenAI"
-      ],
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier/?from=bd_signal",
-      "sourceLinks": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/research-acceleration-jagged-frontier/?from=bd_signal",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-25T23:45:36.310Z",
-      "impact": "关注",
-      "score": 87,
-      "tags": [
-        "OpenAI",
-        "RSI"
-      ],
-      "rank": 25
-    },
-    {
-      "id": 3906364017,
-      "title": "NVIDIA 开放 Dory2.0 4B 循环语言模型",
-      "titleEn": "NVIDIA releases Dory2.0 4B looped language model",
-      "summary": "NVIDIA 于12月22日发布 Dory2.0 4B，提供 BF16、NVFP4 和 GGUF 模型权重。",
-      "summaryEn": "On December 22, NVIDIA released Dory2.0 4B with model weights in BF16, NVFP4 and GGUF formats.",
-      "change": "模型支持每次请求选择一至四次循环，以调整推理计算量。",
-      "changeEn": "The model supports one to four loops per request to adjust inference compute.",
-      "why": "开发者可评估同一模型在速度与任务质量之间的取舍，厂商评测仍需独立验证。",
-      "whyEn": "Developers can evaluate speed and quality tradeoffs in one model; vendor benchmarks need independent validation.",
-      "watch": "测试不同循环次数的实际延迟、内存占用和任务准确率。",
-      "watchEn": "Test latency, memory use and task accuracy across loop counts.",
-      "category": "算力",
-      "region": "全球",
-      "source": "NVIDIA",
-      "sources": [
-        "NVIDIA"
-      ],
-      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
-      "sourceLinks": [
-        {
-          "name": "NVIDIA",
-          "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-25T23:45:36.310Z",
-      "impact": "关注",
-      "score": 86,
-      "tags": [
-        "NVIDIA",
-        "推理"
-      ],
       "rank": 26
-    },
-    {
-      "id": 3906364018,
-      "title": "蚂蚁 inclusionAI 发布 Ling-Harness 编程工具",
-      "titleEn": "Ant Group inclusionAI releases Ling-Harness coding tool",
-      "summary": "inclusionAI 于12月24日发布 Ling-Harness 1.0.0，提供面向长时间任务的终端编程智能体。",
-      "summaryEn": "On December 24, inclusionAI released Ling-Harness 1.0.0, a terminal coding agent for long-running tasks.",
-      "change": "首个公开版本为 macOS、Linux 和 Windows 提供可执行文件。",
-      "changeEn": "The first public release provides executables for macOS, Linux and Windows.",
-      "why": "团队可以评估跨多轮上下文的编码任务，但仍需配置运行环境和权限边界。",
-      "whyEn": "Teams can evaluate coding across long-running contexts while configuring runtime and permission boundaries.",
-      "watch": "检查模型接入、沙箱配置及长任务恢复可靠性。",
-      "watchEn": "Check model connectivity, sandbox configuration and recovery on long tasks.",
-      "category": "AI Coding",
-      "region": "中国",
-      "source": "inclusionAI",
-      "sources": [
-        "inclusionAI"
-      ],
-      "url": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
-      "sourceLinks": [
-        {
-          "name": "inclusionAI",
-          "url": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-25T23:45:36.310Z",
-      "impact": "关注",
-      "score": 85,
-      "tags": [
-        "Agent",
-        "开源"
-      ],
-      "rank": 27
-    },
-    {
-      "id": 3906364019,
-      "title": "Mistral 成立科学研究团队 Discovery",
-      "titleEn": "Mistral launches Discovery scientific research team",
-      "summary": "Mistral 于12月22日宣布成立 Discovery 团队，联合科学家和工程师研究科学发现工具。",
-      "summaryEn": "On December 22, Mistral announced Discovery, a team bringing scientists and engineers together to develop tools for scientific discovery.",
-      "change": "团队计划研究物理世界模拟，并与科研机构及产业伙伴合作。",
-      "changeEn": "The team plans to research physical-world simulation and collaborate with research institutions and industry partners.",
-      "why": "科学软件团队可关注可复用的模拟工具，但具体产品和研究成果仍待发布。",
-      "whyEn": "Scientific software teams can watch for reusable simulation tools, although concrete products and results are still pending.",
-      "watch": "关注首批开源工具、合作成果与可复现实验。",
-      "watchEn": "Watch for the first open tools, partnership outputs and reproducible experiments.",
-      "category": "研究",
-      "region": "全球",
-      "source": "Mistral",
-      "sources": [
-        "Mistral"
-      ],
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "sourceLinks": [
-        {
-          "name": "Mistral",
-          "url": "https://mistral.ai/news/mistral-discovery/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-25T23:45:36.310Z",
-      "impact": "关注",
-      "score": 84,
-      "tags": [
-        "科研",
-        "Mistral"
-      ],
-      "rank": 28
-    },
-    {
-      "id": 3906364020,
-      "title": "Sakana AI 入选日本物理 AI 研发项目",
-      "titleEn": "Sakana AI selected for Japan physical AI research project",
-      "summary": "Sakana AI 于12月25日宣布入选日本经济产业省和 NEDO 的物理 AI 模型研发项目。",
-      "summaryEn": "On December 25, Sakana AI announced its selection for a Japanese METI and NEDO research project on models for physical AI.",
-      "change": "项目支持面向物理 AI 的模型研发；公告为项目入选消息，并非模型正式发布。",
-      "changeEn": "The project supports model research for physical AI; the announcement concerns selection rather than a model release.",
-      "why": "该项目值得产业团队关注，以了解未来物理 AI 模型与日本产业应用的结合。",
-      "whyEn": "Industry teams can track how future physical AI models connect with Japanese industrial applications.",
-      "watch": "关注项目交付时间、模型发布及可公开验证的实验结果。",
-      "watchEn": "Watch project milestones, model releases and publicly verifiable experimental results.",
-      "category": "研究",
-      "region": "全球",
-      "source": "Sakana AI",
-      "sources": [
-        "Sakana AI"
-      ],
-      "url": "https://sakana.ai/nedo-sawara/",
-      "sourceLinks": [
-        {
-          "name": "Sakana AI",
-          "url": "https://sakana.ai/nedo-sawara/",
-          "tier": 1
-        }
-      ],
-      "verification": "官方一手",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "publishedPrecision": "date",
-      "firstSeenAt": "2026-12-25T23:45:36.310Z",
-      "impact": "关注",
-      "score": 83,
-      "tags": [
-        "日本",
-        "物理AI"
-      ],
-      "rank": 29
     }
   ]
 }
